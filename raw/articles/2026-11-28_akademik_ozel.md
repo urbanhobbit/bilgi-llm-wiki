@@ -252,3 +252,32 @@ Metnin kamuoyu etkisi akademik literatürden geniş olabilir: Forbes'un iş dün
 **Bilinçli olarak dışarıda bırakılanlar.** (1) 27 Kasım'da gelen iklim kutuplaşması kaydı ayrı bir `categorized` dosyasına girmediği için havuza **elle** eklendi; tekrar sayılmadı. (2) "American Exceptionalism" kitabının başlığındaki "on beş" ile veri setindeki 14 demokrasi farkı, künye ile içerik arasında bir tutarsızlık olarak not edildi; çözülmüş sayılmadı. (3) Felix Simon dizisindeki "iki iyi örnek"ten yalnızca biri (Altay) kamuya açık biçimde adlandırıldığı için diğeri hakkında iddia kurulmadı.
 
 *Bu sayı, 23–28 Kasım 2026 penceresindeki 10 benzersiz kayıttan üretildi. Özetler 250–300 kelime hedefiyle yazıldı ve programatik olarak ölçüldü; her kaydın hangi katmanda okunduğu tabloda işaretli.*
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/metin-madenciligi.md|Metin Madenciliği ve Hesaplamalı Metin Analizi]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/populizm.md|Popülizm]]
+- [[concepts/siyasal-siddet.md|Siyasal Şiddet]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/andrew-gelman.md|Andrew Gelman]]
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/aura-com.md|Aura]]
+- [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/felix-simon.md|Felix M. Simon]]
+- [[entities/joan-c-timoneda.md|Joan C. Timoneda]]
+- [[entities/sacha-altay.md|Sacha Altay]]
+- [[entities/unicef.md|UNICEF]]
+- [[entities/www-tandfonline-com.md|Taylor & Francis]]

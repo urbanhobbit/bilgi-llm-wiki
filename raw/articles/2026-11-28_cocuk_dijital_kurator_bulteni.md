@@ -236,3 +236,27 @@ Beşinci nokta **yapay zekâ okuryazarlığı**. Milliyet'te 26 Kasım'da Prof. 
 | — | 7 kurumlu protokol | haberler.com/guncel/icisleri-bakan-yardimcisi-yigitbasi-7-kurumlu-20471596-haberi/ | ✅ 200 (9.782 kr) |
 
 *Bu bülten, 23–28 Kasım 2026 penceresindeki 10 benzersiz kayıt ve hafta içi doğrudan gündem taramasıyla (4 Bing News RSS, 4 Google News RSS sorgusu) üretildi. Doğrulanamayan hiçbir sayı "kaynak gösterilerek" sunulmadı; her kaydın hangi katmanda okunduğu tabloda işaretli.*
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation (Yapay Zeka Dezenformasyonu)]]
+- [[concepts/akran-zorbaligi.md|Akran Zorbalığı (Peer Victimisation)]]
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/siber-zorbalik.md|Siber Zorbalık]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/aura-com.md|Aura]]
+- [[entities/nato.md|NATO]]
+- [[entities/sacha-altay.md|Sacha Altay]]
+- [[entities/unicef.md|UNICEF]]
