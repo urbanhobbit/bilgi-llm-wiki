@@ -1,3 +1,14 @@
+## [2026-11-30] ingest | KURATOR Haftalık Bülten — Çocuklar ve Dijital Dünya (Hafta 49/2026)
+- Kaynak: doğrudan gündem araştırması — Telegram akışı 20 Kasım'dan beri park hâlinde (`gateway_state=degraded`), son 12 ledger `no_new_links`
+- Raw: [[raw/articles/2026-11-30_cocuk_dijital_kurator_bulteni.md]] — 9.531 kelime, 21 doğrulanmış kaynak + 3 arXiv makalesi
+- Kapsam: 28–30 Kasım penceresi + 24–27 Kasım'da yayımlanıp 28 Kasım sayısında yer almayan 9 kayıt (backlog)
+- Bulgular: EU KIDS Act COM(2026) 681 son geri bildirim haftası (3 Aralık); 15 altı kendi hesabı yok, 13–14 veliye bağlı hesap (günde 1 saat), 13 altı hiç hesap; ZKP zorunlu. EDPS Opinion 36/2026 (24 Kasım) rıza yaşının uyumlulaştırılmasını istiyor. İtalya güvenlik kararnamesi önergesi (17 Kasım, A Haber 28 Kasım): 13 altı tam yasak, 16'ya kadar hesap bağlama, yaş doğrulaması ve mahremiyet açık. ABD: Teksas HB 212 (16 altı yasak, ebeveyn istisnası yok) vs federal GUARDIAN Act (yasak çıkarıldı, veli rızası) vs KIDS Act'a başsavcı preemption muhalefeti (arka plan, 27 Mayıs 2026)
+- Akademik: arXiv 2611.18971 (ses tabanlı yaş tahmininde 13 altı çocukların %2,5–42,5'i "13 üstü" sayıldı; üç sessiz arıza biçimi, hiçbiri durum kodu üretmiyor), 2610.34705 (1.331 çocuk-AI olayı; zarar model kusurundan değil dağıtım/yönetişimden), 2610.33206 (A-GE, IMU tabanlı yaş güvencesi, %93,8 @16 yaş)
+- Türkiye: MEB öğrenci görüntüsü yasağı — veli izni yasağı kaldırmıyor, kınama cezası (27–28 Kasım); TKDF raporu 21 ülkede ~20 milyon çocuk (25 Kasım); A Haber 30 Kasım köşe yazısı AI oyuncak tartışması
+- Doğrulama: tüm tarihler `datePublished`/`article:published_time` ile teyit edildi. Pencere dışı kalan 3 kayıt haber olarak sunulmadı: Yunanistan 15 yaş yasağı (8 Nisan 2026), Australiatimes "yürürlüğe girdi" (gövde 10 Aralık 2025), Hawaii AG mektubu (27 Mayıs 2026)
+- Diferansiyel: `italya`, `texas`, `missouri`, `150`, `ebeveyn denetim`, `21 ülke`, `hr 7757` 28 ve 23 Kasım sayılarında 0 kez geçiyordu → tekrar yok
+- Not: gateway onarılana kadar KURATOR bülteni havuzdan beslenemiyor; bu mod (doğrudan gündem araştırması) geçici değil, yapısal hâle geldi
+
 ## [2026-11-28] ingest | EDMO Weekly Pulse — 27 & 19 Kasım 2026
 - Kaynak: https://edmo.eu/pulse/ (son 14 gün: 27 Kasım 2026 "The COP31 failure, and how climate disinformation makes us numb"; 19 Kasım 2026 "How disinformation exploited the Kraków tragedy…")
 - Raw: [[raw/articles/2026-11-27-edmo-weekly-pulse.md]] — COP31 Antalya'da anlaşmasız kapandı; iklim inkârından "çözüm düşmanlığına" kayma (GES hayvanları "kızartır", RES infrasound); Maldita.es–Science Feedback: YouTube %5 demonetize, TikTok %20 erişim kısıtı, 147 itirazın hiçbiri incelenmedi; İspanya seçiminde Vietnam "content farm" ağı; PP/VOX pusula görseli AI; Glucksmann servet iddiası doğru (€460 mlr → €1.128 trl)
