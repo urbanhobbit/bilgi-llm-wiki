@@ -475,3 +475,20 @@ MEB, **Öğretmenlik Meslek Kanunu** kapsamında eğitim ortamlarına ait öğre
 ---
 
 *Bu bülten, Telegram akışının 20 Kasım'dan beri park hâlinde olması nedeniyle doğrudan gündem araştırmasıyla üretilmiştir. Tüm tarihler `datePublished` / `article:published_time` meta alanları üzerinden doğrulanmış; pencere dışı kalan kayıtlar (Yunanistan 8 Nisan, Avustralya 10 Aralık 2025, Hawaii 27 Mayıs) haber olarak sunulmamıştır. Doğrulanamayan iddialar metne alınmamıştır.*
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation (Yapay Zeka Dezenformasyonu)]]
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/siber-zorbalik.md|Siber Zorbalık]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/guardian.md|Guardian]]
+- [[entities/nato.md|NATO]]
