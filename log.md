@@ -2301,3 +2301,11 @@
 - Kapsam: 23–28 Kasım 2026; Scrapling erişim testi 11 adres, %54,5 engelli → metadata tabanlı sınıflandırma
 - Kaynaklar: processed_links/2026-11-24_categorized.json, 2026-11-27_categorized.json, 2026-11-28_categorized.json, 2026-11-27_120426_ingestion.json
 - Agent: Weekly Bulletin Integration
+## [2026-12-03] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-02_artificial-intelligence-and-the-future-of-public-o.md]] — Artificial intelligence and the future of public opinion research
+- Raw: [[raw/articles/2025-04-11_social-epistemology-for-individuals-like-us.md]] — Social epistemology for individuals like us
+- Raw: [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md]] — Weaponizing disinformation: elite disinformation manipulation and the rise of polarization
+- Raw: [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md]] — Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?
+- Source files: 2026-12-02_batch-user-links-1-nature-ai-public-opinion.json, 2026-12-02_batch-user-links-3.json
+- Agent: OKF Ingestion Pipeline
+

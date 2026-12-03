@@ -702,4 +702,8 @@
 - [[raw/articles/2026-11-27_military-doctrines-nss-corpus-gannon.md|Military Doctrines: A Corpus of National Security Strategy Documents (Gannon, 2026)]] — 823 belge, 112 ülke, 1962–2025; CC0 ulusal güvenlik stratejisi külliyatı
 - [[raw/articles/2026-11-26_american-exceptionalism-nationalization-and-polari.md|American Exceptionalism? Nationalization and Polarization in Fifteen Democracies]]
 - [[raw/articles/2026-11-10_military-doctrines-a-corpus-of-national-security-s.md|Military Doctrines: A Corpus of National Security Strategy Documents]]
+- [[raw/articles/2026-12-02_artificial-intelligence-and-the-future-of-public-o.md|Artificial intelligence and the future of public opinion research]]
+- [[raw/articles/2025-04-11_social-epistemology-for-individuals-like-us.md|Social epistemology for individuals like us]]
+- [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md|Weaponizing disinformation: elite disinformation manipulation and the rise of polarization]]
+- [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md|Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?]]
 
