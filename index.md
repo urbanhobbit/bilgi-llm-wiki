@@ -101,6 +101,7 @@
 - [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
 - [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
 ## Raw Articles
+- [[raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md|Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism — Byron D'Andra Orey (Journal of Politics, 2026)]] — Siyah muhafazakârlığında iç-grup kırgınlığı vs. ırksal dayanışma; ⚠️ yalnızca künye, tam metin kapalı
 - [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md|Affective Polarization: Recent Developments and Future Directions — Iyengar, Lelkes, Levendusky, Malhotra & Westwood (Annual Review of Political Science, 2026)]] — alanın beş başlıkta konsolidasyonu; kavramsal bulanıklık, araçsal–ifadesel tartışma, ülkeler arası kanıt
 - [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md|Procedural Polarization: How Election Rules Shape Voters' Confidence — Joshua D. Clinton (APSR, 2026)]] — 2008–2024 veri + anket deneyi; voter ID yasaları; meşruiyet paradoksu
 - [[raw/articles/2026-12-03_democracy-in-hard-times-kitschelt.md|Democracy in Hard Times — Herbert Kitschelt (Perspectives on Politics 24(4):1781–1804, 2026)]] — Johan Skytte Ödül Konferansı; dört şok, meslek/cinsiyet eksenine kayma, AI
