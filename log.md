@@ -1,3 +1,11 @@
+## [2026-12-03] ingest | Two Warring Ideals — Orey (JOP, early view)
+
+- Kaynak: https://x.com/aaiashn/status/2128406192976478277 → https://doi.org/10.1086/745129
+- Sayfa: `raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md`
+- **Kısmi ingest:** Crossref + OpenAlex künyesi alındı; özet yok (`oa_status: closed`), UChicago Press sayfası Cloudflare ile kilitli, Google Scholar IP bloğu, Semantic Scholar 429.
+- Sayfadaki özet/anahtar bulgular bölümleri açıkça "doğrulanmadı" olarak işaretlendi; yalnızca başlık, anahtar kavramlar (openalex: racial solidarity, racial attitudes, racial identity, political ideology), 33 referans ve Du Bois çerçevesine dayanıyor.
+- Yeni kavram sayfası açılmadı; 4 mevcut kavrama wikilink verildi (var olup olmadıkları doğrulanmalı).
+
 ## [2026-12-03] ingest | Kutuplaşmanın Dört Katmanı — 4 makale (ad-hoc X paylaşımları)
 - Kaynak: Emre'nin Telegram üzerinden paylaştığı 5 X iletisi (4 tekil: @APSAtweets, @GerardoMunck, @carlislerainey, @IJPOR_Journal)
 - Erişim yöntemi: api.fxtwitter.com (tweet metni) → Crossref DOI zenginleştirme → APSA blog & Cambridge Core (açık) doğrudan; OUP Cloudflare korumalı (özet Crossref'ten)
