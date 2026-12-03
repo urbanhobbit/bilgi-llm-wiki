@@ -1,3 +1,12 @@
+## [2026-12-03] ingest | Kutuplaşmanın Dört Katmanı — 4 makale (ad-hoc X paylaşımları)
+- Kaynak: Emre'nin Telegram üzerinden paylaştığı 5 X iletisi (4 tekil: @APSAtweets, @GerardoMunck, @carlislerainey, @IJPOR_Journal)
+- Erişim yöntemi: api.fxtwitter.com (tweet metni) → Crossref DOI zenginleştirme → APSA blog & Cambridge Core (açık) doğrudan; OUP Cloudflare korumalı (özet Crossref'ten)
+- Raw (4): [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md]] — Iyengar vd., *Annual Review of Political Science* 2026, DOI 10.1146/annurev-polisci-041625-033203; [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md]] — Clinton, *APSR* 2026, DOI 10.1017/s000305542610166x; [[raw/articles/2026-12-03_democracy-in-hard-times-kitschelt.md]] — Kitschelt, *Perspectives on Politics* 24(4):1781–1804, DOI 10.1017/S1537592726106100 (CC BY-NC, Skytte konferansı); [[raw/articles/2026-12-03_partisan-communications-perceived-polarization-kim-wagner.md]] — Kim & Wagner, *IJPOR* 38(4):edag040, DOI 10.1093/ijpor/edag040
+- Yeni kavramlar (3): [[concepts/prosedurel-kutuplasma.md]] (prosedürel kutuplaşma — Clinton), [[concepts/yapisal-kutuplasma.md]] (yapısal kutuplaşma & parti sistemleri — Kitschelt), [[concepts/algilanan-kutuplasma-iletisim-diyeti.md]] (algılanan kutuplaşma & iletişim diyeti — Kim & Wagner)
+- Sentez sorgusu (1): [[queries/kutuplaşma-dört-katman-2026-12-03.md]] — duygusal / prosedürel / yapısal / algısal katmanlar tek haritada; algı→prosedür nedenselliği ve Türkiye karşılaştırması araştırma boşluğu olarak işaretlendi
+- Yöntem notu: dört özet de Crossref/blog/Cambridge açık metninden; hiçbir gövde içeriği okunamadığı hâlde uydurulmadı — Sınırlılıklar bölümleri bu kısıtı açıkça kaydediyor
+- Künye notu: Clinton makalesinde Crossref yayın tarihi 2026-05-05 (early view), APSA blog tanıtımı 2026-12-03; her iki tarih raw sayfada belirtildi
+
 ## [2026-11-30] ingest | KURATOR Haftalık Bülten — Çocuklar ve Dijital Dünya (Hafta 49/2026)
 - Kaynak: doğrudan gündem araştırması — Telegram akışı 20 Kasım'dan beri park hâlinde (`gateway_state=degraded`), son 12 ledger `no_new_links`
 - Raw: [[raw/articles/2026-11-30_cocuk_dijital_kurator_bulteni.md]] — 9.531 kelime, 21 doğrulanmış kaynak + 3 arXiv makalesi
