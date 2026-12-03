@@ -706,4 +706,5 @@
 - [[raw/articles/2025-04-11_social-epistemology-for-individuals-like-us.md|Social epistemology for individuals like us]]
 - [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md|Weaponizing disinformation: elite disinformation manipulation and the rise of polarization]]
 - [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md|Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?]]
+- [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md|AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction]]
 

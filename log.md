@@ -2309,3 +2309,8 @@
 - Source files: 2026-12-02_batch-user-links-1-nature-ai-public-opinion.json, 2026-12-02_batch-user-links-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-03] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md]] — AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction
+- Source files: 2026-12-02_batch-user-links-1-ai-augmented-surveys.json
+- Agent: OKF Ingestion Pipeline
+
