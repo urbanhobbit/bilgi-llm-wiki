@@ -97,7 +97,14 @@
 - [[concepts/climate-policy-polarization|İklim Politikası Kutuplaşması]]
 - [[concepts/askeri-doktrin-ve-guvenlik-stratejileri.md|Askeri Doktrin ve Ulusal Güvenlik Stratejisi Metinleri]] — devletin kendi tehdit tanımı; metin-madenciliği ile karşılaştırmalı analiz
 - [[concepts/electoral-nationalization.md|Seçimlerin Ulusallaşması (Electoral Nationalization)]] — alt-ulusal otorite ↑ → ulusallaşma ↓
+- [[concepts/prosedurel-kutuplasma.md|Prosedürel Kutuplaşma]] — seçim usullerinin partizan farklılaşması → onaylanmayan usule güvensizlik (Clinton 2026, APSR)
+- [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
+- [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
 ## Raw Articles
+- [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md|Affective Polarization: Recent Developments and Future Directions — Iyengar, Lelkes, Levendusky, Malhotra & Westwood (Annual Review of Political Science, 2026)]] — alanın beş başlıkta konsolidasyonu; kavramsal bulanıklık, araçsal–ifadesel tartışma, ülkeler arası kanıt
+- [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md|Procedural Polarization: How Election Rules Shape Voters' Confidence — Joshua D. Clinton (APSR, 2026)]] — 2008–2024 veri + anket deneyi; voter ID yasaları; meşruiyet paradoksu
+- [[raw/articles/2026-12-03_democracy-in-hard-times-kitschelt.md|Democracy in Hard Times — Herbert Kitschelt (Perspectives on Politics 24(4):1781–1804, 2026)]] — Johan Skytte Ödül Konferansı; dört şok, meslek/cinsiyet eksenine kayma, AI
+- [[raw/articles/2026-12-03_partisan-communications-perceived-polarization-kim-wagner.md|Partisan Communications and Perceptions of Ideological Polarization — Kim & Wagner (IJPOR 38(4):edag040, 2026)]] — homojen medya diyeti → algılanan kutuplaşma; Ukrayna vs iç politika
 - [[raw/articles/2026-11-30_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 49/2026, 28–30 Kasım)]] — EU KIDS Act son hafta (COM(2026) 681, 3 Aralık), İtalya 13 yaş altı yasağı, ABD'de preemption çatallanması, okul telefon yasakları, yaş tahmininin sessiz arızaları
 - [[raw/articles/2026-11-28_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 48/2026, 23–28 Kasım)]] — New York yapay zekâlı oyuncak yasağı, dezenformasyon ölçümü (%1,3 / %57,7), sentetik kullanıcı, Türkiye kurumsal hareketi
 - [[raw/articles/2026-11-28_akademik_ozel.md|AKADEMİK ÖZEL TARAMA — 28 Kasım 2026 (10 çalışma)]] — Altay, Timoneda, HumanLM, Segarra-Ayllón, Hjorth vd., Gannon, Simon, Gelman, Bäck vd., Gasman
@@ -708,3 +715,5 @@
 - [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md|Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?]]
 - [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md|AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction]]
 
+## Queries
+- [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
