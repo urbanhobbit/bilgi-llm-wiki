@@ -2331,3 +2331,9 @@
 - Source files: 2026-12-02_batch-user-links-1-ai-augmented-surveys.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-04] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-04_a-measurement-gap-effect-of-survey-instrument-and-.md]] — A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap
+- Raw: [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md]] — Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite
+- Source files: 2026-12-04_batch-user-links-2.json
+- Agent: OKF Ingestion Pipeline
+

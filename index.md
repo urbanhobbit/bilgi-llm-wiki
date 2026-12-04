@@ -715,6 +715,8 @@
 - [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md|Weaponizing disinformation: elite disinformation manipulation and the rise of polarization]]
 - [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md|Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?]]
 - [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md|AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction]]
+- [[raw/articles/2026-12-04_a-measurement-gap-effect-of-survey-instrument-and-.md|A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap]]
+- [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md|Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite]]
 
 ## Queries
 - [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
