@@ -47,3 +47,17 @@ Türkiye, duygusal kutuplaşmanın (özellikle AK Parti–CHP ve seçmen düzeyi
 - [[concepts/negative-partisanship.md|Negative Partisanship]]
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/affective-polarisation.md|Affective Polarisation (ENCODE)]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/negative-partisanship.md|Negatif Partizanlik]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/annualreviews-org.md|Annual Reviews]]
+- [[entities/neil-malhotra.md|Neil Malhotra]]

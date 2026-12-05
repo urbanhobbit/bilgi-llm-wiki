@@ -46,3 +46,14 @@ Türkiye'de medya sahipliğinin yoğunlaşması ve partizan medya ekosistemi, Ki
 - [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
 - [[concepts/eko-odasi.md|Yankı Odası]]
 - [[concepts/partizan-kimlik.md|Partizan Kimlik]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/siyasal-katilim.md|Siyasal Katılım (Political Participation)]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]

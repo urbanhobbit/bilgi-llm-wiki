@@ -50,3 +50,11 @@ Kitschelt'in eğitim–gelir ekseninden meslek/cinsiyet eksenine kayma öngörü
 - [[concepts/yapay-zeka-demokrasi.md|Yapay Zekâ ve Demokrasi]]
 - [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
 - [[concepts/diploma-divide.md|Diploma Divide]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/duke-university.md|Duke University]]

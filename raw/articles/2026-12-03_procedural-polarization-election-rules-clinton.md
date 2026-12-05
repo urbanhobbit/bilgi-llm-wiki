@@ -42,3 +42,11 @@ Türkiye'de seçim usulleri (sandık kurulu oluşumu, oy sayımı, itiraz mekani
 - [[concepts/prosedurel-kutuplasma.md|Prosedürel Kutuplaşma]]
 - [[concepts/abd-secim-sistemi.md|ABD Seçim Sistemi]]
 - [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
