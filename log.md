@@ -2360,3 +2360,11 @@
 - AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 9 makale, 3 bölüm + Okuma Listesi
 - Kaynak havuzu: processed_links/2026-12-02..2026-12-05_categorized.json + per-link JSON'lar (title[:70] dedupe)
 - Agent: Weekly Bulletin Integration (cron, 2026-12-05 14:00 UTC)
+
+## [2026-12-05] correction | Haftalık Derleme düzeltmeleri (Hafta 49)
+- **Çift tetikleme:** Haftalık iş iki gateway profilinde aynı anda (14:00 UTC) çalıştı. Birinci koşu 14:05'te commit + 14:08'de e-posta gönderdi; ikinci koşu aynı dosyalar üzerinde çalıştı.
+- **E-posta tutarsızlığı:** Gönderilen e-postanın gövde özeti birinci koşunun KURATOR metnini, ekleri ise ikinci koşunun yazdığı dosyaları taşıdı (KURATOR 47.134 B, AKADEMİK 37.719 B). İkinci e-posta **gönderilmedi**.
+- **Hafta numarası düzeltmesi:** 2026-12-05 ISO hafta **49** (isocalendar). Dosya başlığı ve index kaydı "Hafta 50"den 49'a çekildi.
+- **Kayıt sayısı düzeltmesi:** Havuzdaki 9. kayıt (Goetze, *RMAL* 5(3):100392) 7 Kasım 2026 sayısında tam ÖZET ile yayımlandığı için **tekrar** olarak işaretlendi → tekil kayıt **8**.
+- KURATOR: [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md]] — 6.440 kelime; AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 8 çalışma
+- Agent: Weekly Bulletin Integration (ikinci koşu)

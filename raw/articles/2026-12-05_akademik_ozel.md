@@ -4,6 +4,7 @@
 **Kapsam:** 28 Kasım – 5 Aralık 2026 (Pazartesi 30 Kasım KURATOR sayısından sonraki kayıtlar)
 **Havuz:** 8 kayıt — `processed_links/2026-12-02_categorized.json`, `2026-12-03_categorized.json`, `2026-12-04_categorized.json`, `2026-12-05_categorized.json` + 5 ham `batch-user-links` dosyası (tekilleştirildi)
 **Dağılım:** AKADEMİK ÖZEL 8/8; KURATOR kesişimi 0; GENEL 8/8 (ikincil etiket)
+**Havuz notu:** `processed_links/2026-12-01_participant-ai-use-survey-research-rmal.json` dosyasındaki Goetze kaydı (*Research Methods in Applied Linguistics* 5(3):100392) **7 Kasım 2026 sayısında tam ÖZET ve Türkiye notuyla** yayımlandığı için bu sayıya alınmadı; aynı makalenin ikinci kez sayılması kayıt sayısını yapay olarak 9'a çıkarıyordu.
 **Yöntem:** Crossref künye doğrulaması (8/8 DOI) + Scrapling erişim testi (8 adres, net %50 engel) + açık erişimli tam metinlerden bulgu doğrulaması
 **Hazırlayan:** KURATOR Araştırma Ekibi
 

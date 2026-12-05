@@ -1,9 +1,9 @@
 # KURATOR: Çocuklar ve Dijital Dünya — Haftalık Araştırma Bülteni
 
 **Tarih:** 2026-12-05
-**Hafta:** 50/2026
+**Hafta:** 49/2026 (ISO hafta)
 **Kapsam:** 29 Kasım – 5 Aralık 2026 (Pazartesi 30 Kasım sayısından **sonraki** kayıtlar)
-**Havuz:** Telegram akışı bu hafta **dokuz akademik kayıt** üretti, **doğrudan KURATOR (çocuk + dijital) kaydı sıfır**. Bu nedenle bülten, havuzun tamamını çocuk/dijital kesişimine taşıyarak ve haftanın gündem araştırmasıyla birleştirerek kuruldu: 9 hakemli makale, 8 doğrulanmış haber/rapor.
+**Havuz:** Telegram akışı bu hafta **dokuz akademik kayıt** üretti; bunlardan biri (Goetze, *RMAL*) 7 Kasım 2026 sayısında yayımlandığı için **tekrar** olarak işaretlendi — **tekil kayıt: sekiz**. **Doğrudan KURATOR (çocuk + dijital) kaydı sıfır**. Bu nedenle bülten, havuzun tamamını çocuk/dijital kesişimine taşıyarak ve haftanın gündem araştırmasıyla birleştirerek kuruldu: 9 hakemli makale, 8 doğrulanmış haber/rapor.
 **Hazırlayan:** KURATOR Araştırma Ekibi
 **Önceki sayı:** `2026-11-30_cocuk_dijital.md` (Hafta 49, 28–30 Kasım dilimi — EU KIDS Act mimarisi, İtalya, Teksas HB 212, okul telefon yasakları, yaş tahmini arızaları)
 
@@ -91,6 +91,7 @@ Bu hafta gelen beş makale, anket araştırmasının farklı katmanlarındaki ya
 ### 1. Participant AI Use in Survey Research — "And now what?"
 **Künye:** Julia Goetze, *Research Methods in Applied Linguistics* 5(3), 100392, Aralık 2026, Elsevier. DOI `10.1016/j.rmal.2026.100392`. Crossref kaydı 3 Kasım 2026. Açık erişim değil.
 **Erişim:** ScienceDirect 403 (1,21 MB gövde, 595 karakter metin) — özet, derginin paylaştığı özet görselinden; bölüm başlıkları r.jina.ai üzerinden.
+**⚠️ Tekrar kaydı:** Bu makale **7 Kasım 2026** tarihli AKADEMİK ÖZEL sayısında tam ÖZET ve Türkiye notuyla yayımlanmıştı. Aynı per-link JSON dosyasının 1 Aralık'ta yeniden tarihlenmesiyle havuza ikinci kez girdi; sayı bu nedenle "sekiz tekil + bir tekrar" olarak düzeltildi.
 
 **ÖZET:** Goetze, anket metodolojisindeki yapay zekâ tartışmasının ihmal edilen tarafına bakıyor: yazarlar, hakemler, editörler ve öğrenciler değil, **katılımcılar**. ACTFL Araştırma Öncelikleri Hibesiyle desteklenen karma yöntemli bir çalışmada — ABD'deki Almanca öğretmenleri ve program yöneticilerinin eleştirel, adalet odaklı müfredat geliştirmeye ilişkin inançları — üç açık uçlu sorunun yanıtlarında yapay zekâ kullanımı şüphesi doğuyor. Şüphe, analitik örneklemi **259 katılımcıdan 29'a** indiriyor: 180 katılımcı AI şüphesiyle, 50 katılımcı eksik veya İngilizce olmayan veri nedeniyle dışlanıyor. Yani veri kaybının yaklaşık yüzde 70'i tek bir yoruma dayanıyor. Yazar, belirsizlik altında verdiği kararları belgeliyor: çok aşamalı tarama, veri işaretleme (flagging) ve beş kişilik uzman değerlendirici paneli. Panel üyeleri birbirinden belirgin biçimde ayrışıyor; bağımsız insan yargısı eklemek şüpheyi çözmüyor. Kuramsal tespiti sert: şüphe sinyalleri "olası gösterge"dir, kesin kanıt değil — paylaşılan şüphe, doğru yazarlık tespiti anlamına gelmez. Vaka "model" olarak sunulmuyor; üç yapısal meydan okumayı görünür kılmak için kullanılıyor: yazarlık atfı belirsizliği, katılımcı AI kullanımının veri kalitesi ve geçerliliğe etkisi, araştırmacının kendi eleme kararlarının geçerliliğe etkisi. Öneriler "en iyi uygulama" iddiası taşımıyor. Yazar metin düzenlemede Claude kullandığını beyan ediyor.
 **Anahtar noktalar:** 259 → 29; dışlamanın %70'i AI şüphesi; panel ayrışması; "gösterge ≠ kanıt".
