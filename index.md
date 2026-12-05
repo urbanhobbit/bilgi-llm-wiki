@@ -1,6 +1,6 @@
 |# Wiki Index
 
-> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-11-30 | Total pages: 222
+> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-12-05 | Total pages: 224
 
 ## Entities
 - [[entities/joan-c-timoneda.md]] — Purdue, metin-madenciliği ve LLM ölçümü
@@ -101,6 +101,8 @@
 - [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
 - [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
 ## Raw Articles
+- [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 50/2026, 29 Kasım–5 Aralık)]] — Amazon/eBay'in yapay zekâ oyuncaklarını çekmesi, Avustralya yasağının birinci yılı (5 milyon+ hesap), AB KIDS Act SSS ve kapanan istişare; haftanın ölçüm dosyası: anket endüstrisinde yapay zekâ (Goetze 259→29, POQ ölçüm artefaktı, LLM retrodiction); Türkiye'de yaş doğrulama kimlik avı ve "dijital zırh" protokolü
+- [[raw/articles/2026-12-05_akademik_ozel.md|AKADEMİK ÖZEL TARAMA (Hafta 50/2026, 5 Aralık)]] — 9 makale: anket metodolojisinde yapay zekâ ve ölçüm artefaktları (Goetze, Kim & Lee, Shen/Sood/Weitzel, Hillygus vd.), etik-epistemoloji (Runcan & Rad, O'Rourke-Friel), kutuplaşma-dezenformasyon (Liu & Xia, Steur vd., Bornet)
 - [[raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md|Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism — Byron D'Andra Orey (Journal of Politics, 2026)]] — Siyah muhafazakârlığında iç-grup kırgınlığı vs. ırksal dayanışma; ⚠️ yalnızca künye, tam metin kapalı
 - [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md|Affective Polarization: Recent Developments and Future Directions — Iyengar, Lelkes, Levendusky, Malhotra & Westwood (Annual Review of Political Science, 2026)]] — alanın beş başlıkta konsolidasyonu; kavramsal bulanıklık, araçsal–ifadesel tartışma, ülkeler arası kanıt
 - [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md|Procedural Polarization: How Election Rules Shape Voters' Confidence — Joshua D. Clinton (APSR, 2026)]] — 2008–2024 veri + anket deneyi; voter ID yasaları; meşruiyet paradoksu

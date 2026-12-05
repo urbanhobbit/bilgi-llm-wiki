@@ -2354,3 +2354,9 @@
 - Source files: 2026-12-04_bornet-come-together-class-polarisation.json
 - Agent: OKF Ingestion Pipeline
 
+
+## [2026-12-05] bulletin | Haftalık Derleme (Hafta 50/2026)
+- KURATOR: [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md]] — 9 akademik kayıt (0 doğrudan KURATOR), 9 doğrulanmış haber; Scrapling engel oranı 7/9 (%78)
+- AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 9 makale, 3 bölüm + Okuma Listesi
+- Kaynak havuzu: processed_links/2026-12-02..2026-12-05_categorized.json + per-link JSON'lar (title[:70] dedupe)
+- Agent: Weekly Bulletin Integration (cron, 2026-12-05 14:00 UTC)
