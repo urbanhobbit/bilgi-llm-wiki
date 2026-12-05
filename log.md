@@ -2337,3 +2337,8 @@
 - Source files: 2026-12-04_batch-user-links-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-05] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md]] — Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023
+- Source files: 2026-12-04_bornet-come-together-class-polarisation.json
+- Agent: OKF Ingestion Pipeline
+
