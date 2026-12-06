@@ -16,6 +16,7 @@ sources:
 - raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md
 - raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md
 related:
+- silikon-denekler-ve-grup-deneyi-tahmini
 - parti-ici-fraksiyonlar
 - duygusal-kutuplasma
 - reprodusibilite-ve-replike-edilebilirlik
@@ -72,8 +73,23 @@ C'nin eklediği kritik nokta: bu bir "gürültü" sorunu değil, **yön** sorunu
 
 **KURATOR için en pratik sonuç:** kendi sınıflandırma adımlarında (link-classifier, kavram çıkarımı) **model adı + sürüm + prompt + koşu sayısı** loglanmalı; aksi halde bültenin kendisi C'nin tanımıyla reprodüse edilemez sayılır. Bu, wiki şemasındaki `log.md` pratiğinin bir uzantısı olarak düşünülebilir.
 
+## Dördüncü Halka: Simülasyon Standardın Neresinde?
+
+A→B→C zinciri standardı **insan verisine uygulanan** bir şey olarak kurmuştu. Aynı gün gelen dördüncü kaynak, zincirin altına yeni bir katman ekliyor: **veri hiç insandan gelmiyorsa standart ne olacak?**
+
+Zhu vd. (2026, arXiv:2611.36776) Kertzer vd. (2022) dış politika deneylerinde insan katılımcılarla **silikon denekleri** karşılaştırıyor. Bulgu üç parçalı ve A/B/C'deki ayrımlarla tuhaf biçimde örtüşüyor:
+
+- **Yön kurtarılabilir, büyüklük kurtarılamaz.** Silikon denekler tedavinin işaretini doğru buluyor, ölçeğini değil. Bu, NASEM'in (B halkası) ayrımının ölçüm düzeyindeki karşılığı: doğru olan *ne*, doğru olmayan *ne kadar*.
+- **Yanlılık biliniyorsa bilgi taşınır.** Yazarların "yanlı insan örneklemi de bilgilendiricidir" argümanı, reprodüsibilite tartışmasına beklenmedik bir kapı açıyor: sistematik hata, tekrarlanabilirlik standardını **düşürmez**, standardın **nesnesini değiştirir**. Silikon örneklemde istenen şey aynı sayıyı bulmak değil, aynı **yönü** bulmak.
+- **Grup etkileşimi en zayıf yer.** Danışma yapısına duyarlılık, grup dinamiğinin simüle edilemediğini ima ediyor. Yani standardın en çok gerektiği yerde (karmaşık etkileşim) simülasyon en az güvenilir.
+
+**Bu, A/B/C'nin kapattığı boşluğu tam kapatmıyor, yerini değiştiriyor.** Timoneda (C halkası) "LLM kullanılıyorsa model/sürüm/prompt/koşu sayısı raporlanmalı" diyordu. Zhu vd. bunun bir adım ötesini gösteriyor: **raporlanacak şey çıktının kendisi değil, çıktının insan referansına göre hangi düzeyde tuttuğu.** Reprodüsibilite sorusu "aynı sonucu alır mıyım"dan "aynı *düzeyde* sonuç alır mıyım"a kayıyor.
+
+**En ciddi itiraz ve zincirin kırılma noktası:** Kertzer vd. (2022) yayımlanmış bir çalışma. Modelin eğitim korpusunda olabilir. Öyleyse silikon denek muameleyi tahmin etmiyor, **hatırlıyor**. Bu kontrol makalenin özetinde raporlanmıyor — ve tam olarak B halkasındaki "sızıntı olmadan replikasyon yoktur" ilkesini ihlal ediyor. Zincir burada kapanmıyor; bir uyarıyla duruyor: **silikon denekle yapılan "replikasyon", replikasyon değil, ezber testi olabilir.**
+
 ## İlgili
 
+- [[raw/articles/2026-12-06_using-language-models-predict-group-experiment-results.md|Using Language Models to Predict Group Experiment Results (Zhu vd. 2026)]]
 - [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit 2026)]]
 - [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]]
 - [[raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md|Replicability, Reproducibility, Robustness in Research with LLMs (Timoneda & Vallejo Vera)]]
@@ -81,6 +97,7 @@ C'nin eklediği kritik nokta: bu bir "gürültü" sorunu değil, **yön** sorunu
 - [[concepts/parti-ici-fraksiyonlar.md|Parti İçi Fraksiyonlar ve Fraksiyonel Duygusal Kutuplaşma]]
 - [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]]
 - [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
+- [[concepts/silikon-denekler-ve-grup-deneyi-tahmini.md|Silikon Denekler ve Grup Deneyi Tahmini]]
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
