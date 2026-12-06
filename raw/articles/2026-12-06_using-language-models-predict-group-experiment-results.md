@@ -71,7 +71,7 @@ Türkiye'de deneysel siyaset bilimi altyapısı (katılımcı havuzu, laboratuva
 
 ## İlgili
 
-- [[concepts/silikon-deneckler-ve-grup-deneyi-tahmini.md|Silikon Denekler ve Grup Deneyi Tahmini]] — bu makalenin kavram sayfası
+- [[concepts/silikon-denekler-ve-grup-deneyi-tahmini.md|Silikon Denekler ve Grup Deneyi Tahmini]] — bu makalenin kavram sayfası
 - [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]] — aynı gün, aynı hesaptan; işaret vs. büyüklük ayrımı burada da merkezi
 - [[concepts/arastirma-sonucu-tahminleme.md|Araştırma Sonucu Tahminleme]] — etki büyüklüğü tahmini (Vivalt); veri sızıntısı tuzağı ortak
 - [[concepts/sentetik-populasyonlar.md|Sentetik Popülasyonlar ve Birey-Tabanlı Simülasyon]] — nüfus düzeyi simülasyon; bu makale grup düzeyi
