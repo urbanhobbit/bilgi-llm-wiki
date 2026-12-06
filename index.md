@@ -100,7 +100,6 @@
 - [[concepts/prosedurel-kutuplasma.md|Prosedürel Kutuplaşma]] — seçim usullerinin partizan farklılaşması → onaylanmayan usule güvensizlik (Clinton 2026, APSR)
 - [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
 - [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
-PLACEHOLDER_C1
 - [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]] — aynı veri+kod (reprodüsibilite) vs. aynı soru+farklı çalışma (replike edilebilirlik); replike edilemezlik bazen keşfin öncüsü (NASEM 2019)
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]] — veri/kod paylaşımı, ön-kayıt, ön-baskı, açık erişim; sorun bireysel ahlak değil sistem tasarımı (araştırmacı/kurum/dergi/foncu)
 ## Raw Articles
