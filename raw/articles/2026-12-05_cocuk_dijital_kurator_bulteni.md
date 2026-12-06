@@ -306,3 +306,31 @@ Ve son olarak **etik altyapı**. Yiğitbaşı'nın 28 Kasım'daki yedi kurumlu p
 - **Vicarious contact:** Kişinin kendi grubu adına bir liderin karşı grupla olumlu temasını gözlemlemesi.
 - **Gatekeeper / revolutionary:** Araştırmacının yapay zekâ karşısındaki iki konumu (Runcan & Rad).
 - **Homogenization:** Modelin azınlık görüşlerini çoğunluk eğilimine doğru düzleştirmesi.
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/metin-madenciligi.md|Metin Madenciliği ve Hesaplamalı Metin Analizi]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/aura-com.md|Aura]]
+- [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/european-commission.md|European Commission]]
+- [[entities/guardian.md|Guardian]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/www-tandfonline-com.md|Taylor & Francis]]
+- [[entities/yougov.md|YouGov]]
