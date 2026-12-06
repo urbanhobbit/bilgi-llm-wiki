@@ -14,6 +14,7 @@ updated: 2026-12-06
 sources:
 - raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md
 - raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md
+- raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md
 related:
 - parti-ici-fraksiyonlar
 - duygusal-kutuplasma
@@ -54,16 +55,30 @@ NASEM'in "sistem tasarımı" çerçevesi, parti içi kutuplaşma literatürüne 
 
 1. **Türkiye'de parti içi kutuplaşma ölçümü yok.** CHP içi reform/statüko hattı, AKP içi klikler, İYİ Parti'nin MHP'den kopuşu — fraksiyon kimliği açıkça beyan edilebilen bir anket düzeneği kurulabilir. KURATOR'ün en doğrudan araştırma fırsatı.
 2. **Panel → nedensellik tanımlaması.** İki makale ailesi de boylamsal gözlem; doğal deney (fraksiyon liderinin beklenmedik çekilmesi) tasarlanabilir.
-3. **AI aracılı ölçümde reprodüsibilite.** LLM ile metin sınıflandırma / ölçek kodlaması yapan çalışmalarda model sürümü ve prompt loglanmazsa reprodüsibilite iddiası boştur. KURATOR pipeline'ının kendi dokümantasyonu bunun örneği.
+3. **AI aracılı ölçümde reprodüsibilite — artık kısmen dolduruldu.** Timoneda & Vallejo Vera (2026, arXiv; OUP kitabı 5. bölüm) bu boşluğa doğrudan giriyor: LLM çıktı varyansının downstream regresyon katsayısının **işaretini** çevirebileceğini gösteriyor, birebir çıktı eşitliği yerine **olasılıksal standart** öneriyor, gold-label düzeltmesinin hassasiyet bedelini stacked ensemble ile azaltıyor. → [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
 4. **Ölçüm artefaktı ↔ kutuplaşma köprüsü.** KURATOR'ün ölçüm dosyası (anket aracı etkisi, LLM retrodiction) ile bu literatür doğrudan birleştirilebilir: kutuplaşma düzeyinin ölçüm aracına duyarlılığı test edilmemiş.
+
+## Kapanış: Üçüncü Halka (6 Aralık, ikinci drop)
+
+Aynı gün ikinci bir paylaşım (aaiashn), sentezin eksik halkasını getirdi. Şimdi zincir tamam:
+
+**A. Olguyu ölç** → Legein/Young/de-Wit: parti içi kutuplaşma ölçülüyor ve parti reformu tercihini yorduyor.
+**B. Ölçümün standardını sor** → NASEM: reprodüsibilite ≠ replike edilebilirlik; tanım netleştirilmeden "doğrulandı" denemez.
+**C. Standardı teknolojiye uyarla** → Timoneda & Vallejo Vera: LLM ile ölçüm, B'nin standardını kullanılamaz kılıyor — çıktı sabitlenemez, ama **dağılım** ve **işaret** sabitlenebilir.
+
+C'nin eklediği kritik nokta: bu bir "gürültü" sorunu değil, **yön** sorunu. Ölçüm tercihi regresyon katsayısının işaretini çevirebiliyorsa, LLM tabanlı her kutuplaşma ölçümü — A dahil — potansiyel olarak işaret-hatalıdır. A'nın feeling thermometer'ları LLM üretimi olmasa da, A'nın *metin verisiyle* genişletilmesi (sosyal medya, parti kongre tutanakları, aday belirleme tartışmaları) tam bu riskin altına girer.
+
+**KURATOR için en pratik sonuç:** kendi sınıflandırma adımlarında (link-classifier, kavram çıkarımı) **model adı + sürüm + prompt + koşu sayısı** loglanmalı; aksi halde bültenin kendisi C'nin tanımıyla reprodüse edilemez sayılır. Bu, wiki şemasındaki `log.md` pratiğinin bir uzantısı olarak düşünülebilir.
 
 ## İlgili
 
 - [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit 2026)]]
 - [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]]
+- [[raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md|Replicability, Reproducibility, Robustness in Research with LLMs (Timoneda & Vallejo Vera)]]
 - [[raw/articles/2024-03-13_affective-polarization-within-parties-factional-ho.md|Affective Polarization Within Parties (Young & de-Wit 2024)]]
 - [[concepts/parti-ici-fraksiyonlar.md|Parti İçi Fraksiyonlar ve Fraksiyonel Duygusal Kutuplaşma]]
 - [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]]
+- [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
