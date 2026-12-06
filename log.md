@@ -1,3 +1,13 @@
+## [2026-12-06] ingest | LLM çağında replikasyon — Timoneda & Vallejo Vera (OUP kitabı, 5. bölüm)
+
+- **Kaynak:** @aaiashn X iletisi → `arxiv.org/abs/2611.06639`. Ad-hoc drop'un **ikinci halkası**; sabahki JEPOP+NASEM ingest'inin eksik parçası.
+- **Raw:** [[raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md]] — Timoneda & Vallejo Vera, arXiv v1 2026-11-04 / v2 2026-12-06. *LLMs in Political and Social Science* (OUP, 2027) **5. bölüm**. Veri/kod açık: `github.com/llms-political-social-science-book-oup/book-code-data`.
+- **İçerik:** birebir çıktı eşitliği yerine **olasılıksal (dağılımsal) standart**; standardize prompt script; encoder vs. decoder için ayrı model-içi varyasyon testi; hata-yapısı analizi (örtüşen hata = sistematik yanlılık). **Üç veri setinde: ölçüm tercihi downstream regresyon katsayısının İŞARETİNİ çevirebiliyor.** Gold-labeled alt-örneklemle design-based correction geçerliliği kurtarıyor ama hassasiyet pahasına; katkı = açık ağırlıklı modellerin **stacked ensemble**'ı ile hassasiyet kaybını azaltmak.
+- **Yeni kavram:** [[concepts/llm-caginda-replike-edilebilirlik.md]] — NASEM (2019) ayrımının LLM çağına uyarlanması; model sürümü "kod"un parçası ama çıktıyı sabitlemiyor → standart çıktıdan dağılıma taşınmalı.
+- **Güncellenen:** [[concepts/olcum-araclari.md]] — "LLM tabanlı ölçümde araç etkisi" bölümü; Bankert & Zingher (bulgular araca bağımlı) tespitinin LLM versiyonu, ama etki büyüklüğünden **yön**e yükseliyor. updated 2026-12-06.
+- **Güncellenen:** [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md]] — "Kapanış: Üçüncü Halka" bölümü eklendi. Zincir tamam: (A) olguyu ölç → (B) standardı sor → (C) standardı teknolojiye uyarla. Boşluk listesindeki "AI aracılı ölçümde reprodüsibilite" maddesi kısmen dolduruldu.
+- **Not:** Aynı yazar (Timoneda) wiki'de zaten `concepts/olcum-araclari.md` içinde synthetic imputation makalesiyle kayıtlı — bu bölüm aynı araştırma hattının devamı, yeni yazar değil. Zincirin A halkası (Legein vd.) LLM kullanmıyor, ama metin verisiyle genişletilmesi tam da C'nin işaret-değişimi riskinin altına giriyor.
+
 ## [2026-12-06] ingest | Parti içi kutuplaşma (JEPOP) + NASEM replikasyon raporu — ad-hoc X drop
 
 - **Kaynak:** 3 tekil X iletisi (4 link, biri tam tekrar) → 2 tekil DOI.
