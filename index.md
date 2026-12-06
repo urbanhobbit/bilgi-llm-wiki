@@ -727,6 +727,10 @@
 - [[raw/articles/2026-12-04_a-measurement-gap-effect-of-survey-instrument-and-.md|A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap]]
 - [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md|Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite]]
 
+- [[raw/articles/2026-12-06_using-language-models-predict-group-experiment-results.md|Using Language Models to Predict Group Experiment Results (Zhu, Hu, Lin, Tu & Pang)]] — silikon denekler Kertzer vd. (2022) dış politika deneylerinde tedavi yönünü kurtarıyor, büyüklüğünü değil; kullanım ikame değil triage
+
+- [[concepts/silikon-denekler-ve-grup-deneyi-tahmini.md|Silikon Denekler ve Grup Deneyi Tahmini]] — yön vs. büyüklük ayrımı; yanlı insan örneklemi analojisi; veri sızıntısı itirazı
+
 ## Queries
 - [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md|Parti İçi Kutuplaşma ve Kanıt Standardı (6 Aralık 2026)]] — parti içi kutuplaşma ölçümü, reprodüsibilite/replike edilebilirlik ayrımının stres testi; kanıt standardının kendisi taraflı olabilir mi
 - [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
