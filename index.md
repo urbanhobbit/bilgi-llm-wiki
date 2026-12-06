@@ -100,7 +100,12 @@
 - [[concepts/prosedurel-kutuplasma.md|Prosedürel Kutuplaşma]] — seçim usullerinin partizan farklılaşması → onaylanmayan usule güvensizlik (Clinton 2026, APSR)
 - [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
 - [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
+PLACEHOLDER_C1
+- [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]] — aynı veri+kod (reprodüsibilite) vs. aynı soru+farklı çalışma (replike edilebilirlik); replike edilemezlik bazen keşfin öncüsü (NASEM 2019)
+- [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]] — veri/kod paylaşımı, ön-kayıt, ön-baskı, açık erişim; sorun bireysel ahlak değil sistem tasarımı (araştırmacı/kurum/dergi/foncu)
 ## Raw Articles
+- [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit, JEPOP 2026)]] — parti içi duygusal kutuplaşma parti reformu tercihini fraksiyon kimliğinden bağımsız yordar; kutuplaşma işbirlikçi→yozlaştırıcı fraksiyonalizm geçişini hızlandırır; Sosyal Kimlik Kuramı rafine edilmeli (MHP UK Tracker, 3 dalga)
+- [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]] — konsensüs raporu: iki doğrulama standardının kesin tanımı; dört aktöre dağıtılmış öneriler; Kongre talebiyle üretilmiş bilim politikası belgesi
 - [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 49/2026 kapanışı, 29 Kasım–5 Aralık)]] — Amazon/eBay'in yapay zekâ oyuncaklarını çekmesi, Avustralya yasağının birinci yılı (5 milyon+ hesap), AB KIDS Act SSS ve kapanan istişare; haftanın ölçüm dosyası: anket endüstrisinde yapay zekâ (Goetze 259→29, POQ ölçüm artefaktı, LLM retrodiction); Türkiye'de yaş doğrulama kimlik avı ve "dijital zırh" protokolü
 - [[raw/articles/2026-12-05_akademik_ozel.md|AKADEMİK ÖZEL TARAMA (Hafta 49/2026, 5 Aralık)]] — 8 tekil makale + 1 tekrar (Goetze, 7 Kasım sayısında): anket metodolojisinde yapay zekâ ve ölçüm artefaktları (Kim & Lee, Shen/Sood/Weitzel, Hillygus vd.), etik-epistemoloji (Runcan vd., O'Rourke-Friel), kutuplaşma-dezenformasyon (Liu & Xia, Steur vd., Bornet)
 - [[raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md|Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism — Byron D'Andra Orey (Journal of Politics, 2026)]] — Siyah muhafazakârlığında iç-grup kırgınlığı vs. ırksal dayanışma; ⚠️ yalnızca künye, tam metin kapalı
@@ -722,6 +727,7 @@
 - [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md|Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite]]
 
 ## Queries
+- [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md|Parti İçi Kutuplaşma ve Kanıt Standardı (6 Aralık 2026)]] — parti içi kutuplaşma ölçümü, reprodüsibilite/replike edilebilirlik ayrımının stres testi; kanıt standardının kendisi taraflı olabilir mi
 - [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
 - [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md|Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023]]
 
