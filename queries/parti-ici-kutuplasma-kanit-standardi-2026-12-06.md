@@ -1,7 +1,7 @@
 ---
 type: query
 title: 'Parti İçi Kutuplaşma ve Kanıt Standardı — 6 Aralık 2026 Ingest Sentezi'
-description: '6 Aralık 2026'da X''te paylaşılan iki kaynak (Legein/Young/de-Wit 2026 JEPOP ve NASEM 2019) birbirinden bağımsız görünüyor, ama birlikte aynı epistemik soruyu kuruyor: bir toplumsal/kurumsal ölçüm iddiasının hangi standartla doğrulanacağı. Parti içi kutuplaşma ölçümü, reprodüsibilite-replike edilebilirlik ayrımının somut siyaset bilimi test alanı.'
+description: '6 Aralık 2026'da X''te paylaşılan üç kaynak (Legein/Young/de-Wit 2026 JEPOP, NASEM 2019 ve Timoneda & Vallejo Vera 2026) birbirinden bağımsız görünüyor, ama birlikte aynı epistemik soruyu kuruyor: bir toplumsal/kurumsal ölçüm iddiasının hangi standartla doğrulanacağı. Parti içi kutuplaşma ölçümü, reprodüsibilite-replike edilebilirlik ayrımının somut siyaset bilimi test alanı.'
 tags:
 - kurator
 - polarisation
@@ -19,6 +19,8 @@ related:
 - parti-ici-fraksiyonlar
 - duygusal-kutuplasma
 - reprodusibilite-ve-replike-edilebilirlik
+- llm-caginda-replike-edilebilirlik
+- olcum-araclari
 - arastirma-seffafligi-ve-acik-bilim
 - siyaset-bilimi-metodolojisi
 ---
