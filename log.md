@@ -1,3 +1,25 @@
+## 2026-12-06 — Silikon Denekler ve Grup Deneyi Tahmini
+
+**Kaynak:** @aaiashn tweet'i (2129549879378915728) → arXiv:2611.36776
+**Makale:** Zhu, Y., Hu, J., Lin, Y., Tu, Z. & Pang, X. (2026). *Using Language Models to Predict Group Experiment Results.* arXiv:2611.36776 [cs.CY]. v1: 27 Kasım 2026. Ek materyal dahil.
+
+**İşlem:**
+- DEDUPE: 4 tekil tweet (mrkm_a ×3 aynı tweet, jacksantucci + aaiashn aynı JEPOP DOI'si) → 2 DOI → bu oturumda 3. tekil DOI eklendi
+- YENİ: `raw/articles/2026-12-06_using-language-models-predict-group-experiment-results.md`
+- YENİ: `concepts/silikon-denekler-ve-grup-deneyi-tahmini.md`
+- GÜNCELLENDİ: `queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md` — "Dördüncü Halka" bölümü
+- GÜNCELLENDİ: `index.md`
+
+**Ana bulgu:** Silikon denekler tedavi YÖNÜNÜ kurtarıyor (üç deneyde işaret doğru), etki BÜYÜKLÜĞÜNÜ kurtaramıyor; ama yanlı insan örneklemi gibi bilgilendirici olabiliyor. Grup danışma yapısı simülasyonun zayıf noktası. Kullanım önerisi: insan grup deneyine değer muameleleri elemek (triage).
+
+**Sentez kararı:** A→B→C zinciri (ölç → standart → teknolojiye uyarla) "Dördüncü Halka" ile genişletildi: veri insandan gelmiyorsa standart ne olur? Reprodüsibilite sorusu "aynı sonucu alır mıyım"dan "aynı *düzeyde* sonuç alır mıyım"a kayıyor.
+
+**Açık itiraz (kayda geçti):** Kertzer vd. (2022) yayımlanmış — model eğitim korpusunda olabilir. Veri sızıntısı kontrolü özette raporlanmıyor. Silikon denekle yapılan "replikasyon", ezber testi olabilir. Bu nedenle kavram `confidence: medium`.
+
+**Düzeltme:** Dosya adı ilk yazımda `silikon-deneckler-...` olarak oluştu; `silikon-denekler-...` olarak yeniden adlandırıldı, iç bağlantılar ve metin düzeltildi.
+
+---
+
 ## [2026-12-06] ingest | LLM çağında replikasyon — Timoneda & Vallejo Vera (OUP kitabı, 5. bölüm)
 
 - **Kaynak:** @aaiashn X iletisi → `arxiv.org/abs/2611.06639`. Ad-hoc drop'un **ikinci halkası**; sabahki JEPOP+NASEM ingest'inin eksik parçası.
