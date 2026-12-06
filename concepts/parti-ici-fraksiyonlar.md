@@ -10,9 +10,10 @@ tags:
 - olcum
 timestamp: '2026-11-05T00:00:00Z'
 created: 2026-11-05
-updated: 2026-11-05
+updated: 2026-12-06
 sources:
 - raw/articles/2024-03-13_affective-polarization-within-parties-factional-ho.md
+- raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md
 confidence: medium
 ---
 
@@ -30,6 +31,18 @@ Siyaset psikolojisi duygusal kutuplaşmayı neredeyse tamamen **partiler arası*
 2. **Seçmen kendi partisindeki rakip fraksiyon yerine dış partinin yakın fraksiyonunu tercih edebiliyor** (ABD'de 48 etkinin 16'sı negatif).
 3. **Fraksiyon kimliği güçlendikçe** dış fraksiyonu tercih eğilimi artıyor; parti kimliği zayıf bir tampon.
 
+## Parti reformu: ölçümden sonuca (Legein, Young & de-Wit 2026)
+
+Önceki ölçüm çalışması (Young & de-Wit 2024) parti içi kutuplaşmanın **büyüklüğünü** kurmuştu. Aynı Cambridge ekibi + Thomas Legein (VUB), MHP UK Polarization Tracker'ın üç dalgasıyla (Temmuz 2023 – Ekim 2024) bir adım ileri gidiyor ve kutuplaşmanın **siyasal sonucunu** test ediyor:
+
+- Parti içi duygusal kutuplaşma, **parti reformu türlerine ve yönlerine** verilen desteği yordar.
+- Etki **fraksiyon kimliğinin ötesinde ve üstünde** — yani ölçüm, kimliğin yakalayamadığı bir şeyi yakalıyor.
+- Seçmen **sofistike**: bir reformun kendi fraksiyonunun geleceğini nasıl etkileyeceğini hesaplayabiliyor.
+- Kutuplaşma, **işbirlikçi fraksiyonalizmden yozlaştırıcı fraksiyonalizme** geçişi hızlandırır; iç savaşları çoğaltır, iç uyumu ve dış rekabetçiliği aşındırır.
+- Teorik çağrı: ortak üst-kimlik (parti) içindeki alt-grup düşmanlığı için **Sosyal Kimlik Kuramı rafine edilmeli** ve parti içi dinamikler **sistem düzeyinde yeni bir kutuplaşma motoru** olarak modellenmeli.
+
+Bu, fraksiyonel kutuplaşmayı bir *ölçüm ilginçliği* olmaktan çıkarıp **parti kurumsal tasarımının bağımlı değişkeni** haline getiriyor.
+
 ## Türkiye'de karşılığı
 
 Türkiye'de fraksiyonlar genellikle **kamuoyu önünde duygusal kutuplaşma** olarak değil, **aday belirleme ve tasfiye** biçiminde görünür. Yüksek parti disiplini nedeniyle fraksiyonel hoşnutsuzluk çapraz oya değil **çekimserliğe/küskünlüğe** dönüşür. Bu, ölçüm tasarımının Türkiye'de farklılaştırılması gerektiğini gösterir.
@@ -39,3 +52,4 @@ Türkiye'de fraksiyonlar genellikle **kamuoyu önünde duygusal kutuplaşma** ol
 - [[raw/articles/2024-03-13_affective-polarization-within-parties-factional-ho.md|Affective Polarization Within Parties (Young & de-Wit)]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 - [[concepts/partizan-kimlik.md|Partizan Kimlik]]
+- [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit 2026, JEPOP)]]

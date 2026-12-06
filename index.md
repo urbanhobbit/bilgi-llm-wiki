@@ -1,8 +1,11 @@
 |# Wiki Index
 
-> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-11-21 | Total pages: 208
+> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-12-05 | Total pages: 224
 
 ## Entities
+- [[entities/joan-c-timoneda.md]] — Purdue, metin-madenciliği ve LLM ölçümü
+- [[entities/felix-simon.md|Felix M. Simon]] — Oxford Reuters Institute; AI, haber ve (yanlış)bilgi
+- [[entities/sacha-altay.md|Sacha Altay]] — dezenformasyon yaygınlığı üzerine sistematik derleme
 - [[entities/5rightsfoundation-com.md|5Rights Foundation]]
 - [[entities/academic-oup-com.md|Oxford Academic]]
 - [[entities/admo.md|ADMO (Adria Digital Media Observatory)]]
@@ -72,6 +75,9 @@
 - [[entities/stanford-university.md|Stanford University]]
 
 ## Concepts
+- [[concepts/sentetik-imputasyon-seyrek-kategoriler.md]] — Seyrek kategorilerde LLM ile sentetik veri artırımı (Timoneda 2026)
+- [[concepts/kullanici-simulasyonu-ve-gizli-durum-hizalamasi.md|Kullanıcı Simülasyonu ve Gizli Durum Hizalaması (HumanLM)]] — yüzey taklidi yerine inanç/amaç/duygu/değer/tutum/iletişim hizalaması
+- [[concepts/dezenformasyon-yayginligi-ve-yogunlasmasi.md|Dezenformasyon Yaygınlığı ve Yoğunlaşması]] — tüketimde %1,3, ankette %57,7; aktivitenin ~%70'i en üst %1 kullanıcıdan
 - [[concepts/cizge-kurami.md|Çizge Kuramının Temelleri]]
 - [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
 - [[concepts/dijital-haklar.md|Çocuk Dijital Hakları]]
@@ -88,8 +94,33 @@
 - [[concepts/veri-odakli-kampanyacilik.md|Veri Odaklı Kampanyacılık (Data-Driven Campaigning)]]
 - [[concepts/ideolojik-kamplar.md|İdeolojik Kamplar (Ideological Camps)]]
 
+- [[concepts/climate-policy-polarization|İklim Politikası Kutuplaşması]]
+- [[concepts/askeri-doktrin-ve-guvenlik-stratejileri.md|Askeri Doktrin ve Ulusal Güvenlik Stratejisi Metinleri]] — devletin kendi tehdit tanımı; metin-madenciliği ile karşılaştırmalı analiz
+- [[concepts/electoral-nationalization.md|Seçimlerin Ulusallaşması (Electoral Nationalization)]] — alt-ulusal otorite ↑ → ulusallaşma ↓
+- [[concepts/prosedurel-kutuplasma.md|Prosedürel Kutuplaşma]] — seçim usullerinin partizan farklılaşması → onaylanmayan usule güvensizlik (Clinton 2026, APSR)
+- [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]] — 1980 sonrası eğitim–gelir ekseninin dört şokla (AI, güvenlik, demografi, iklim) çözülmesi (Kitschelt 2026, PoP)
+- [[concepts/algilanan-kutuplasma-iletisim-diyeti.md|Algılanan Kutuplaşma ve İletişim Diyeti]] — homojen medya/ağ → şişirilmiş kutuplaşma algısı; belirleyici hacim değil tür (Kim & Wagner 2026, IJPOR)
+- [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]] — aynı veri+kod (reprodüsibilite) vs. aynı soru+farklı çalışma (replike edilebilirlik); replike edilemezlik bazen keşfin öncüsü (NASEM 2019)
+- [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]] — veri/kod paylaşımı, ön-kayıt, ön-baskı, açık erişim; sorun bireysel ahlak değil sistem tasarımı (araştırmacı/kurum/dergi/foncu)
 ## Raw Articles
+- [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit, JEPOP 2026)]] — parti içi duygusal kutuplaşma parti reformu tercihini fraksiyon kimliğinden bağımsız yordar; kutuplaşma işbirlikçi→yozlaştırıcı fraksiyonalizm geçişini hızlandırır; Sosyal Kimlik Kuramı rafine edilmeli (MHP UK Tracker, 3 dalga)
+- [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]] — konsensüs raporu: iki doğrulama standardının kesin tanımı; dört aktöre dağıtılmış öneriler; Kongre talebiyle üretilmiş bilim politikası belgesi
+- [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 49/2026 kapanışı, 29 Kasım–5 Aralık)]] — Amazon/eBay'in yapay zekâ oyuncaklarını çekmesi, Avustralya yasağının birinci yılı (5 milyon+ hesap), AB KIDS Act SSS ve kapanan istişare; haftanın ölçüm dosyası: anket endüstrisinde yapay zekâ (Goetze 259→29, POQ ölçüm artefaktı, LLM retrodiction); Türkiye'de yaş doğrulama kimlik avı ve "dijital zırh" protokolü
+- [[raw/articles/2026-12-05_akademik_ozel.md|AKADEMİK ÖZEL TARAMA (Hafta 49/2026, 5 Aralık)]] — 8 tekil makale + 1 tekrar (Goetze, 7 Kasım sayısında): anket metodolojisinde yapay zekâ ve ölçüm artefaktları (Kim & Lee, Shen/Sood/Weitzel, Hillygus vd.), etik-epistemoloji (Runcan vd., O'Rourke-Friel), kutuplaşma-dezenformasyon (Liu & Xia, Steur vd., Bornet)
+- [[raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md|Two Warring Ideals: In-group Resentment, Racial Solidarity, and Black Racial Conservatism — Byron D'Andra Orey (Journal of Politics, 2026)]] — Siyah muhafazakârlığında iç-grup kırgınlığı vs. ırksal dayanışma; ⚠️ yalnızca künye, tam metin kapalı
+- [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md|Affective Polarization: Recent Developments and Future Directions — Iyengar, Lelkes, Levendusky, Malhotra & Westwood (Annual Review of Political Science, 2026)]] — alanın beş başlıkta konsolidasyonu; kavramsal bulanıklık, araçsal–ifadesel tartışma, ülkeler arası kanıt
+- [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md|Procedural Polarization: How Election Rules Shape Voters' Confidence — Joshua D. Clinton (APSR, 2026)]] — 2008–2024 veri + anket deneyi; voter ID yasaları; meşruiyet paradoksu
+- [[raw/articles/2026-12-03_democracy-in-hard-times-kitschelt.md|Democracy in Hard Times — Herbert Kitschelt (Perspectives on Politics 24(4):1781–1804, 2026)]] — Johan Skytte Ödül Konferansı; dört şok, meslek/cinsiyet eksenine kayma, AI
+- [[raw/articles/2026-12-03_partisan-communications-perceived-polarization-kim-wagner.md|Partisan Communications and Perceptions of Ideological Polarization — Kim & Wagner (IJPOR 38(4):edag040, 2026)]] — homojen medya diyeti → algılanan kutuplaşma; Ukrayna vs iç politika
+- [[raw/articles/2026-11-30_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 49/2026, 28–30 Kasım)]] — EU KIDS Act son hafta (COM(2026) 681, 3 Aralık), İtalya 13 yaş altı yasağı, ABD'de preemption çatallanması, okul telefon yasakları, yaş tahmininin sessiz arızaları
+- [[raw/articles/2026-11-28_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 48/2026, 23–28 Kasım)]] — New York yapay zekâlı oyuncak yasağı, dezenformasyon ölçümü (%1,3 / %57,7), sentetik kullanıcı, Türkiye kurumsal hareketi
+- [[raw/articles/2026-11-28_akademik_ozel.md|AKADEMİK ÖZEL TARAMA — 28 Kasım 2026 (10 çalışma)]] — Altay, Timoneda, HumanLM, Segarra-Ayllón, Hjorth vd., Gannon, Simon, Gelman, Bäck vd., Gasman
+- [[raw/articles/2026-12-03-edmo-weekly-pulse.md|EDMO Weekly Pulse — 3 December 2026]] — Noel dezenformasyonunu ön-bilgilendirme (pre-bunking): Almanya/Avusturya AI pazar görselleri, Milano "Hediye Ağacı" iddiası, İspanya 29N fact-check bilançosu
+- [[raw/articles/2026-11-27-edmo-weekly-pulse.md|EDMO Weekly Pulse — 27 November 2026]] — COP31 failure ve iklim dezenformasyonunun "çözümleri hedef alma" stratejisi; Antalya zirvesi
+- [[raw/articles/2026-11-19-edmo-weekly-pulse.md|EDMO Weekly Pulse — 19 November 2026]] — Kraków saldırısı sonrası dezenformasyon; Musk'ın X'te amplifikasyonu; Matryoshka İspanya seçimi
+- [[raw/articles/2026-10-14_timoneda-synthetic-imputation-sparse-categories.md]] — Political Analysis, seyrek kategorilerde sentetik imputasyon
 
+- [[raw/articles/2026-02-07_humanlm-simulating-users-state-alignment.md|HumanLM: Simulating Users with State Alignment Beats Response Imitation (Stanford, arXiv:2603.03303, 2026-02-07)]]
 - [[raw/articles/2026-11-21_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 47/2026 kapanışı, 16 – 21 Kasım dilimi)]]
 - [[raw/articles/2026-11-21_akademik_ozel.md|AKADEMİK ÖZEL TARAMA Haftalık Derleme (2026-11-21, 9 çalışma)]]
 - [[raw/articles/2026-11-16_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 47/2026 açılışı, 14 – 16 Kasım dilimi)]]
@@ -670,4 +701,32 @@
 - [[raw/articles/2026-11-18_when-kids-lock-up-cellphones-in-class-the-achievem.md|When kids lock up cellphones in class, the achievement gap narrows, study finds]]
 - [[raw/articles/2025-10-08_affective-polarization-and-anti-democratic-attitud.md|Affective polarization and anti-democratic attitudes: a complex relationship]]
 - [[raw/articles/2026-11-06_the-winning-formula-of-the-populist-radical-right-.md|The Winning Formula of the Populist Radical Right: Insider Narratives and the Making of a Representative Claim]]
+- [[raw/articles/2026-11-23_why-truth-still-matters-in-an-age-of-misinformatio.md|Why Truth Still Matters in an Age of Misinformation]]
+- [[raw/articles/2026-11-23_diffracting-methods-in-childhood-research-towards-.md|Diffracting Methods in Childhood Research: Towards Otherwise Participatory Research Practices]]
+- [[raw/articles/2026-11-26_x-felix-simon-ai-meta-science.md|Felix Simon: AI ile meta-bilim — "Clauded dashboard" eleştirisi ve iki iyi örnek]]
+- [[raw/articles/2026-09-19_altay-misinformation-prevalence-systematic-review.md|Rare on screens but on everyone's mind: a systematic review of misinformation prevalence, exposure, and concentration (Altay, 2026)]]
+- [[raw/articles/2026-11-26_gelman-further-thoughts-partisanship-polarization.md|Further thoughts on partisanship and polarization after the midterm elections (Gelman, 2026)]]
+- [[raw/articles/2026-09-19_rare-on-screens-but-on-everyone-s-mind-a-systemati.md|Rare on screens but on everyone's mind: a systematic review of misinformation prevalence, exposure, and concentration]]
+- [[raw/articles/2026-11-27_the-synthetic-imputation-approach-using-llms-to-ge.md|The Synthetic Imputation Approach: Using LLMs to Generate Synthetic Texts for Underrepresented Categories in Supervised Classification Tasks]]
+- [[raw/articles/2026-11-26_further-thoughts-on-partisanship-and-polarization-.md|Further thoughts on partisanship and polarization after the midterm elections]]
+- [[raw/articles/2026-11-26_felix-simon-ai-ile-meta-bilim-clauded-dashboard-el.md|Felix Simon: AI ile meta-bilim — "Clauded dashboard" eleştirisi ve iki iyi örnek]]
+- [[raw/articles/2026-02-07_humanlm-simulating-users-with-state-alignment-beat.md|HumanLM: Simulating Users with State Alignment Beats Response Imitation]]
+
+- [[raw/articles/2026-11-26_affective-divisions-and-climate-policy-polarization.md|Affective divisions and climate policy polarization — Bäck, Carroll, Renström & Ryan (Environmental Politics, 2026)]]
+- [[raw/articles/2026-11-27_american-exceptionalism-nationalization-polarization.md|American Exceptionalism? (Hjorth, Hopkins & Sigler 2026)]] — 14 demokrasi, 146.934 seçim sonucu; ulusallaşma ve afektif kutuplaşma
+- [[raw/articles/2026-11-27_military-doctrines-nss-corpus-gannon.md|Military Doctrines: A Corpus of National Security Strategy Documents (Gannon, 2026)]] — 823 belge, 112 ülke, 1962–2025; CC0 ulusal güvenlik stratejisi külliyatı
+- [[raw/articles/2026-11-26_american-exceptionalism-nationalization-and-polari.md|American Exceptionalism? Nationalization and Polarization in Fifteen Democracies]]
+- [[raw/articles/2026-11-10_military-doctrines-a-corpus-of-national-security-s.md|Military Doctrines: A Corpus of National Security Strategy Documents]]
+- [[raw/articles/2026-12-02_artificial-intelligence-and-the-future-of-public-o.md|Artificial intelligence and the future of public opinion research]]
+- [[raw/articles/2025-04-11_social-epistemology-for-individuals-like-us.md|Social epistemology for individuals like us]]
+- [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md|Weaponizing disinformation: elite disinformation manipulation and the rise of polarization]]
+- [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md|Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?]]
+- [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md|AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction]]
+- [[raw/articles/2026-12-04_a-measurement-gap-effect-of-survey-instrument-and-.md|A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap]]
+- [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md|Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite]]
+
+## Queries
+- [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md|Parti İçi Kutuplaşma ve Kanıt Standardı (6 Aralık 2026)]] — parti içi kutuplaşma ölçümü, reprodüsibilite/replike edilebilirlik ayrımının stres testi; kanıt standardının kendisi taraflı olabilir mi
+- [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
+- [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md|Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023]]
 

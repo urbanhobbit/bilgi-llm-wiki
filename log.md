@@ -1,3 +1,85 @@
+## [2026-12-06] ingest | Parti içi kutuplaşma (JEPOP) + NASEM replikasyon raporu — ad-hoc X drop
+
+- **Kaynak:** 3 tekil X iletisi (4 link, biri tam tekrar) → 2 tekil DOI.
+  - @jacksantucci + @aaiashn → **aynı makale** `10.1080/17457289.2026.2764146`
+  - @mrkm_a → `10.17226/25303` (NASEM 2019, yeni makale değil — kavramsal referans)
+- **Raw 1:** [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md]] — Legein, Young & de-Wit, *JEPOP* Vol 0 No 0, ss. 1–25, online 2026-12-01. Green OA (VUBIR AAM açık). MHP UK Polarization Tracker, 3 dalga (Tem 2023 – Eki 2024). Bulgular: parti içi duygusal kutuplaşma parti reformu desteğini fraksiyon kimliğinden **bağımsız** yordar; seçmen reformun fraksiyonel sonucunu hesaplıyor (sofistikasyon); kutuplaşma işbirlikçi→yozlaştırıcı fraksiyonalizm geçişini hızlandırır; Sosyal Kimlik Kuramı rafine edilmeli; parti içi dinamikler sistem düzeyinde yeni kutuplaşma motoru.
+- **Raw 2:** [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md]] — NASEM, ISBN 978-0-309-48616-3. Reprodüsibilite (aynı veri+kod) vs. replike edilebilirlik (aynı soru+farklı çalışma) ayrımı; replike edilemezlik bazen keşfin öncüsü; öneriler 4 aktöre (araştırmacı/kurum/dergi/foncu) → sistem tasarımı sorunu. Kapalı DOI ama NAP ücretsiz PDF.
+- **Yeni kavram 1:** [[concepts/reprodusibilite-ve-replike-edilebilirlik.md]]
+- **Yeni kavram 2:** [[concepts/arastirma-seffafligi-ve-acik-bilim.md]]
+- **Güncellenen kavram:** [[concepts/parti-ici-fraksiyonlar.md]] — "Parti reformu: ölçümden sonuca" bölümü eklendi; updated 2026-12-06. Not: bu makale, wiki'de zaten var olan Young & de-Wit (2024) ölçüm çalışmasının **devamı** — aynı Cambridge ekibi + Legein. İkisi birlikte bir araştırma programı.
+- **Sentez:** [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md]] — parti içi kutuplaşma ölçümünü NASEM ayrımının stres testi olarak okur (fraksiyon sınırı = ölçüm tercihi → reprodüsibilite; ülke/konjonktür farkı → replike edilebilirlik). Ters hipotez: kanıt standardının kendisi fraksiyonel olabilir mi (confidence: low).
+- **Not:** Crossref abstract boştu; OpenAlex `abstract_inverted_index` ile tam özet alındı. Fxtwitter ile tweet metinleri okundu. Concept çakışma kontrolü yapıldı (136 kavram) — yeni kavram oluşturmak yerine mevcut `parti-ici-fraksiyonlar` güncellendi.
+
+## [2026-12-05] ingest | EDMO Weekly Pulse — 3 Aralık 2026
+- Kaynak: https://edmo.eu/pulse/ → https://edmo.eu/publications/stop-the-grinches-debunking-and-pre-bunking-christmas-disinformation/
+- Raw: [[raw/articles/2026-12-03-edmo-weekly-pulse.md]] — "Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation"
+- ON THE RISE: Noel dönemi dezenformasyon şablonu — kâr (etkileşim monetizasyonu) veya ideoloji (göçmen/Müslüman karşıtlığı, "Noel'i iptal ettiler" suçlaması). Almanya'da kasım başından beri güvenlik bariyerleri+polisli pazar görselleri (2024 Magdeburg ve 2016 Berlin saldırıları sonrası gerçek önlemler var, içerik abartılı); İtalya'da Milano çam ağacının "Hediye Ağacı" olarak yeniden adlandırıldığı iddiası. Ocak 2024 EDMO brief'i aynı anlatıları belgelemişti — yeni değil, tekrar.
+- ZOOM-IN (3 vaka): GADMO/AFP — Avusturya pazarı AI görseli; GADMO — Almanya görseli AI (7 Kasım 2026'da ovalarda kar yok, bayraktaki silüet hiçbir Alman şehrine uymuyor, araç oranları bozuk, SynthID OpenAI tespiti); IDMO — Milano "Albero del Dono" adı 2020'de de kullanılmış, resmî 2026 "Christmas Trees" projesi Noel atıflarını koruyor; Salvini ve Carlo Fidanza suçlamaları dayanaksız.
+- ELECTION BEAT (İspanya 29N): IBERIFIER/EFE Verifica — Comprobado ittifakı (~30 kuruluş) seçim gününe kadar 300 makale, 80+'ı asılsız seçim hilesi iddiası (~dörtte bir); posta/yurt dışı oy, sayım, dijital kimlik. INFOVERITAS — parlamento önünde Franco selamı/Cara al Sol görüntüleri gerçek ama 2 Eylül 2026 Ceuta göç krizi protestolarından; Feijóo zaferi sonrası diye sunuldu (Newtral de işledi).
+- GLOBAL PULSE: NORDIS — Meta, DSA kapsamında cezadan kaçınmak için şikâyet sürecini sadeleştirdi (dezenformasyon, aldatıcı reklam, siyasi içerik görünürlüğü soruşturmaları sürüyor); NORDIS — TikTok "Likeness Detection Tool" (2027 Avrupa seçimleri öncesi, ünlü/kişilik taklidi AI videolar); BECID/Re:Baltica — Letonya milletvekili Jūlija Stepaņenko'nun Ukrayna bayrağını indirdiği AI videosu 4,5 mn+ görüntülenme, TikTok raporlara rağmen ~1 hafta kaldı, gazeteciler sorunca kaldırıldı.
+- ON A DIFFERENT NOTE: EU CAP Network — kırsal bölgelerde dezenformasyon ve yerel direnç.
+- Kavram: yeni sayfa açılmadı; [[concepts/dezenformasyon.md]], [[concepts/ai-generated-disinformation.md]], [[concepts/synthetic-media-ai-content.md]], [[concepts/platform-seffaflik.md]], [[concepts/ideolojik-asirilik.md]] bağlandı. Entity: [[entities/edmo.md]], [[entities/gadmo.md]], [[entities/idmo.md]], [[entities/iberifier.md]], [[entities/nordis.md]], [[entities/becid.md]]
+- Doğrulama: tam metin edmo.eu/publications/<slug> üzerinden tarayıcıda okundu (14.474 karakter), bölüm başlıkları "IN THIS EDITION" listesiyle eşleşti; arşiv sayfası p1 tarandı (3 Ara → 17 Eyl).
+- Not: Bilinen açık — 17 Eyl, 25 Eyl, 1 Eki, 8 Eki, 15 Eki, 22 Eki, 30 Eki, 5 Kas, 12 Kas, 19 Kas(?), 27 Kas(?) sayıları arşivde var; wiki'de 19 ve 27 Kasım işlenmiş durumda, 10 Eylül–12 Kasım arası 9 sayı hâlâ eksik (14 gün penceresi dışı). Geri doldurma ayrı tur.
+
+## [2026-12-03] ingest | Two Warring Ideals — Orey (JOP, early view)
+
+- Kaynak: https://x.com/aaiashn/status/2128406192976478277 → https://doi.org/10.1086/745129
+- Sayfa: `raw/articles/2026-12-01_two-warring-ideals-orey-black-racial-conservatism.md`
+- **Kısmi ingest:** Crossref + OpenAlex künyesi alındı; özet yok (`oa_status: closed`), UChicago Press sayfası Cloudflare ile kilitli, Google Scholar IP bloğu, Semantic Scholar 429.
+- Sayfadaki özet/anahtar bulgular bölümleri açıkça "doğrulanmadı" olarak işaretlendi; yalnızca başlık, anahtar kavramlar (openalex: racial solidarity, racial attitudes, racial identity, political ideology), 33 referans ve Du Bois çerçevesine dayanıyor.
+- Yeni kavram sayfası açılmadı; 4 mevcut kavrama wikilink verildi (var olup olmadıkları doğrulanmalı).
+
+## [2026-12-03] ingest | Kutuplaşmanın Dört Katmanı — 4 makale (ad-hoc X paylaşımları)
+- Kaynak: Emre'nin Telegram üzerinden paylaştığı 5 X iletisi (4 tekil: @APSAtweets, @GerardoMunck, @carlislerainey, @IJPOR_Journal)
+- Erişim yöntemi: api.fxtwitter.com (tweet metni) → Crossref DOI zenginleştirme → APSA blog & Cambridge Core (açık) doğrudan; OUP Cloudflare korumalı (özet Crossref'ten)
+- Raw (4): [[raw/articles/2026-12-03_affective-polarization-review-iyengar-et-al.md]] — Iyengar vd., *Annual Review of Political Science* 2026, DOI 10.1146/annurev-polisci-041625-033203; [[raw/articles/2026-12-03_procedural-polarization-election-rules-clinton.md]] — Clinton, *APSR* 2026, DOI 10.1017/s000305542610166x; [[raw/articles/2026-12-03_democracy-in-hard-times-kitschelt.md]] — Kitschelt, *Perspectives on Politics* 24(4):1781–1804, DOI 10.1017/S1537592726106100 (CC BY-NC, Skytte konferansı); [[raw/articles/2026-12-03_partisan-communications-perceived-polarization-kim-wagner.md]] — Kim & Wagner, *IJPOR* 38(4):edag040, DOI 10.1093/ijpor/edag040
+- Yeni kavramlar (3): [[concepts/prosedurel-kutuplasma.md]] (prosedürel kutuplaşma — Clinton), [[concepts/yapisal-kutuplasma.md]] (yapısal kutuplaşma & parti sistemleri — Kitschelt), [[concepts/algilanan-kutuplasma-iletisim-diyeti.md]] (algılanan kutuplaşma & iletişim diyeti — Kim & Wagner)
+- Sentez sorgusu (1): [[queries/kutuplaşma-dört-katman-2026-12-03.md]] — duygusal / prosedürel / yapısal / algısal katmanlar tek haritada; algı→prosedür nedenselliği ve Türkiye karşılaştırması araştırma boşluğu olarak işaretlendi
+- Yöntem notu: dört özet de Crossref/blog/Cambridge açık metninden; hiçbir gövde içeriği okunamadığı hâlde uydurulmadı — Sınırlılıklar bölümleri bu kısıtı açıkça kaydediyor
+- Künye notu: Clinton makalesinde Crossref yayın tarihi 2026-05-05 (early view), APSA blog tanıtımı 2026-12-03; her iki tarih raw sayfada belirtildi
+
+## [2026-11-30] ingest | KURATOR Haftalık Bülten — Çocuklar ve Dijital Dünya (Hafta 49/2026)
+- Kaynak: doğrudan gündem araştırması — Telegram akışı 20 Kasım'dan beri park hâlinde (`gateway_state=degraded`), son 12 ledger `no_new_links`
+- Raw: [[raw/articles/2026-11-30_cocuk_dijital_kurator_bulteni.md]] — 9.531 kelime, 21 doğrulanmış kaynak + 3 arXiv makalesi
+- Kapsam: 28–30 Kasım penceresi + 24–27 Kasım'da yayımlanıp 28 Kasım sayısında yer almayan 9 kayıt (backlog)
+- Bulgular: EU KIDS Act COM(2026) 681 son geri bildirim haftası (3 Aralık); 15 altı kendi hesabı yok, 13–14 veliye bağlı hesap (günde 1 saat), 13 altı hiç hesap; ZKP zorunlu. EDPS Opinion 36/2026 (24 Kasım) rıza yaşının uyumlulaştırılmasını istiyor. İtalya güvenlik kararnamesi önergesi (17 Kasım, A Haber 28 Kasım): 13 altı tam yasak, 16'ya kadar hesap bağlama, yaş doğrulaması ve mahremiyet açık. ABD: Teksas HB 212 (16 altı yasak, ebeveyn istisnası yok) vs federal GUARDIAN Act (yasak çıkarıldı, veli rızası) vs KIDS Act'a başsavcı preemption muhalefeti (arka plan, 27 Mayıs 2026)
+- Akademik: arXiv 2611.18971 (ses tabanlı yaş tahmininde 13 altı çocukların %2,5–42,5'i "13 üstü" sayıldı; üç sessiz arıza biçimi, hiçbiri durum kodu üretmiyor), 2610.34705 (1.331 çocuk-AI olayı; zarar model kusurundan değil dağıtım/yönetişimden), 2610.33206 (A-GE, IMU tabanlı yaş güvencesi, %93,8 @16 yaş)
+- Türkiye: MEB öğrenci görüntüsü yasağı — veli izni yasağı kaldırmıyor, kınama cezası (27–28 Kasım); TKDF raporu 21 ülkede ~20 milyon çocuk (25 Kasım); A Haber 30 Kasım köşe yazısı AI oyuncak tartışması
+- Doğrulama: tüm tarihler `datePublished`/`article:published_time` ile teyit edildi. Pencere dışı kalan 3 kayıt haber olarak sunulmadı: Yunanistan 15 yaş yasağı (8 Nisan 2026), Australiatimes "yürürlüğe girdi" (gövde 10 Aralık 2025), Hawaii AG mektubu (27 Mayıs 2026)
+- Diferansiyel: `italya`, `texas`, `missouri`, `150`, `ebeveyn denetim`, `21 ülke`, `hr 7757` 28 ve 23 Kasım sayılarında 0 kez geçiyordu → tekrar yok
+- Not: gateway onarılana kadar KURATOR bülteni havuzdan beslenemiyor; bu mod (doğrudan gündem araştırması) geçici değil, yapısal hâle geldi
+
+## [2026-11-28] ingest | EDMO Weekly Pulse — 27 & 19 Kasım 2026
+- Kaynak: https://edmo.eu/pulse/ (son 14 gün: 27 Kasım 2026 "The COP31 failure, and how climate disinformation makes us numb"; 19 Kasım 2026 "How disinformation exploited the Kraków tragedy…")
+- Raw: [[raw/articles/2026-11-27-edmo-weekly-pulse.md]] — COP31 Antalya'da anlaşmasız kapandı; iklim inkârından "çözüm düşmanlığına" kayma (GES hayvanları "kızartır", RES infrasound); Maldita.es–Science Feedback: YouTube %5 demonetize, TikTok %20 erişim kısıtı, 147 itirazın hiçbiri incelenmedi; İspanya seçiminde Vietnam "content farm" ağı; PP/VOX pusula görseli AI; Glucksmann servet iddiası doğru (€460 mlr → €1.128 trl)
+- Raw: [[raw/articles/2026-11-19-edmo-weekly-pulse.md]] — Kraków 7 Kas 2026 saldırısı (6 ölü): Oksiński'nin Ukraynalı ya da solcu/LGBTQ+ olduğu iddiaları; NORDIS fotoğrafın Maksymilian olduğunu doğruladı; EDMO Ireland SynthID filigranlı AI görseller; HDMO Georg Spöttle/Telegram; X Polonya'nın hiçbir ihbarına yanıt vermedi, Musk 240 mn takipçisiyle yanlış içerik amplifikasyonu; Matryoshka İspanya; IBERIFIER rapor 1-2; CO₂ "doygunluk" miti (Heartland); Karadeniz drone anlatıları; J.M. Dougan sızıntısı; CEDMO dijital toplum brief'i
+- Kavram: [[concepts/climate-disinformation.md]] ve [[concepts/ai-generated-disinformation.md]] mevcut sayfalarla bağlandı; yeni kavram açılmadı (iklim dezenformasyonu sayfası güncellenmeli)
+- Doğrulama: her iki sayı da tam metin olarak edmo.eu/publications/<slug> üzerinden çekildi; arşiv listesi 12 sayı (10 Eyl–27 Kas) tarandı, wiki'de Temmuz 24'ten sonra kayıt yok
+- Not: Eylül–Kasım arası 10 sayı (10 Eyl, 17 Eyl, 25 Eyl, 1 Eki, 8 Eki, 15 Eki, 22 Eki, 30 Eki, 5 Kas, 12 Kas) wiki'de eksik — 14 gün penceresi dışında oldukları için bu turda alınmadı; geri doldurma ayrı iş (arşiv sayfa 2-3'te Temmuz–Eylül arası da taranmalı).
+
+## [2026-11-27] ingest | Harvard Dataverse → Military Doctrines külliyatı
+- Kaynak: https://x.com/mlemoglie/status/2126255179028672979 (Marco Le Moglie, 27 Kas 2026)
+- Raw: [[raw/articles/2026-11-27_military-doctrines-nss-corpus-gannon.md]] — Gannon, "Military Doctrines: A Corpus of National Security Strategy Documents", Harvard Dataverse V1 (2026-11-10), DOI 10.7910/DVN/OHOMP8, CC0 1.0
+- Kavram: [[concepts/askeri-doktrin-ve-guvenlik-stratejileri]] oluşturuldu
+- Doğrulama: Dataverse API + DataCite; metadata tablosu (823 satır) indirilip dağılımlar yerel hesaplandı — 586 çekirdek belge, 627 eng / 196 noneng, 37 siber; 2010'lar 383 belgeyle zirve
+- Türkiye: 5 belge (2000 & 2007 savunma beyaz kitabı, 2013 siber strateji, 2019 Stratejik Plan, 2021 yapay zekâ stratejisi)
+- Not: 823 belge / 5 zip PDF toplam ~9 GB; tam metin tek tabloda 54 MB (`nss_fulltext.csv.gz`) — Türkiye-Yunanistan/Rusya ikili tehdit atfı analizi için hazır.
+
+## [2026-11-27] ingest | Cambridge Elements → American Exceptionalism?
+- Kaynak: https://x.com/CUP_PoliSci/status/2126330349626044783 (Cambridge UP Politics, 27 Kas 2026)
+- Raw: [[raw/articles/2026-11-27_american-exceptionalism-nationalization-polarization.md]] — Hjorth, Hopkins & Sigler, "American Exceptionalism? Nationalization and Polarization in Fifteen Democracies", Cambridge Elements: Comparative Political Behavior (2026), DOI 10.1017/9781009687461, açık erişim
+- Kavram: [[concepts/electoral-nationalization]] oluşturuldu (ulusallaşma → hesap verebilirlik kaybı; kurumsal açıklama: alt-ulusal otorite ↑ → ulusallaşma ↓)
+- Ana bulgu: 146.934 seçim sonucu, 14 demokrasi. Ulusallaşma yaygın; ABD yalnızca *zamanlama* bakımından istisnai. Afektif kutuplaşma–düz bilet bağı ülke düzeyinde ABD'ye bağlı.
+- Not: Cambridge Core erişilebilir; künye Crossref ile doğrulandı.
+
+## [2026-11-27] ingest | Twitter/X → Environmental Politics makalesi
+- Kaynak: https://x.com/Env_Pol/status/2125922520360788244 (Env_Pol, 26 Kas 2026)
+- Raw: [[raw/articles/2026-11-26_affective-divisions-and-climate-policy-polarization.md]] — Bäck, Carroll, Renström & Ryan, "Affective divisions and climate policy polarization", Environmental Politics (2026), CC BY 4.0
+- Kavram: [[concepts/climate-policy-polarization]] oluşturuldu (afektif mesafe → iklim tutumu kutuplaşması, GLES 2016–2025)
+- Not: tandfonline PDF Cloudflare bloğu nedeniyle metadata Crossref/OpenAlex + tweet görseli abstract üzerinden; tam metin kurum erişimi (Bilgi kütüphanesi DOI) ile alınmalı.
+
 ## [2026-11-16] ingest | KURATOR Weekly Bulletin (Hafta 47/2026)
 - Raw: [[raw/articles/2026-11-16_cocuk_dijital_kurator_bulteni.md]] — KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 47/2026 açılışı, 14 – 16 Kasım 2026); 89000 byte, 10526 kelime
 - Telegram categorized akışı (14 – 16 Kas): 7 dosya, 22 benzersiz kayıt (KURATOR 13 / AKADEMİK ÖZEL 14 / GENEL 11, çoklu etiket); çocuk-dijital kesişiminde 7 kayıt, bunların yalnızca 2'si güncel politika haberi (Undark 09.11, NYT 05.11). Haber omurgası doğrudan gündem araştırmasıyla kuruldu: 20 ddgs sorgusu + 37 RSS akışı + 26 URL erişim testi.
@@ -2193,3 +2275,109 @@
 ## [2026-11-21] lint | Haftalık bütünlük kontrolü
 - İki bülten dosyası raw/articles'a eklendi, index.md ve bu log güncellendi.
 - Bireysel linkler OKF ardışık düzeni tarafından 17–20 Kasım arasında zaten işlenmişti; yeniden işlenmedi.
+## [2026-11-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-23_why-truth-still-matters-in-an-age-of-misinformatio.md]] — Why Truth Still Matters in an Age of Misinformation
+- Raw: [[raw/articles/2026-11-23_diffracting-methods-in-childhood-research-towards-.md]] — Diffracting Methods in Childhood Research: Towards Otherwise Participatory Research Practices
+- Source files: 2026-11-24_categorized.json
+- Agent: OKF Ingestion Pipeline
+
+
+## [2026-11-26] ingest | Telegram ad-hoc link ingest — Gelman + Altay/Simon
+- Raw: [[raw/articles/2026-11-26_gelman-further-thoughts-partisanship-polarization.md]] — Further thoughts on partisanship and polarization after the midterm elections (Andrew Gelman, 2026-11-26)
+- Raw: [[raw/articles/2026-09-19_altay-misinformation-prevalence-systematic-review.md]] — Rare on screens but on everyone's mind: systematic review of misinformation prevalence/exposure/concentration (Sacha Altay, 2026-09-19, OSF preprint)
+- Raw: [[raw/articles/2026-11-26_x-felix-simon-ai-meta-science.md]] — Felix Simon X thread on AI-driven meta-science (2026-11-26)
+- New: [[concepts/dezenformasyon-yayginligi-ve-yogunlasmasi.md]], [[entities/sacha-altay.md]], [[entities/felix-simon.md]]
+- Updated: [[entities/andrew-gelman.md]] (+source, +link), [[concepts/dezenformasyon-maruziyeti-olcumu.md]] (+prevalence section, +source), [[concepts/negative-partisanship.md]] (+Gelman depolarization bullet, +wikipedia-style links)
+- Notes: Gelman post retrieved via RSS (site is Cloudflare-protected; WP REST and direct HTML return 403). Altay DOI/metadata via Crossref (10.31234/osf.io/sgvr8_v1). Felix Simon thread text via fxtwitter/syndication; infographic transcribed from media.
+- Agent: interactive (Telegram)
+
+## [2026-11-26] ingest | Telegram ad-hoc link — HumanLM (Stanford kullanıcı simülasyonu)
+- Raw: [[raw/articles/2026-02-07_humanlm-simulating-users-state-alignment.md]] — HumanLM: Simulating Users with State Alignment Beats Response Imitation (arXiv:2603.03303v1, 2026-02-07)
+- Kaynak zinciri: https://x.com/HowToPrompt__/status/2125941830953112011 (popüler anlatı) → arXiv PDF tam metin + humanlm.stanford.edu
+- New: [[concepts/kullanici-simulasyonu-ve-gizli-durum-hizalamasi.md]]
+- Updated: [[concepts/sentetik-odak-gruplari.md]] (+G0 katmanına teknik itiraz bölümü), [[concepts/sentetik-populasyonlar.md]] (+LLM sentetik birey katmanı), [[concepts/dijital-ikizler.md]] (+kullanıcı simülasyonu karşıtlığı), [[entities/stanford-university.md]] (+SNAP/Zou/Yang hatları)
+- Not: Tweet'teki "clone a human personality / predict what you'll think before you do" çerçevesi abartılı; makalenin iddiası bağlama verilen yanıtın psikolojik ara değişkenlerle tahmini. Açık kaynak kod: github.com/zou-group/humanlm
+- Agent: interactive (Telegram)
+
+## 2026-11-26 — Ingest: Timoneda, "The Synthetic Imputation Approach" (Political Analysis)
+
+**Kaynak:** X paylaşımı @polanalysis (2125984267310399555) → Cambridge Core aracılığıyla tam metin PDF.
+**Künye:** Joan C. Timoneda (Purdue), *Political Analysis* FirstView 2026, DOI 10.1017/pan.2026.10057, CC BY 4.0, ss. 1–15.
+
+**Yeni sayfalar**
+- `raw/articles/2026-10-14_timoneda-synthetic-imputation-sparse-categories.md`
+- `concepts/sentetik-imputasyon-seyrek-kategoriler.md`
+- `entities/joan-c-timoneda.md`
+
+**Güncellenen sayfalar**
+- `concepts/metin-madenciligi.md` — "gözetimli sınıflandırmanın darboğazı" bölümü + source
+- `concepts/olcum-araclari.md` — sınıflandırıcı temelli ölçümde seyrek kategori sorunu + source
+- `entities/cambridge-university-press.md` — Political Analysis hattı + source
+- `index.md` (215 sayfa), `log.md`
+
+**Teknik notlar**
+- Cambridge Core `aop-cambridge-core/content/view/S1047198726100576` ucu tam metin PDF döndürüyor (Content-Type yanlış etiketli, uzantı `.pdf` verilince PyMuPDF açıyor) → 15 sayfa, 65.7k karakter çıkarıldı.
+- X içeriği için fxtwitter API çalışmıyor; Cambridge/Crossref doğrudan kullanıldı.
+- Wiki'ye işlenen sayısal bulgular: nostalji veri setinde 50 gerçek metinle 0,471 → 0,851 (benchmark 0,822); konuşmalarda 0,561 → 0,923 (benchmark 0,895); SSMBA 50 metinle 0,982 = aşırı-uyum göstergesi.
+
+---
+## [2026-11-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-09-19_rare-on-screens-but-on-everyone-s-mind-a-systemati.md]] — Rare on screens but on everyone's mind: a systematic review of misinformation prevalence, exposure, and concentration
+- Raw: [[raw/articles/2026-11-27_the-synthetic-imputation-approach-using-llms-to-ge.md]] — The Synthetic Imputation Approach: Using LLMs to Generate Synthetic Texts for Underrepresented Categories in Supervised Classification Tasks
+- Raw: [[raw/articles/2026-11-26_further-thoughts-on-partisanship-and-polarization-.md]] — Further thoughts on partisanship and polarization after the midterm elections
+- Raw: [[raw/articles/2026-11-26_felix-simon-ai-ile-meta-bilim-clauded-dashboard-el.md]] — Felix Simon: AI ile meta-bilim — "Clauded dashboard" eleştirisi ve iki iyi örnek
+- Raw: [[raw/articles/2026-02-07_humanlm-simulating-users-with-state-alignment-beat.md]] — HumanLM: Simulating Users with State Alignment Beats Response Imitation
+- Source files: 2026-11-27_001012_ingestion.json, 2026-11-27_categorized.json
+- Agent: OKF Ingestion Pipeline
+
+## [2026-11-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-26_american-exceptionalism-nationalization-and-polari.md]] — American Exceptionalism? Nationalization and Polarization in Fifteen Democracies
+- Raw: [[raw/articles/2026-11-10_military-doctrines-a-corpus-of-national-security-s.md]] — Military Doctrines: A Corpus of National Security Strategy Documents
+- Source files: 2026-11-28_categorized.json
+- Agent: OKF Ingestion Pipeline
+
+
+## [2026-11-28] bulletin | Haftalık Derleme (Hafta 48/2026)
+- KURATOR: [[raw/articles/2026-11-28_cocuk_dijital_kurator_bulteni.md]] — 10 kayıt (1 KURATOR kesişimi), 4.174 kelime
+- AKADEMİK ÖZEL: [[raw/articles/2026-11-28_akademik_ozel.md]] — 10 çalışma, 6.396 kelime
+- Kapsam: 23–28 Kasım 2026; Scrapling erişim testi 11 adres, %54,5 engelli → metadata tabanlı sınıflandırma
+- Kaynaklar: processed_links/2026-11-24_categorized.json, 2026-11-27_categorized.json, 2026-11-28_categorized.json, 2026-11-27_120426_ingestion.json
+- Agent: Weekly Bulletin Integration
+## [2026-12-03] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-02_artificial-intelligence-and-the-future-of-public-o.md]] — Artificial intelligence and the future of public opinion research
+- Raw: [[raw/articles/2025-04-11_social-epistemology-for-individuals-like-us.md]] — Social epistemology for individuals like us
+- Raw: [[raw/articles/2026-11-23_weaponizing-disinformation-elite-disinformation-ma.md]] — Weaponizing disinformation: elite disinformation manipulation and the rise of polarization
+- Raw: [[raw/articles/2025-03-06_ethical-ai-in-social-sciences-research-are-we-gate.md]] — Ethical AI in Social Sciences Research: Are We Gatekeepers or Revolutionaries?
+- Source files: 2026-12-02_batch-user-links-1-nature-ai-public-opinion.json, 2026-12-02_batch-user-links-3.json
+- Agent: OKF Ingestion Pipeline
+
+## [2026-12-03] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-28_ai-augmented-surveys-leveraging-large-language-mod.md]] — AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction
+- Source files: 2026-12-02_batch-user-links-1-ai-augmented-surveys.json
+- Agent: OKF Ingestion Pipeline
+
+## [2026-12-04] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-04_a-measurement-gap-effect-of-survey-instrument-and-.md]] — A Measurement Gap? Effect of Survey Instrument and Scoring on the Partisan Knowledge Gap
+- Raw: [[raw/articles/2026-12-04_vicarious-contact-and-elite-cooperation-the-role-o.md]] — Vicarious Contact and Elite Cooperation: The Role of Bipartisan Legislation in Reducing Affective Polarization and Anti-Democratic Spite
+- Source files: 2026-12-04_batch-user-links-2.json
+- Agent: OKF Ingestion Pipeline
+
+## [2026-12-05] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md]] — Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023
+- Source files: 2026-12-04_bornet-come-together-class-polarisation.json
+- Agent: OKF Ingestion Pipeline
+
+
+## [2026-12-05] bulletin | Haftalık Derleme (Hafta 50/2026)
+- KURATOR: [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md]] — 9 akademik kayıt (0 doğrudan KURATOR), 9 doğrulanmış haber; Scrapling engel oranı 7/9 (%78)
+- AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 9 makale, 3 bölüm + Okuma Listesi
+- Kaynak havuzu: processed_links/2026-12-02..2026-12-05_categorized.json + per-link JSON'lar (title[:70] dedupe)
+- Agent: Weekly Bulletin Integration (cron, 2026-12-05 14:00 UTC)
+
+## [2026-12-05] correction | Haftalık Derleme düzeltmeleri (Hafta 49)
+- **Çift tetikleme:** Haftalık iş iki gateway profilinde aynı anda (14:00 UTC) çalıştı. Birinci koşu 14:05'te commit + 14:08'de e-posta gönderdi; ikinci koşu aynı dosyalar üzerinde çalıştı.
+- **E-posta tutarsızlığı:** Gönderilen e-postanın gövde özeti birinci koşunun KURATOR metnini, ekleri ise ikinci koşunun yazdığı dosyaları taşıdı (KURATOR 47.134 B, AKADEMİK 37.719 B). İkinci e-posta **gönderilmedi**.
+- **Hafta numarası düzeltmesi:** 2026-12-05 ISO hafta **49** (isocalendar). Dosya başlığı ve index kaydı "Hafta 50"den 49'a çekildi.
+- **Kayıt sayısı düzeltmesi:** Havuzdaki 9. kayıt (Goetze, *RMAL* 5(3):100392) 7 Kasım 2026 sayısında tam ÖZET ile yayımlandığı için **tekrar** olarak işaretlendi → tekil kayıt **8**.
+- KURATOR: [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md]] — 6.440 kelime; AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 8 çalışma
+- Agent: Weekly Bulletin Integration (ikinci koşu)
