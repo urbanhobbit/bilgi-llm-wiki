@@ -1,0 +1,70 @@
+---
+type: query
+title: 'Parti İçi Kutuplaşma ve Kanıt Standardı — 6 Aralık 2026 Ingest Sentezi'
+description: '6 Aralık 2026'da X''te paylaşılan iki kaynak (Legein/Young/de-Wit 2026 JEPOP ve NASEM 2019) birbirinden bağımsız görünüyor, ama birlikte aynı epistemik soruyu kuruyor: bir toplumsal/kurumsal ölçüm iddiasının hangi standartla doğrulanacağı. Parti içi kutuplaşma ölçümü, reprodüsibilite-replike edilebilirlik ayrımının somut siyaset bilimi test alanı.'
+tags:
+- kurator
+- polarisation
+- synthesis
+- query
+- metodoloji
+timestamp: '2026-12-06T06:30:00Z'
+created: 2026-12-06
+updated: 2026-12-06
+sources:
+- raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md
+- raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md
+related:
+- parti-ici-fraksiyonlar
+- duygusal-kutuplasma
+- reprodusibilite-ve-replike-edilebilirlik
+- arastirma-seffafligi-ve-acik-bilim
+- siyaset-bilimi-metodolojisi
+---
+
+# Parti İçi Kutuplaşma ve Kanıt Standardı (6 Aralık 2026)
+
+## Neden Bu Sentez
+
+6 Aralık 2026'da Emre'nin paylaştığı üç X iletisi (dört link, biri tekrar) iki farklı kaynağa çıkıyor: bir siyaset bilimi makalesi ve bir bilim felsefesi/politikası raporu. İlk bakışta ilgisizler — biri parti fraksiyonları, diğeri bilimsel yöntem. Ama birlikte okunduğunda **aynı soruyu iki uçtan** kuruyorlar: *bir siyaset bilimi ölçümü ne zaman "doğrulanmış" sayılır?*
+
+## İki Kaynak, Tek Soru
+
+**A. Ölçülen olgu — parti içi kutuplaşma**
+Legein, Young & de-Wit (2026, *JEPOP*). MHP UK Polarization Tracker, üç dalga (Tem 2023 – Eki 2024). İşçi ve Muhafazakâr Parti fraksiyonları arasında net duygusal kutuplaşma; kutuplaşma parti reformu tercihini **fraksiyon kimliğinden bağımsız** yorduyor; seçmen reformun fraksiyonel dağıtımsal sonucunu hesaplayabiliyor (sofistikasyon); kutuplaşma yozlaştırıcı fraksiyonalizme geçişi hızlandırıyor. → [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md]]
+
+**B. Doğrulama standardı — reprodüsibilite vs. replike edilebilirlik**
+NASEM (2019). Aynı veri+aynı kod = reprodüsibilite; aynı soru+farklı çalışma = replike edilebilirlik. Replike edilemezlik bazen keşfin öncüsü. Öneriler dört aktöre dağıtılmış (araştırmacı/kurum/dergi/foncu) → sistem tasarımı sorunu. → [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md]]
+
+## Bağ: Ölçüm Nesnesi Epistemik Olarak Kaygan
+
+Parti içi kutuplaşma, NASEM'in ayrımının **somut stres testi**. Neden:
+
+1. **Fraksiyon sınırı ölçüm tercihidir, olgu değil.** "Corbyn vs Starmer" eksenini nasıl tanımladığınız (kendini tanımlama mı, oy tercihi mi, lider onayı mı) duygusal kutuplaşma skorunu değiştirir. Aynı veride farklı eksen tanımıyla farklı skor → **reprodüsibilite** sorunu.
+2. **Aynı soruyu farklı ülkede ölçmek replikasyon değil, yeni bir ölçüm.** Türkiye'de fraksiyonel hoşnutsuzluk çapraz oy değil çekimserlik üretiyor (yüksek parti disiplini). Aynı feeling thermometer ölçeği aynı yapıyı vermez → **replike edilebilirlik** sorunu; ama NASEM'in deyimiyle bu "başarısızlık" mekanizma hakkında bilgi taşır.
+3. **Panel tasarımı zamanla reprodüse edilemez.** Üç dalga, Temmuz 2023 – Ekim 2024 Britanya siyaseti; o siyasal konjonktür (Johnson sonrası, Sunak hükümeti) tekrarlanamaz. Bulgu bu nedenle "genel bir yasa" değil **koşullu bir gözlem**.
+
+Yani A'nın iddiası B'nin standartlarıyla okunduğunda daha zayıf değil, **daha kesin** hale geliyor: ne iddia ettiğini ve neyi iddia etmediğini biliyorsunuz.
+
+## Ters Yön: Kanıt Standardı da Siyasal
+
+NASEM'in "sistem tasarımı" çerçevesi, parti içi kutuplaşma literatürüne ters bir soru getiriyor: **araştırma altyapısı da fraksiyonel olabilir mi?** Bilimsel topluluk içinde (yöntem okulları, dergi ağları, atıf klikleri) parti fraksiyonlarına benzer alt-grup düşmanlıkları varsa, "replikasyon başarısız" hükmünün kendisi taraflı olabilir. Bu, KURATOR için spekülatif ama verimli bir hipotez — `confidence: low`.
+
+## Boşluklar
+
+1. **Türkiye'de parti içi kutuplaşma ölçümü yok.** CHP içi reform/statüko hattı, AKP içi klikler, İYİ Parti'nin MHP'den kopuşu — fraksiyon kimliği açıkça beyan edilebilen bir anket düzeneği kurulabilir. KURATOR'ün en doğrudan araştırma fırsatı.
+2. **Panel → nedensellik tanımlaması.** İki makale ailesi de boylamsal gözlem; doğal deney (fraksiyon liderinin beklenmedik çekilmesi) tasarlanabilir.
+3. **AI aracılı ölçümde reprodüsibilite.** LLM ile metin sınıflandırma / ölçek kodlaması yapan çalışmalarda model sürümü ve prompt loglanmazsa reprodüsibilite iddiası boştur. KURATOR pipeline'ının kendi dokümantasyonu bunun örneği.
+4. **Ölçüm artefaktı ↔ kutuplaşma köprüsü.** KURATOR'ün ölçüm dosyası (anket aracı etkisi, LLM retrodiction) ile bu literatür doğrudan birleştirilebilir: kutuplaşma düzeyinin ölçüm aracına duyarlılığı test edilmemiş.
+
+## İlgili
+
+- [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit 2026)]]
+- [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]]
+- [[raw/articles/2024-03-13_affective-polarization-within-parties-factional-ho.md|Affective Polarization Within Parties (Young & de-Wit 2024)]]
+- [[concepts/parti-ici-fraksiyonlar.md|Parti İçi Fraksiyonlar ve Fraksiyonel Duygusal Kutuplaşma]]
+- [[concepts/reprodusibilite-ve-replike-edilebilirlik.md|Reprodüsibilite ve Replike Edilebilirlik]]
+- [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+- [[queries/kutuplasma-dort-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]]
