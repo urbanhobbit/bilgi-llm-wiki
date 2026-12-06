@@ -1,3 +1,16 @@
+## [2026-12-06] ingest | Parti içi kutuplaşma (JEPOP) + NASEM replikasyon raporu — ad-hoc X drop
+
+- **Kaynak:** 3 tekil X iletisi (4 link, biri tam tekrar) → 2 tekil DOI.
+  - @jacksantucci + @aaiashn → **aynı makale** `10.1080/17457289.2026.2764146`
+  - @mrkm_a → `10.17226/25303` (NASEM 2019, yeni makale değil — kavramsal referans)
+- **Raw 1:** [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md]] — Legein, Young & de-Wit, *JEPOP* Vol 0 No 0, ss. 1–25, online 2026-12-01. Green OA (VUBIR AAM açık). MHP UK Polarization Tracker, 3 dalga (Tem 2023 – Eki 2024). Bulgular: parti içi duygusal kutuplaşma parti reformu desteğini fraksiyon kimliğinden **bağımsız** yordar; seçmen reformun fraksiyonel sonucunu hesaplıyor (sofistikasyon); kutuplaşma işbirlikçi→yozlaştırıcı fraksiyonalizm geçişini hızlandırır; Sosyal Kimlik Kuramı rafine edilmeli; parti içi dinamikler sistem düzeyinde yeni kutuplaşma motoru.
+- **Raw 2:** [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md]] — NASEM, ISBN 978-0-309-48616-3. Reprodüsibilite (aynı veri+kod) vs. replike edilebilirlik (aynı soru+farklı çalışma) ayrımı; replike edilemezlik bazen keşfin öncüsü; öneriler 4 aktöre (araştırmacı/kurum/dergi/foncu) → sistem tasarımı sorunu. Kapalı DOI ama NAP ücretsiz PDF.
+- **Yeni kavram 1:** [[concepts/reprodusibilite-ve-replike-edilebilirlik.md]]
+- **Yeni kavram 2:** [[concepts/arastirma-seffafligi-ve-acik-bilim.md]]
+- **Güncellenen kavram:** [[concepts/parti-ici-fraksiyonlar.md]] — "Parti reformu: ölçümden sonuca" bölümü eklendi; updated 2026-12-06. Not: bu makale, wiki'de zaten var olan Young & de-Wit (2024) ölçüm çalışmasının **devamı** — aynı Cambridge ekibi + Legein. İkisi birlikte bir araştırma programı.
+- **Sentez:** [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md]] — parti içi kutuplaşma ölçümünü NASEM ayrımının stres testi olarak okur (fraksiyon sınırı = ölçüm tercihi → reprodüsibilite; ülke/konjonktür farkı → replike edilebilirlik). Ters hipotez: kanıt standardının kendisi fraksiyonel olabilir mi (confidence: low).
+- **Not:** Crossref abstract boştu; OpenAlex `abstract_inverted_index` ile tam özet alındı. Fxtwitter ile tweet metinleri okundu. Concept çakışma kontrolü yapıldı (136 kavram) — yeni kavram oluşturmak yerine mevcut `parti-ici-fraksiyonlar` güncellendi.
+
 ## [2026-12-05] ingest | EDMO Weekly Pulse — 3 Aralık 2026
 - Kaynak: https://edmo.eu/pulse/ → https://edmo.eu/publications/stop-the-grinches-debunking-and-pre-bunking-christmas-disinformation/
 - Raw: [[raw/articles/2026-12-03-edmo-weekly-pulse.md]] — "Stop the Grinches: Debunking and Pre-bunking Christmas Disinformation"
