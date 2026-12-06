@@ -9,7 +9,7 @@ tags:
 - kutuplasma
 timestamp: '2026-07-31T00:00:00Z'
 created: '2026-07-31'
-updated: '2026-11-26'
+updated: '2026-12-06'
 sources:
 - raw/articles/2026-10-14_timoneda-synthetic-imputation-sparse-categories.md
 related: []
@@ -25,6 +25,10 @@ Kutuplaşma araştırmalarında kullanılan ölçüm araçları: termometreler, 
 - **Bankert & Zingher (2026):** Partizanlik-kutuplaşma ilişkisi kullanılan ölçüm aracına göre önemli ölçüde değişiyor; bulgular araca bağımlı.
 - **Holliday (2026):** Kesitsel anketler, panel verisi olmadan hardening/churn ayrımını yapamaz — ölçüm tasarımı kritik.
 
+## LLM tabanlı ölçümde araç etkisi
+
+Sınıflandırıcı temelli ölçümde araç etkisi bir adım daha ağırlaşıyor: Timoneda & Vallejo Vera (2026), **model/prompt tercihinin aşağı akış regresyon katsayısının işaretini çevirebildiğini** gösteriyor. Bu, Bankert & Zingher'in "bulgular araca bağımlı" tespitinin LLM versiyonu — ama sonucu daha ciddi: araç seçimi sadece etki büyüklüğünü değil, **etkinin yönünü** değiştirebilir. Düzeltme için gold-labeled alt-örneklem + olasılıksal standart gerekli. → [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-07-23_partisan-hearts-polarized-minds.md|Partisan Hearts, Polarized Minds?]]
 - [[raw/articles/2026-07-31_changing-partisanship-contributes-significantly-to.md|Changing Partisanship Contributes Significantly to Rising Affective Polarization]]
@@ -34,3 +38,5 @@ Kutuplaşma araştırmalarında kullanılan ölçüm araçları: termometreler, 
 Anket aracına bağımlılığın metin-kodlama karşılığı: **etiketli veri miktarına bağımlılık**. Seyrek bir kategori (ör. "nostaljik söylem", "dezenformasyon") az örnekle kodlandığında sınıflandırıcı hem eğitimde hem değerlendirmede zayıflıyor; ölçüm hatası aşağı-akış tahminlere taşınıyor. Timoneda (2026) bu hatayı **sentetik imputasyon** ile eğitim öncesinde azaltmayı öneriyor; Egami vd. (2023) DSL ise eğitim sonrasında düzeltme yapıyor. İkisi farklı aşamalarda çalıştığı için tamamlayıcı — ayrıntı: [[concepts/sentetik-imputasyon-seyrek-kategoriler.md]]
 
 Temel uyarı: sentetik artırma, ölçüm aracının kendisini iyileştirmez; yalnızca az örnekli kategoride varyansı düşürür. Kategori tanımının kuramsal geçerliliği ayrı bir soru olarak durur (bkz. [[concepts/kuram-operasyonellestirme-llm.md]]).
+- [[raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md|Replicability, Reproducibility, and Robustness in Research with LLMs (Timoneda & Vallejo Vera 2026)]]
+- [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
