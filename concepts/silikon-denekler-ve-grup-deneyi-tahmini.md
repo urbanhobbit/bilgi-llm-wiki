@@ -26,7 +26,7 @@ confidence: medium
 
 ## Tanım
 
-**Silikon deneck** (silicon subject), bir deney muamelesine insan yerine yanıt veren LLM simülasyonudur. Soru şudur: bu simülasyonlar insan katılımcıların yerini alabilir mi — ve alabiliyorsa **hangi bakımdan**?
+**Silikon denek** (silicon subject), bir deney muamelesine insan yerine yanıt veren LLM simülasyonudur. Soru şudur: bu simülasyonlar insan katılımcıların yerini alabilir mi — ve alabiliyorsa **hangi bakımdan**?
 
 Zhu vd. (2026), Kertzer vd. (2022) dış politika deneylerinde insan ve silikon yanıtlarını karşılaştırarak cevabı üç parçaya bölüyor.
 
