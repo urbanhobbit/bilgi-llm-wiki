@@ -737,4 +737,6 @@
 - [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
 - [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md|Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023]]
 - [[raw/articles/2026-12-07_measuring-emotion-in-surveys-comparing-self-report.md|Measuring Emotion In Surveys: Comparing Self-Reports, Human Coders, And Large Language Models]]
+- [[raw/articles/2026-12-07_comparing-partisan-affective-polarization-across-c.md|Comparing partisan affective polarization across countries: (affectively) polarized pluralism versus bipolar bloc division]]
+- [[raw/articles/2026-12-07_gossip.md|Gossip]]
 

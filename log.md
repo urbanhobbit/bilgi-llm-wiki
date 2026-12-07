@@ -2428,3 +2428,9 @@
 - Source files: 2026-12-07_batch-user-links-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-07] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-07_comparing-partisan-affective-polarization-across-c.md]] — Comparing partisan affective polarization across countries: (affectively) polarized pluralism versus bipolar bloc division
+- Raw: [[raw/articles/2026-12-07_gossip.md]] — Gossip
+- Source files: 2026-12-07_batch-user-links-2.json, 2026-12-07_batch-user-links-3.json
+- Agent: OKF Ingestion Pipeline
+
