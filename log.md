@@ -1,3 +1,13 @@
+## [2026-12-07] ingest | KURATOR Haftalık Bülten — Çocuklar ve Dijital Dünya (Hafta 50/2026)
+- Kaynak: doğrudan gündem araştırması (ddgs + urllib) + arXiv/Semantic Scholar; Telegram havuzu bu hafta **27 boş tarama**, doğrudan KURATOR kaydı **0**
+- Raw: [[raw/articles/2026-12-07_cocuk_dijital_kurator_bulteni.md]] — 11.894 kelime, 7 akademik kaynak, 9 doğrulanmış haber/rapor, 2 resmî Türkiye kaynağı
+- Tez: "kaçış açığı" — dört yargı alanı (BK, AU, AB, TR) aynı hafta kapı kurdu; kaç çocuğu durdurduğunu ölçen yok. AU birinci yılı: Meta 1,5 mn hesap kaldırdı ama bağımsız saha 3. ayda onda dokuzun hâlâ kullandığını buldu
+- Akademik: Nansen vd. (sneaking, arXiv 2605.00368), Ma vd. (age assurance sosyoteknik, 85 yayın, 2609.13598), Jiao vd. (1.331 çocuk-AI olayı, 2610.34705), Liao vd. (MIRROR-Eval, refakatçi botlar yüksek zarar, 2610.39782), Figueira vd. (sohbet botu yaş kapısı, 2602.10251), Ramokapane vd. (child-fit security, 2606.17957), Kale vd. (AI-CSAM 15 açık problem, 2607.05407)
+- Haber: BK 16 yaş yasağı (2027 baharı, Nandy ~12 platform, Ofcom 4 yöntem); AU Meta 1,5 mn + 109 mn $ ceza; AB Konseyi 1 Aralık uzlaşması (okul saati + 22.00–08.00 penceresi silindi, AI refakatçi tanımı); AB AI Act 9. yasak (35 mn €/%7, ilk gün 4 şirkete DSA talebi); Harvard/Dartmouth/NWEA telefon yasağı (3,3 mn öğrenci, +0,01 SD); RAND/JAMA Psychiatry ergen depresyonu −%25, tedavi %41,8→%52,2; Amnesty + KidD KIDS Act görüşleri; TR 15 yaş rejimi + TETZ 2027
+- Türkiye: e-Devlet belirteci mahremiyet açısından BK sepetinden üstün ama **tek yöntem**; ayrıştırılmış hizmet (sonsuz kaydırma yasağı) dünyada en iddialı, denetimi tanımsız; 5 haftada sıfır kamuya açık uyum verisi; 31 Mart 2027 dalgası riski
+- Kavram: yeni sayfa açılmadı (concept/entity taraması ayrı turda)
+- Doğrulama: her haberin tarihi sayfa künyesinden okundu; Telegraph 402 / NYT 403 / Fasken 403 / milliyet-trthaber 404 — çapraz doğrulama yapıldı; "%40 CSAM ihbar artışı" ve "e-Devlet ekranı kapandı" iddiaları doğrulanamadığı için **bültene alınmadı**
+
 ## 2026-12-06 — Silikon Denekler ve Grup Deneyi Tahmini
 
 **Kaynak:** @aaiashn tweet'i (2129549879378915728) → arXiv:2611.36776

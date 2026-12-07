@@ -1,6 +1,6 @@
 |# Wiki Index
 
-> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-12-05 | Total pages: 224
+> KURATOR veritabanından oluşturulmuş bilgi tabanı. Last updated: 2026-12-07 | Total pages: 225
 
 ## Entities
 - [[entities/joan-c-timoneda.md]] — Purdue, metin-madenciliği ve LLM ölçümü
@@ -104,6 +104,7 @@
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]] — veri/kod paylaşımı, ön-kayıt, ön-baskı, açık erişim; sorun bireysel ahlak değil sistem tasarımı (araştırmacı/kurum/dergi/foncu)
 - [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]] — birebir çıktı eşitliği yanlış standart; dağılıma dayalı olasılıksal standart; ölçüm tercihi regresyon katsayısının işaretini çevirebilir (Timoneda & Vallejo Vera 2026)
 ## Raw Articles
+- [[raw/articles/2026-12-07_cocuk_dijital_kurator_bulteni.md|KURATOR Haftalık Bülten: Çocuklar ve Dijital Dünya (Hafta 50/2026, 1–7 Aralık)]] — BK 16 yaş yasağı (2027 baharı, Ofcom 4 yaş kontrolü yöntemi), Avustralya birinci yıl (Meta 1,5 mn hesap ama onda dokuz hâlâ kullanıyor), AB Konseyi ilk KIDS Act uzlaşması (okul saatleri yasağı ve gece penceresi silindi), AB AI Act 9. yasak (çıplaklaştırma/CSAM, 2 Aralık), okul telefon yasakları (+0,01 SD), ergen depresyonunda %25 düşüş; tez: "kaçış açığı" — kapılar kuruldu, kanıt kapının arkasında; Türkiye e-Devlet belirteç modeli güçlü, uyum verisi sıfır
 - [[raw/articles/2026-12-06_replicability-reproducibility-robustness-llm-timoneda.md|Replicability, Reproducibility, and Robustness in Political and Social Science Research with LLMs (Timoneda & Vallejo Vera)]] — OUP kitabı 5. bölüm; LLM varyansı downstream regresyonun işaretini çevirebilir; encoder/decoder ayrı varyasyon testi, hata-yapısı analizi, gold-label düzeltme + open-weight stacked ensemble; veri/kod açık
 - [[raw/articles/2026-12-06_within-party-affective-polarization-party-factions.md|Within-party Affective Polarization, Party Factions and Party Reforms (Legein, Young & de-Wit, JEPOP 2026)]] — parti içi duygusal kutuplaşma parti reformu tercihini fraksiyon kimliğinden bağımsız yordar; kutuplaşma işbirlikçi→yozlaştırıcı fraksiyonalizm geçişini hızlandırır; Sosyal Kimlik Kuramı rafine edilmeli (MHP UK Tracker, 3 dalga)
 - [[raw/articles/2019-09-20_reproducibility-and-replicability-in-science-nasem.md|Reproducibility and Replicability in Science (NASEM 2019)]] — konsensüs raporu: iki doğrulama standardının kesin tanımı; dört aktöre dağıtılmış öneriler; Kongre talebiyle üretilmiş bilim politikası belgesi
