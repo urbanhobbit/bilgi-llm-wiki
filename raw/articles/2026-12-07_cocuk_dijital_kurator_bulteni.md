@@ -3,7 +3,7 @@
 **Tarih:** 2026-12-07
 **Hafta:** 50/2026 (ISO hafta)
 **Kapsam:** 1–7 Aralık 2026 (Hafta 49 sayısının kapanışından — 5 Aralık 14:00 — bu yana geçen dilim **dahil**, çünkü Hafta 49 sayısı 5 Aralık'ta üretildi ve 1–4 Aralık'taki üç gelişmeyi kapsamadı; bu sayı o boşluğu kapatıyor)
-**Havuz:** Telegram akışı bu hafta **27 boş tarama** üretti (1–7 Aralık, sabah ve öğle turları), **doğrudan KURATOR kaydı sıfır**. Beslenen tek iki kayıt 4 Aralık'taki "inline backfill"den geldi: biri akademik (Shen-Sood-Weitzel, *POQ* — Hafta 49 sayısında işlendi), diğeri KURATOR etiketli ama **çocuk/dijital ekseninde olmayan** bir X gönderisi (iki partili yasama üzerine "vicarious contact"). Bu nedenle bülten, Hafta 49'da kurulan yöntemle — **doğrudan gündem araştırması + haftanın hakemli literatürü** — inşa edildi: **7 hakemli/academic kaynak**, **9 doğrulanmış haber ve rapor**, **2 resmî Türkiye kaynağı**.
+**Havuz:** Telegram akışı bu hafta **27 boş tarama** üretti (1–7 Aralık, sabah ve öğle turları), **doğrudan KURATOR kaydı sıfır**. Beslenen tek iki kayıt 4 Aralık'taki "inline backfill"den geldi: biri akademik (Shen-Sood-Weitzel, *POQ* — Hafta 49 sayısında işlendi), diğeri KURATOR etiketli ama **çocuk/dijital ekseninde olmayan** bir X gönderisi (iki partili yasama üzerine "vicarious contact"). Bu nedenle bülten, Hafta 49'da kurulan yöntemle — **doğrudan gündem araştırması + haftanın hakemli literatürü** — inşa edildi: **7 hakemli/akademik kaynak**, **9 doğrulanmış haber ve rapor**, **2 resmî Türkiye kaynağı**.
 **Hazırlayan:** KURATOR Araştırma Ekibi
 **Önceki sayı:** `2026-12-05_cocuk_dijital.md` (Hafta 49 — Amazon/eBay yapay zekâ oyuncak çekilişi, Avustralya'nın birinci yılı, AB KIDS Act SSS'i, Kaspersky kimlik avı uyarısı)
 
