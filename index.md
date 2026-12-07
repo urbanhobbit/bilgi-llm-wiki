@@ -736,4 +736,5 @@
 - [[queries/parti-ici-kutuplasma-kanit-standardi-2026-12-06.md|Parti İçi Kutuplaşma ve Kanıt Standardı (6 Aralık 2026)]] — parti içi kutuplaşma ölçümü, reprodüsibilite/replike edilebilirlik ayrımının stres testi; kanıt standardının kendisi taraflı olabilir mi
 - [[queries/kutuplaşma-dört-katman-2026-12-03.md|Kutuplaşmanın Dört Katmanı (3 Aralık 2026)]] — duygusal / prosedürel / yapısal / algısal katmanların tek haritada sentezi
 - [[raw/articles/2026-12-01_come-together-no-sign-of-polarisation-in-political.md|Come together(?) No sign of polarisation in political attitudes by occupational class in Europe 2002–2023]]
+- [[raw/articles/2026-12-07_measuring-emotion-in-surveys-comparing-self-report.md|Measuring Emotion In Surveys: Comparing Self-Reports, Human Coders, And Large Language Models]]
 

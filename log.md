@@ -2423,3 +2423,8 @@
 - **Kayıt sayısı düzeltmesi:** Havuzdaki 9. kayıt (Goetze, *RMAL* 5(3):100392) 7 Kasım 2026 sayısında tam ÖZET ile yayımlandığı için **tekrar** olarak işaretlendi → tekil kayıt **8**.
 - KURATOR: [[raw/articles/2026-12-05_cocuk_dijital_kurator_bulteni.md]] — 6.440 kelime; AKADEMİK ÖZEL: [[raw/articles/2026-12-05_akademik_ozel.md]] — 8 çalışma
 - Agent: Weekly Bulletin Integration (ikinci koşu)
+## [2026-12-07] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-07_measuring-emotion-in-surveys-comparing-self-report.md]] — Measuring Emotion In Surveys: Comparing Self-Reports, Human Coders, And Large Language Models
+- Source files: 2026-12-07_batch-user-links-1.json
+- Agent: OKF Ingestion Pipeline
+
