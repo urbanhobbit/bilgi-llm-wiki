@@ -739,4 +739,5 @@
 - [[raw/articles/2026-12-07_measuring-emotion-in-surveys-comparing-self-report.md|Measuring Emotion In Surveys: Comparing Self-Reports, Human Coders, And Large Language Models]]
 - [[raw/articles/2026-12-07_comparing-partisan-affective-polarization-across-c.md|Comparing partisan affective polarization across countries: (affectively) polarized pluralism versus bipolar bloc division]]
 - [[raw/articles/2026-12-07_gossip.md|Gossip]]
+- [[raw/articles/2026-12-08_less-human-in-herds-social-crowding-contributes-to.md|Less Human in Herds: Social Crowding Contributes to Dehumanization]]
 

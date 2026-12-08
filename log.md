@@ -2434,3 +2434,8 @@
 - Source files: 2026-12-07_batch-user-links-2.json, 2026-12-07_batch-user-links-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-08] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-08_less-human-in-herds-social-crowding-contributes-to.md]] — Less Human in Herds: Social Crowding Contributes to Dehumanization
+- Source files: 2026-12-07_batch-user-links-4.json
+- Agent: OKF Ingestion Pipeline
+
