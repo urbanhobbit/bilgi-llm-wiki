@@ -87,3 +87,14 @@ Ayrıca Türkiye'deki anket araştırması pratiği için: metin verisi (açık 
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
 - [[concepts/yapay-zeka-ile-bilimsel-modelleme.md|Yapay Zekâ ile Bilimsel Modelleme]]
 - [[raw/articles/2026-10-14_timoneda-synthetic-imputation-sparse-categories.md|Timoneda — Synthetic Imputation for Sparse Categories]] — aynı yazarın wiki'deki diğer çalışması
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/joan-c-timoneda.md|Joan C. Timoneda]]

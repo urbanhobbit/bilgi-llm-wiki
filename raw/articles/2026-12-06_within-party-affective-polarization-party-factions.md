@@ -82,3 +82,12 @@ Türkiye'de parti içi fraksiyonlar (AKP içi klikler, CHP'deki reform/statüko 
 - [[concepts/partizan-kimlik.md|Partizan Kimlik]]
 - [[concepts/yapisal-kutuplasma.md|Yapısal Kutuplaşma ve Parti Sistemleri]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]

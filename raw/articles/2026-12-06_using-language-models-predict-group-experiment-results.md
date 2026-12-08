@@ -78,3 +78,10 @@ Türkiye'de deneysel siyaset bilimi altyapısı (katılımcı havuzu, laboratuva
 - [[concepts/sentetik-odak-gruplari.md|Sentetik Odak Grupları]] — grup etkileşimi simülasyonunun kampanya versiyonu
 - [[concepts/olcum-araclari.md|Ölçüm Araçları]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/arxiv-org.md|arXiv]]

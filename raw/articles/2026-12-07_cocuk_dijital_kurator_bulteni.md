@@ -551,3 +551,28 @@ YEĞİTEK'in Podgorica'dan başlattığı TETZ 2027 dizisi (Karadağ, Özbekista
 
 *Bu bülten KURATOR Araştırma Ekibi tarafından 7 Aralık 2026'da hazırlanmıştır. Kaynakların erişim durumu her kayıt için ayrıca belirtilmiştir; doğrulanamayan iddialar bültene alınmamıştır. Haftalık havuz Telegram akışına dayanır; bu hafta akış boş olduğu için içerik doğrudan gündem araştırması ve hakemli literatürden üretilmiştir.*
 
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation (Yapay Zeka Dezenformasyonu)]]
+- [[concepts/cocuk-dijital-katilim.md|Çocukların Dijital Katılımı]]
+- [[concepts/cocuk-istismari.md|cocuk-istismari]]
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/tavsan-deligi-etkisi.md|Tavşan Deliği Etkisi (Rabbit Hole Effect)]]
+- [[concepts/yapay-zeka-cocuk-guvenlik.md|Yapay Zeka ve Çocuk Güvenliği]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/aura-com.md|Aura]]
+- [[entities/european-commission.md|European Commission]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/www-mollyrosefoundation-org.md|Molly Rose Foundation]]
+- [[entities/youtube.md|YouTube]]

@@ -77,3 +77,9 @@ Türkiye'de "reprodüsibilite" tartışması henüz kurumsal dile çevrilmedi. T
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 - [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
 - [[raw/articles/2026-04-23_read-the-paper-write-the-code-agentic-reproduction.md|Read the Paper, Write the Code: Agentic Reproduction]]
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
