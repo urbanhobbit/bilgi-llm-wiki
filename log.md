@@ -2439,3 +2439,11 @@
 - Source files: 2026-12-07_batch-user-links-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-09] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2019-01-01_how-many-people-live-in-political-bubbles-on-socia.md]] — How Many People Live in Political Bubbles on Social Media? Evidence From Linked Survey and Twitter Data
+- Raw: [[raw/articles/2026-09-17_a-research-agenda-for-making-evidence-useful-usabl.md]] — A research agenda for making evidence useful, usable and used in policymaking
+- Raw: [[raw/articles/2026-11-02_polarization-and-responsiveness-in-local-legislatu.md]] — Polarization and Responsiveness in Local Legislatures in the United States
+- Raw: [[raw/articles/2026-09-30_the-moral-mechanism-of-norms-and-political-polariz.md]] — The Moral Mechanism of Norms and Political Polarization
+- Source files: 2026-12-08_batch-user-links-3.json, 2026-12-08_batch-user-links-4.json
+- Agent: OKF Ingestion Pipeline
+

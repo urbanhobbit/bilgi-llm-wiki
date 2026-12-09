@@ -740,4 +740,8 @@
 - [[raw/articles/2026-12-07_comparing-partisan-affective-polarization-across-c.md|Comparing partisan affective polarization across countries: (affectively) polarized pluralism versus bipolar bloc division]]
 - [[raw/articles/2026-12-07_gossip.md|Gossip]]
 - [[raw/articles/2026-12-08_less-human-in-herds-social-crowding-contributes-to.md|Less Human in Herds: Social Crowding Contributes to Dehumanization]]
+- [[raw/articles/2019-01-01_how-many-people-live-in-political-bubbles-on-socia.md|How Many People Live in Political Bubbles on Social Media? Evidence From Linked Survey and Twitter Data]]
+- [[raw/articles/2026-09-17_a-research-agenda-for-making-evidence-useful-usabl.md|A research agenda for making evidence useful, usable and used in policymaking]]
+- [[raw/articles/2026-11-02_polarization-and-responsiveness-in-local-legislatu.md|Polarization and Responsiveness in Local Legislatures in the United States]]
+- [[raw/articles/2026-09-30_the-moral-mechanism-of-norms-and-political-polariz.md|The Moral Mechanism of Norms and Political Polarization]]
 
