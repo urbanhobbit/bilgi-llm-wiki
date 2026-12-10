@@ -2447,3 +2447,10 @@
 - Source files: 2026-12-08_batch-user-links-3.json, 2026-12-08_batch-user-links-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-10] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-08_who-is-falling-for-foreign-influence-studying-how-.md]] — Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter
+- Raw: [[raw/articles/2024-05-15_varieties-of-values-moral-values-are-uniquely-divi.md]] — Varieties of Values: Moral Values Are Uniquely Divisive
+- Raw: [[raw/articles/2026-01-19_extended-inductive-thematic-analysis-for-the-digit.md]] — Extended Inductive Thematic Analysis for the Digital Era: How Researchers Integrate AI and Traditional Digital Tools, and Why We Need a New Framework
+- Source files: 2026-12-10_batch-user-links-3.json
+- Agent: OKF Ingestion Pipeline
+

@@ -744,4 +744,7 @@
 - [[raw/articles/2026-09-17_a-research-agenda-for-making-evidence-useful-usabl.md|A research agenda for making evidence useful, usable and used in policymaking]]
 - [[raw/articles/2026-11-02_polarization-and-responsiveness-in-local-legislatu.md|Polarization and Responsiveness in Local Legislatures in the United States]]
 - [[raw/articles/2026-09-30_the-moral-mechanism-of-norms-and-political-polariz.md|The Moral Mechanism of Norms and Political Polarization]]
+- [[raw/articles/2026-12-08_who-is-falling-for-foreign-influence-studying-how-.md|Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter]]
+- [[raw/articles/2024-05-15_varieties-of-values-moral-values-are-uniquely-divi.md|Varieties of Values: Moral Values Are Uniquely Divisive]]
+- [[raw/articles/2026-01-19_extended-inductive-thematic-analysis-for-the-digit.md|Extended Inductive Thematic Analysis for the Digital Era: How Researchers Integrate AI and Traditional Digital Tools, and Why We Need a New Framework]]
 
