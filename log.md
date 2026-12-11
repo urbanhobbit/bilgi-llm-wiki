@@ -2454,3 +2454,15 @@
 - Source files: 2026-12-10_batch-user-links-3.json
 - Agent: OKF Ingestion Pipeline
 
+
+## [2026-12-11] ingest | Telegram Ad-hoc Links (KURATOR / AKADEMİK ÖZEL)
+- Raw: [[raw/articles/2026-12-11_improta-mannoni-political-social-distance-europe.md]] — Political Social Distance in Europe (Improta & Mannoni, Political Behavior 2026, DOI 10.1007/s11109-026-10225-9) — Bogardus temelli siyasal sosyal mesafe, 8 Avrupa ülkesi; sosyal güven panzehiri, "demokratik dışlayıcılık" paradoksu, eğitim/kentlilik mesafeyi artırıyor
+- Raw: [[raw/articles/2026-12-11_torcal-social-intolerance-political-identities-conjoint.md]] — Social intolerance as a product of political identities (Torcal, Comellas & Vrânceanu, PSRM 2026, DOI 10.1017/psrm.2026.10144) — 5 ülke conjoint; partizan kimlik sosyal kimliklerden daha bölücü; solun radikal sağa mesafesi
+- Raw: [[raw/articles/2026-12-11_socioverse2-longitudinal-social-simulation.md]] — SocioVerse2 (Fudan University / sii-research, arXiv:2609.24911) — LLM-ajan boylamsal simülasyon, counterfactual branch, DuckDB panel; politika ön-testi aracı
+- Concept: [[concepts/sentetik-toplum-ve-llm-simulasyonu.md]] — yeni
+- Entity: [[entities/university-of-siena.md]] — yeni
+- Updated: [[concepts/duygusal-kutuplasma.md]], [[concepts/partizan-kimlik.md]], [[concepts/muzakereci-demokrasi.md]], [[concepts/yapay-zeka-demokrasi.md]]
+- Kaynaklar: X/Twitter (@mlemoglie 2131077496636367062, @Wubenmensheng 2131433063498555655) + link.springer.com
+- Düzeltme: @Wubenmensheng tweet'i "Torcal et al." derken linklediği DOI (psrm.2026.10144) Torcal/Comellas/Vrânceanu makalesine; Springer makalesi (s11109-026-10225-9) ise **Improta & Mannoni**'ye ait. İki ayrı makale olarak kaydedildi.
+- Source file: 2026-12-11_user-links-adhoc.json
+- Agent: Hermes (manual ad-hoc ingest)

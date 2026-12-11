@@ -48,6 +48,7 @@
 - [[entities/jsrm-scholarvista-in.md|Journal of Scholarly Research and Metrics (JSRM)]]
 - [[entities/michael-tomasello.md|Michael Tomasello]]
 - [[entities/duke-university.md|Duke University]]
+- [[entities/university-of-siena.md|University of Siena (DISPOC/CIRCaP)]]
 - [[entities/leipzig-university.md|Leipzig University]]
 - [[entities/ofcom.md|Ofcom]]
 - [[entities/connectfutures.md|ConnectFutures]]
@@ -75,6 +76,7 @@
 - [[entities/stanford-university.md|Stanford University]]
 
 ## Concepts
+- [[concepts/sentetik-toplum-ve-llm-simulasyonu.md|Sentetik Toplum ve LLM Simülasyonu]] — LLM ajan popülasyonlarıyla politika ön-testi; boylamsal panel, counterfactual dal; geçerlilik/doğrulama sınırları
 - [[concepts/sentetik-imputasyon-seyrek-kategoriler.md]] — Seyrek kategorilerde LLM ile sentetik veri artırımı (Timoneda 2026)
 - [[concepts/kullanici-simulasyonu-ve-gizli-durum-hizalamasi.md|Kullanıcı Simülasyonu ve Gizli Durum Hizalaması (HumanLM)]] — yüzey taklidi yerine inanç/amaç/duygu/değer/tutum/iletişim hizalaması
 - [[concepts/dezenformasyon-yayginligi-ve-yogunlasmasi.md|Dezenformasyon Yaygınlığı ve Yoğunlaşması]] — tüketimde %1,3, ankette %57,7; aktivitenin ~%70'i en üst %1 kullanıcıdan
@@ -747,4 +749,7 @@
 - [[raw/articles/2026-12-08_who-is-falling-for-foreign-influence-studying-how-.md|Who is falling for foreign influence? Studying how U.S. voters interact with foreign influence accounts on Twitter]]
 - [[raw/articles/2024-05-15_varieties-of-values-moral-values-are-uniquely-divi.md|Varieties of Values: Moral Values Are Uniquely Divisive]]
 - [[raw/articles/2026-01-19_extended-inductive-thematic-analysis-for-the-digit.md|Extended Inductive Thematic Analysis for the Digital Era: How Researchers Integrate AI and Traditional Digital Tools, and Why We Need a New Framework]]
+- [[raw/articles/2026-12-11_improta-mannoni-political-social-distance-europe.md|Political Social Distance in Europe (Improta & Mannoni, Political Behavior 2026)]] — Bogardus ölçeğiyle sekiz Avrupa ülkesinde siyasal sosyal mesafe; "demokratik dışlayıcılık" paradoksu; eğitim = daha fazla mesafe
+- [[raw/articles/2026-12-11_torcal-social-intolerance-political-identities-conjoint.md|Social intolerance as a product of political identities (Torcal, Comellas & Vrânceanu, PSRM 2026)]] — beş ülkede conjoint; partizan kimlik din/göçmenlikten daha bölücü; solun radikal sağa mesafesi
+- [[raw/articles/2026-12-11_socioverse2-longitudinal-social-simulation.md|SocioVerse2: Longitudinal Dynamic Social Simulation (Fudan University, 2026)]] — LLM ajanlarıyla politikayı simüle etme; branch/counterfactual; DuckDB panel verisi
 

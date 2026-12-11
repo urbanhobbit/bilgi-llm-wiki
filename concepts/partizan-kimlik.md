@@ -9,7 +9,7 @@ tags:
 - secmen-davranisi
 timestamp: '2026-10-21T00:00:00Z'
 created: '2026-10-21'
-updated: '2026-10-21'
+updated: '2026-12-11'
 sources: []
 related: []
 confidence: medium
@@ -24,6 +24,9 @@ Partizan kimlik (party identification / partisan identity), bireyin kendisini bi
 - **Coppock, Blyth, Aviña & Sevi (2026, meta-reanaliz; 243 çalışma, 52 ülke, 434.079 katılımcı):** Seçmenler çalışmalar genelinde **%72,5** oranında partidaş adayı seçiyor. Bu, cinsiyet ve ırk gibi demografik özniteliklerin etkisinden (~%50-50) belirgin biçimde büyük; yani partizan kimlik 'demografik kader'den güçlü.
 - **Politika bilgisi partizanlığı zayıflatıyor:** Partidaş adaylar politika bilgisi yokken **%78**, bilgi verildiğinde **%68** kazanıyor. Parti etiketi, seçmen adayın nerede durduğunu bildiğinde daha az iş görüyor.
 - **Ama partizanlık yenilmez değil:** Parti ile politika çatıştığında seçmenler politika uyumlu karşı-partiliyi seçebiliyor (Demokratlarda %58, Cumhuriyetçilerde %57). Partizan kimlik güçlü ama politika tercihleri en az onun kadar belirleyici.
+
+- **Torcal, Comellas & Vrânceanu (2026, PSRM):** Conjoint ile partizan kimliğin **sosyal kimliklere (din, eğitim, göçmenlik) üstünlüğü** beş çok partili sistemde (Arjantin, Şili, İtalya, Portekiz, İspanya) doğrulanıyor. İki mekanizma: (a) partizan bağlar sosyal kimlikleri *emer*; (b) hoşgörü normları siyasal dış-gruplara sosyal gruplara göre daha az uygulanıyor. Şili istisna — parti sisteminin çöküşü parti etkisini ideolojinin altına düşürüyor. Detay: [[raw/articles/2026-12-11_torcal-social-intolerance-political-identities-conjoint.md]]
+- **Improta & Mannoni (2026):** Partizan hizalanma "asla oy vermeyeceğim parti" üzerinden ölçülünce, ideoloji ile reddedilen partinin yönü arasında net bir **ayna deseni** çıkıyor; sosyal güven bu siyasal mesafeyi azaltan en güçlü değişken. Detay: [[raw/articles/2026-12-11_improta-mannoni-political-social-distance-europe.md]]
 
 ## Türkiye Bağlamı
 Türk siyaset bilimi literatüründe seçmen davranışı uzun süre parti kimliği ve merkez-çevre ekseninde açıklandı. Yüksek kutuplasma ile düşük parti sistem kurumsallaşmasının bir arada bulunduğu Türkiye'de %72,5'lik partidaşlık oranının daha da yüksek çıkması beklenebilir; bu durumda dindarlık ve etnik kimlik gibi demografik göstergelerin etkisi 'parti gölgesinde' gizleniyor olabilir. Test edilebilir hipotez: politika pozisyonu bilgisi arttıkça Türkiye'de parti kısayolunun etkisi keskin biçimde düşer.

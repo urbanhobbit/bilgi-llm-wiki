@@ -9,7 +9,7 @@ tags:
 - demokrasi
 timestamp: '2026-07-31T00:00:00Z'
 created: '2026-07-31'
-updated: '2026-07-31'
+updated: '2026-12-11'
 sources: []
 related: []
 confidence: medium
@@ -25,6 +25,8 @@ Duygusal kutuplaşma, bireylerin kendi partilerine duygusal olarak yaklaşırken
 - **Bankert & Zingher (2026):** Güçlü partizanlik, dış-grup düşmanlığına sanıldığı kadar doğrudan dönüşmüyor; bağlantı ölçüm aracına göre zayıf ve heterojen.
 - **Torcal et al. (2026):** Arjantin'de ideolojik netleşme (Milei etkisi) duygusal yoğunluğu artırdı.
 - **Taflinger & Hudde (2026):** Genç Amerikalılarda dış-grup reddi, iç-grup tercihinden daha güçlü.
+- **Improta & Mannoni (2026, Political Behavior):** Sıcaklık termometresi yerine **Bogardus temelli siyasal sosyal mesafe** ölçüyor (düşman partinin taraftarıyla arkadaş/kayın-hısım/iş arkadaşı/komşu olmaya konfor). Sekiz Avrupa ülkesi, N≈8.4–10.4 bin. **Sosyal güven en güçlü panzehir**; konfor soldan merkez-sağa yükselip zirve yapıyor, en sağda hafif düşüyor (eğrisel, tekdüze değil). **"Demokratik dışlayıcılık"**: demokrasiye güçlü önem atfedenler daha mesafeli — ve bu etki esas olarak **sol/merkez-sol**da. Yüksek eğitim ve kentlilik mesafeyi **artırıyor** ("elitist kayma"). Detay: [[raw/articles/2026-12-11_improta-mannoni-political-social-distance-europe.md]]
+- **Torcal, Comellas & Vrânceanu (2026, PSRM):** Beş çok partili sistemde conjoint: partizan ve ideolojik uyumsuzluk sosyal mesafeyi din/eğitim/göçmenlikten **daha güçlü** sürüklüyor. İspanya'da karşı bloktaki radikal parti taraftarı, kendi partisinin taraftarına göre **31,3 puan** daha az tercih ediliyor. **Sol eğilimliler radikal sağa en mesafeli.** Detay: [[raw/articles/2026-12-11_torcal-social-intolerance-political-identities-conjoint.md]]
 
 ## Sosyal mesafe ve komşu tercihi (Torcal, Comellas & Vrânceanu 2026)
 
