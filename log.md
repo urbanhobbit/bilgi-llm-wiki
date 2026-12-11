@@ -2466,3 +2466,11 @@
 - Düzeltme: @Wubenmensheng tweet'i "Torcal et al." derken linklediği DOI (psrm.2026.10144) Torcal/Comellas/Vrânceanu makalesine; Springer makalesi (s11109-026-10225-9) ise **Improta & Mannoni**'ye ait. İki ayrı makale olarak kaydedildi.
 - Source file: 2026-12-11_user-links-adhoc.json
 - Agent: Hermes (manual ad-hoc ingest)
+
+## [2026-12-11] ingest | Harff et al. (IJPOR) — Populist Messages and Collective Action
+- Raw: [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md]] — Yunanistan'da üç dalgalı (NT1=212, NT3=163) deney. Popülist seferberlik mesajı göreli yoksunluk, grup özdeşleşmesi ve kolektif etkililiği artırıyor ama yalnızca uyarandan hemen sonra. T1 göreli yoksunluk → T2 normatif ve normatif-olmayan (şiddet içermeyen) eylem niyeti. SIMCA şiddet içeren eylemi açıklamıyor; siyasal sinizm moderatörü desteklenmiyor.
+- Updated: [[concepts/populizm.md]], [[concepts/protesto-ve-toplumsal-hareketler.md]], index.md
+- Kaynak: X/@IJPOR_Journal 2131481224766246999 → bit.ly/4fpCQ2O → academic.oup.com/ijpor/article/38/4/edag032/9217933
+- DOI: 10.1093/ijpor/edag032 | CC BY 4.0 (gold OA) | 2026-12-11
+- NOT: Tam metin Cloudflare korumalı (OUP); Crossref abstract + Şekil 1 hipotez açıklaması + künye üzerinden yazıldı. Katsayılar doğrulanmadı.
+- Source file: 2026-12-11_user-links-adhoc.json

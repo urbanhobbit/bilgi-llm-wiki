@@ -9,7 +9,7 @@ tags:
 - siyasal-davranis
 timestamp: '2026-07-31T00:00:00Z'
 created: '2026-07-31'
-updated: '2026-07-31'
+updated: '2026-12-11'
 sources: []
 related: []
 confidence: medium
@@ -24,8 +24,10 @@ Popülizm, toplumu 'saf halk' ile 'yozlaşmış seçkinler' olarak ikiye bölen 
 - **Hawkins, Ruth-Lovell & Mitchell (2026):** 64 ülkede 201 popülist iktidar karşılaştırmasında ideasyonel (fikir temelli) yaklaşım, stratejik yaklaşımdan daha açıklayıcı — popülizm söylemi liberal demokrasi erozyonuyla tutarlı biçimde ilişkili.
 - **Guan (2026):** Terörizm korkusu ideolojik aşırılığı ve popülist oy vermeyi artırıyor.
 - **Torcal et al. (2026):** Arjantin'de Milei etkisi, popülist aktörün kutuplaşmayı yoğunlaştırmasına örnek.
+- **Harff, Sylamianakis, Hameleers & Schmuck (2026, IJPOR):** Yunanistan'da üç dalgalı deney — popülist seferberlik mesajı göreli yoksunluğu, grup özdeşleşmesini ve kolektif etkililiği artırıyor ama **yalnızca uyarandan hemen sonra** (etki uçucu). Göreli yoksunluk hem normatif hem normatif-olmayan (şiddet içermeyen) eylem niyetini yorduyor; **SIMCA şiddet içeren eylemi açıklamıyor**, siyasal sinizm hesaba katılsa bile. Detay: [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md]]
 
 ## İlgili Makaleler
+- [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|Harff et al. (IJPOR 2026) — Popülist mesajlar ve kolektif eylem niyetleri (Yunanistan, 3 dalga)]]
 - [[raw/articles/2026-07-23_ideas-or-strategy-populist-incumbents.md|Ideas or Strategy?]]
 - [[raw/articles/2026-07-23_polarized-by-fear.md|Polarized by Fear]]
 - [[raw/articles/2026-07-24_argentina-ideological-affective-polarization.md|Ideological and Affective Polarization in Argentina]]
