@@ -753,4 +753,6 @@
 - [[raw/articles/2026-12-11_torcal-social-intolerance-political-identities-conjoint.md|Social intolerance as a product of political identities (Torcal, Comellas & Vrânceanu, PSRM 2026)]] — beş ülkede conjoint; partizan kimlik din/göçmenlikten daha bölücü; solun radikal sağa mesafesi
 - [[raw/articles/2026-12-11_socioverse2-longitudinal-social-simulation.md|SocioVerse2: Longitudinal Dynamic Social Simulation (Fudan University, 2026)]] — LLM ajanlarıyla politikayı simüle etme; branch/counterfactual; DuckDB panel verisi
 - [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|How populist messages influence (non-)normative collective action intentions (Harff, Sylamianakis, Hameleers & Schmuck, IJPOR 2026)]] — Yunanistan'da 3 dalgalı deney; popülist mesaj yoksunluk/özdeşleşme/etkililik artırıyor ama etki uçucu; SIMCA şiddeti açıklamıyor
+- [[raw/articles/2026-12-10_concordia-island-a-sandbox-world-for-evaluating-ps.md|Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents]]
+- [[raw/articles/2026-12-04_llm-assisted-annotation-for-political-network-rese.md|LLM-Assisted Annotation for Political Network Research: Evidence from UN Peacekeeping Reports]]
 

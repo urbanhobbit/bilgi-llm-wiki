@@ -2474,3 +2474,9 @@
 - DOI: 10.1093/ijpor/edag032 | CC BY 4.0 (gold OA) | 2026-12-11
 - NOT: Tam metin Cloudflare korumalı (OUP); Crossref abstract + Şekil 1 hipotez açıklaması + künye üzerinden yazıldı. Katsayılar doğrulanmadı.
 - Source file: 2026-12-11_user-links-adhoc.json
+## [2026-12-12] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-10_concordia-island-a-sandbox-world-for-evaluating-ps.md]] — Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents
+- Raw: [[raw/articles/2026-12-04_llm-assisted-annotation-for-political-network-rese.md]] — LLM-Assisted Annotation for Political Network Research: Evidence from UN Peacekeeping Reports
+- Source files: 2026-12-12_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
