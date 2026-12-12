@@ -2515,3 +2515,8 @@
 - Source files: 2026-12-12_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-12] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-11_inequality-redistribution-and-populism.md]] — Inequality, redistribution, and populism
+- Source files: 2026-12-12_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+

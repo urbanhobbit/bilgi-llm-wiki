@@ -764,4 +764,5 @@
 - [[raw/articles/2026-12-11_how-populist-messages-influence-non-normative-coll.md|How populist messages influence (non-)normative collective action intentions: a social identity approach]]
 - [[raw/articles/2026-12-08_an-ai-image-but-it-sums-up-our-country-precisely-s.md|'An AI Image, But It Sums Up Our Country Precisely': Synthetic Symbolism in Generative Propaganda]]
 - [[raw/articles/2026-01-19_creative-reflection-inquiry-development-of-an-arts.md|Creative Reflection Inquiry: Development of an Arts-Based Participatory Approach to Understand the Experiences of Abortion Accompaniers in Latin America]]
+- [[raw/articles/2026-12-11_inequality-redistribution-and-populism.md|Inequality, redistribution, and populism]]
 
