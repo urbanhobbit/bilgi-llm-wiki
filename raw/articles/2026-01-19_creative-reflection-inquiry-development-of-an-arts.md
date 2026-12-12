@@ -51,3 +51,13 @@ Türkiye'de yüksek riskli alanlarda (kürtaj, kadın hareketi, mültecilik, afe
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/yaratici-yansima-arastirmasi.md|Creative Reflection Inquiry]]
+- [[concepts/sanat-temelli-arastirma.md|Sanat Temelli Araştırma]]
+- [[concepts/veri-bagisi-yontemi.md|Veri Bağışı Yöntemi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/ibis-reproductive-health.md|Ibis Reproductive Health]]
