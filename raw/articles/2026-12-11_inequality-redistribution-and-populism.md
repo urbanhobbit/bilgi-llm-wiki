@@ -57,5 +57,8 @@ Türkiye tartışması için üç sonuç: (1) 'Ekonomik kriz → popülizm' otom
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/populizm.md|Popülizm]]
+- [[concepts/rant-dagilimi-ve-populizm.md|Rant Dağılımı Hesabı]]
+- [[concepts/populist-oylama.md|Popülist Oylama]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/michal-brzezinski.md|Michal Brzezinski]]
 - [[entities/springer.md|Springer]]
