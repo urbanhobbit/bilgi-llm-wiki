@@ -54,5 +54,11 @@ Türkiye bağlamında üç doğrudan sonuç: (1) 'AI propagandası patlaması' t
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/sentetik-sembolizm.md|Sentetik Sembolizm]]
+- [[concepts/gorsel-cerceveleme.md|Görsel Çerçeveleme]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/ideolojik-asirilik.md|İdeolojik Aşırılık]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/thomas-davidson.md|Thomas Davidson]]
 - [[entities/osf-io.md|Osf Io]]
