@@ -2501,3 +2501,12 @@
 - Source files: 2026-12-12_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-12] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-09-25_socioverse2-a-longitudinal-dynamic-social-simulati.md]] — SocioVerse2: A Longitudinal Dynamic Social Simulation Framework (Fudan University, sii-research)
+- Raw: [[raw/articles/2026-11-27_conceptions-of-democracy-and-affective-polarizatio.md]] — Conceptions of Democracy and Affective Polarization: Evidence from Political Social Distance in Europe
+- Raw: [[raw/articles/2026-11-06_social-intolerance-as-a-product-of-political-ident.md]] — Social intolerance as a product of political identities: evidence from a conjoint experiment in five countries
+- Raw: [[raw/articles/2026-12-11_how-populist-messages-influence-non-normative-coll.md]] — How populist messages influence (non-)normative collective action intentions: a social identity approach
+- Raw: [[raw/articles/2026-12-08_an-ai-image-but-it-sums-up-our-country-precisely-s.md]] — 'An AI Image, But It Sums Up Our Country Precisely': Synthetic Symbolism in Generative Propaganda
+- Source files: 2026-12-12_user-links-adhoc-3.json, 2026-12-11_categorized.json
+- Agent: OKF Ingestion Pipeline
+

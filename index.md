@@ -758,4 +758,9 @@
 - [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|How populist messages influence (non-)normative collective action intentions (Harff, Sylamianakis, Hameleers & Schmuck, IJPOR 2026)]] — Yunanistan'da 3 dalgalı deney; popülist mesaj yoksunluk/özdeşleşme/etkililik artırıyor ama etki uçucu; SIMCA şiddeti açıklamıyor
 - [[raw/articles/2026-12-10_concordia-island-a-sandbox-world-for-evaluating-ps.md|Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents]]
 - [[raw/articles/2026-12-04_llm-assisted-annotation-for-political-network-rese.md|LLM-Assisted Annotation for Political Network Research: Evidence from UN Peacekeeping Reports]]
+- [[raw/articles/2026-09-25_socioverse2-a-longitudinal-dynamic-social-simulati.md|SocioVerse2: A Longitudinal Dynamic Social Simulation Framework (Fudan University, sii-research)]]
+- [[raw/articles/2026-11-27_conceptions-of-democracy-and-affective-polarizatio.md|Conceptions of Democracy and Affective Polarization: Evidence from Political Social Distance in Europe]]
+- [[raw/articles/2026-11-06_social-intolerance-as-a-product-of-political-ident.md|Social intolerance as a product of political identities: evidence from a conjoint experiment in five countries]]
+- [[raw/articles/2026-12-11_how-populist-messages-influence-non-normative-coll.md|How populist messages influence (non-)normative collective action intentions: a social identity approach]]
+- [[raw/articles/2026-12-08_an-ai-image-but-it-sums-up-our-country-precisely-s.md|'An AI Image, But It Sums Up Our Country Precisely': Synthetic Symbolism in Generative Propaganda]]
 
