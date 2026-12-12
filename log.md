@@ -2510,3 +2510,8 @@
 - Source files: 2026-12-12_user-links-adhoc-3.json, 2026-12-11_categorized.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-12] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-01-19_creative-reflection-inquiry-development-of-an-arts.md]] — Creative Reflection Inquiry: Development of an Arts-Based Participatory Approach to Understand the Experiences of Abortion Accompaniers in Latin America
+- Source files: 2026-12-12_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+

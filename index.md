@@ -763,4 +763,5 @@
 - [[raw/articles/2026-11-06_social-intolerance-as-a-product-of-political-ident.md|Social intolerance as a product of political identities: evidence from a conjoint experiment in five countries]]
 - [[raw/articles/2026-12-11_how-populist-messages-influence-non-normative-coll.md|How populist messages influence (non-)normative collective action intentions: a social identity approach]]
 - [[raw/articles/2026-12-08_an-ai-image-but-it-sums-up-our-country-precisely-s.md|'An AI Image, But It Sums Up Our Country Precisely': Synthetic Symbolism in Generative Propaganda]]
+- [[raw/articles/2026-01-19_creative-reflection-inquiry-development-of-an-arts.md|Creative Reflection Inquiry: Development of an Arts-Based Participatory Approach to Understand the Experiences of Abortion Accompaniers in Latin America]]
 
