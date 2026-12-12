@@ -59,5 +59,11 @@ Türkiye'de kamuoyu araştırması ve sosyal simülasyon alanı için iki ders v
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/komplo-inanclari.md|Komplo İnançları]]
+- [[concepts/sentetik-agentlarin-psikometrik-gecerliligi.md|Sentetik Agentların Psikometrik Geçerliliği]]
+- [[concepts/sentetik-toplum-ve-llm-simulasyonu.md|Sentetik Toplum ve LLM Simülasyonu]]
+- [[concepts/sentetik-populasyonlar.md|Sentetik Popülasyonlar]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/concordia-island.md|Concordia Island]]
+- [[entities/google-deepmind.md|Google DeepMind]]
 - [[entities/arxiv-org.md|Arxiv Org]]

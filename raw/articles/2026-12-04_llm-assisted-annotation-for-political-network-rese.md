@@ -53,5 +53,11 @@ Türkiye'de siyasi ağ araştırması (Elite Network Analysis, haber kaynaklı a
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/llm-destekli-anotasyon.md|LLM Destekli Anotasyon]]
+- [[concepts/siyasi-ag-analizi.md|Siyasi Ağ Analizi]]
+- [[concepts/metin-madenciligi.md|Metin Madenciliği]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/unmil.md|UNMIL (Liberya)]]
 - [[entities/osf-io.md|Osf Io]]
