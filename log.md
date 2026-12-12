@@ -1,3 +1,13 @@
+## [2026-12-12] bulletin | Haftalık Derleme — Hafta 50/2026 (ikinci sayı)
+- KURATOR: [[raw/articles/2026-12-12_cocuk_dijital_kurator_bulteni.md]] — 9.3k kelime, 6 akademik kesişim kaynağı, 4 doğrulanmış haber (BK/AU/AB/TR), 11 bölüm
+- AKADEMİK ÖZEL: [[raw/articles/2026-12-12_akademik_ozel.md]] — 14 kayıt (AKADEMİK ÖZEL 14/14, doğrudan KURATOR 0), 5 bölüm + 14 satırlık okuma listesi
+- Havuz: processed_links/2026-12-07..2026-12-12_categorized.json (5 dosya, 14 tekil link); KURATOR etiketli kayıt bu hafta **yok**, bülten doğrulanmış haber katmanı + havuzun ölçüm/simülasyon literatürü üzerine kuruldu
+- Scrapling erişim testi (10 URL): **5/10 = %50 engelli** — SSRN 403, SAGE 403 ×2, Harvard DASH PDF 403, psyarxiv JS sarmalayıcı (200/66 karakter); erişilebilir: Cambridge APSR, misinforeview.hks, GitHub SocioVerse2, doi.org künye sayfaları
+- Haber doğrulama: BK gov.uk press release (7 Aralık; metin 8 Aralık'ta Parlamento'ya sunuldu), eSafety "Significant dates" (TikTok 364.000 AUD ihlal bildirimi), Agence Europe/MPG/mlex (CSAR 7. tur 8 Aralık'ta anlaşmasız), İFÖD basın açıklaması 9 Aralık (Scrapling ile tam metin, HTTP 200, 8.561 karakter)
+- Türkiye: üç Danıştay davası (4 ve 8 Aralık), e-Devlet belirteci mimarisi vs BK modeli, 15–17 ayrıştırılmış hizmet kuralları, 31 Mart 2027 yeniden doğrulama dalgası, ölçüm boşluğu
+- Kavram/entity: bu turda yeni sayfa açılmadı (OKF ingest ayrı cronjob)
+- Doğrulama notları: Ofcom sayfası Cloudflare 403 (yalnız künye); BBC "ceza iki katına" haberi **27 Haziran 2026** tarihli olduğu için bu haftanın haberi sayılmadı; Character.AI 18 altı sohbet kapatma Kasım 2025 kararı olduğu için dışlandı; doğrulanamayan eSafety rapor tarihleri ve Türkiye yaptırım tavanı bültende "doğrulanamadı" olarak işaretlendi
+
 ## [2026-12-10] ingest | EDMO Weekly Pulse — 10 December 2026
 - Kaynak: https://edmo.eu/publications/fake-british-french-conversation-real-russian-victimhood/ (yayın: 10 Aralık 2026; bilgi kesim tarihi 9 Aralık)
 - Raw: [[raw/articles/2026-12-10-edmo-weekly-pulse.md]] — 5 bölüm tam (ON THE RISE, ZOOM-IN/4 vaka, ELECTION BEAT, GLOBAL PULSE/3 vaka, ON A DIFFERENT NOTE)
