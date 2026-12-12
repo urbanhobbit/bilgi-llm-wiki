@@ -1,3 +1,14 @@
+## [2026-12-10] ingest | EDMO Weekly Pulse — 10 December 2026
+- Kaynak: https://edmo.eu/publications/fake-british-french-conversation-real-russian-victimhood/ (yayın: 10 Aralık 2026; bilgi kesim tarihi 9 Aralık)
+- Raw: [[raw/articles/2026-12-10-edmo-weekly-pulse.md]] — 5 bölüm tam (ON THE RISE, ZOOM-IN/4 vaka, ELECTION BEAT, GLOBAL PULSE/3 vaka, ON A DIFFERENT NOTE)
+- Tez: vaka uydurmanın kendisi değil, Kremlin'in uydurmayı **gerçek kabul etmesi**. 3 Aralık'ta İngiliz/Fransız büyükelçileri çağrıldı; Lavrov ve Peskov transkripti savundu; Moskovsky Komsomolets "özgünlük değil inandırıcılık önemli" dedi. Kısa vade: Avrupa'yı müzakere masasından çıkarmak. Uzun vade: mağduriyet anlatısı (Ruslar "kültürsüz, Asyalı, bozkıra sürülmeli") — savaşın iç kamuoyu maliyetini taşınabilir kılan yakıt
+- ZOOM-IN: FACT/Kyiv Independent (Trump elçileri Witkoff-Kushner sahte transkripti müzakerede gündeme getirdi), EDMO Ireland (Putin'in "ABD ile anlaştık" dediği iddiası yok — Ben Gilroy kaynaklı), IBERIFIER (Putin–Zelensky "son görüşme" videosu Aralık 2019 Paris — Time), MEDDMO (von der Leyen'in "8 ülkede seçim iptali" sözü uydurma; Pronews.gr 24 Kasım → Rusça Telegram satirik hesap)
+- ELECTION BEAT: IBERIFIER RRS ex-post — 7 risk sinyali, 3'ü Meta/TikTok/YouTube'a bildirildi; ~200 koordineli Facebook sayfası, geçersiz oy talimatı, toplu vatandaşlık iddiası. Comprobado 29N: 300 makale, en yaygın anlatı "seçim çalındı"; adayların kendi içeriği de yanıltıcı (göç, konut, yolsuzluk)
+- GLOBAL PULSE: NORDIS (UNEP raporu Paris Anlaşması'nı "öldürmedi" — 1,5°C yörüngesi), DE FACTO (Aubry'nin %94/%150 rakamları Eurostat'ta doğru: 131.952→256.302 ve 39.207→98.190, ama **kayıtlı** suç; FRA: mağdurların yalnız %13,9'u polise başvuruyor), IDMO/Facta (Digital Fairness Act, 11 Kasım 2026 — karanlık desenler, kişiselleştirilmiş fiyat, sonsuz kaydırma)
+- ON A DIFFERENT NOTE: DSA değerlendirmesi için kanıt çağrısı (Avrupa Komisyonu)
+- Kavram: yeni sayfa açılmadı; [[concepts/dezenformasyon.md]] ve [[concepts/ai-generated-disinformation.md]] bağlandı
+- Kontrol: rakamlar (Eurostat serileri, 4,5 mn görüntüleme vb.) metinden birebir alındı, dış doğrulama yapılmadı — EDMO'nun kendi aktarımı olarak işaretli
+
 ## [2026-12-07] ingest | KURATOR Haftalık Bülten — Çocuklar ve Dijital Dünya (Hafta 50/2026)
 - Kaynak: doğrudan gündem araştırması (ddgs + urllib) + arXiv/Semantic Scholar; Telegram havuzu bu hafta **27 boş tarama**, doğrudan KURATOR kaydı **0**
 - Raw: [[raw/articles/2026-12-07_cocuk_dijital_kurator_bulteni.md]] — 11.894 kelime, 7 akademik kaynak, 9 doğrulanmış haber/rapor, 2 resmî Türkiye kaynağı
