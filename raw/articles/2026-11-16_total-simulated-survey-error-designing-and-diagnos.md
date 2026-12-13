@@ -58,6 +58,10 @@ Türkiye'de 'sentetik anket' veya 'LLM ile kamuoyu ölçümü' iddiası taşıya
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/toplam-simule-edilmis-anket-hatasi.md|Toplam Simüle Edilmiş Anket Hatası (TS²E)]]
+- [[concepts/sentetik-populasyonlar.md|Sentetik Popülasyonlar]]
+- [[concepts/sentetik-odak-gruplari.md|Sentetik Odak Grupları]]
+- [[concepts/sentetik-agentlarin-psikometrik-gecerliligi.md|Sentetik Agentların Psikometrik Geçerliliği]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]

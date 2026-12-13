@@ -2525,3 +2525,8 @@
 - Source files: 2026-12-13_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-13] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-05_polarizing-effects-of-political-propaganda.md]] — Polarizing Effects of Political Propaganda
+- Source files: 2026-12-13_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
