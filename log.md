@@ -2520,3 +2520,8 @@
 - Source files: 2026-12-12_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-13] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-16_total-simulated-survey-error-designing-and-diagnos.md]] — Total Simulated Survey Error: Designing and Diagnosing Survey Responses from Large Language Models
+- Source files: 2026-12-13_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+

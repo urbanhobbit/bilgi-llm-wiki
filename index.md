@@ -765,4 +765,5 @@
 - [[raw/articles/2026-12-08_an-ai-image-but-it-sums-up-our-country-precisely-s.md|'An AI Image, But It Sums Up Our Country Precisely': Synthetic Symbolism in Generative Propaganda]]
 - [[raw/articles/2026-01-19_creative-reflection-inquiry-development-of-an-arts.md|Creative Reflection Inquiry: Development of an Arts-Based Participatory Approach to Understand the Experiences of Abortion Accompaniers in Latin America]]
 - [[raw/articles/2026-12-11_inequality-redistribution-and-populism.md|Inequality, redistribution, and populism]]
+- [[raw/articles/2026-11-16_total-simulated-survey-error-designing-and-diagnos.md|Total Simulated Survey Error: Designing and Diagnosing Survey Responses from Large Language Models]]
 
