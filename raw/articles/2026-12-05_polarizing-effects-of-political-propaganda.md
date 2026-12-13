@@ -54,5 +54,11 @@ Türkiye'de 'siyasi reklam kutuplaştırıyor mu' sorusuna doğrudan aktarılabi
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/belirginlik-yoluyla-kutuplasma.md|Belirginlik Yoluyla Kutuplaşma]]
+- [[concepts/partizan-kimlik.md|Partizan Kimlik]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/guido-tabellini.md|Guido Tabellini]]
 - [[entities/cepr-org.md|Cepr Org]]
