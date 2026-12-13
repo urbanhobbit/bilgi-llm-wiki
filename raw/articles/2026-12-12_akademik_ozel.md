@@ -272,3 +272,28 @@ Bu on dört kaydın ortak metodolojik dersi üç kırılma noktasında toplanıy
 
 ---
 *Bu sayı 14 kayıt üzerinden üretildi. Scrapling erişim testi ve künye doğrulaması 12 Aralık 2026 tarihinde yapıldı; engelli kayıtlarda bulgular özet düzeyinde aktarıldı, tam metin okunduğu iddia edilmedi.*
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]
+- [[concepts/komplo-inanclari.md|Komplo İnançları]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/onvargi-ve-stereotipler.md|Önyargı ve Stereotipler]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/populizm.md|Popülizm]]
+- [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/misinforeview-hks-harvard-edu.md|Harvard Kennedy School Misinformation Review]]
+- [[entities/unicef.md|UNICEF]]
+- [[entities/yougov.md|YouGov]]

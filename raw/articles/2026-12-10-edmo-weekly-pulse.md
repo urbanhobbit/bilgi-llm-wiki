@@ -98,3 +98,18 @@ The Commission is seeking input for the evaluation of the Digital Services Act (
 
 - [[concepts/dezenformasyon.md|Dezenformasyon]] — Kremlin'in uydurma transkripti "gerçeklik" iddiasıyla diplomatik araca çevirmesi, dezenformasyonun yalnızca inandırma değil **müzakere pozisyonu kurma** işlevini gösteriyor
 - [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation]] — ZOOM-IN'deki dört vakanın üçü eski görüntü/bağlam kaydırma; asıl yenilik, doğrulanabilirliği düşük bir metnin (transkript) devlet eliyle "kanıt" sayılması
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/de-facto.md|de facto]]
+- [[entities/donald-trump.md|Donald Trump]]
+- [[entities/european-commission.md|European Commission]]
+- [[entities/nato.md|NATO]]
+- [[entities/nordis.md|NORDIS]]
+- [[entities/youtube.md|YouTube]]

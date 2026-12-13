@@ -425,3 +425,29 @@ Karşılaştırma acı verici: Avustralya en azından **platform beyanını** (4
 ---
 
 *Bu bülten KURATOR Araştırma Ekibi tarafından 12 Aralık 2026'da hazırlanmıştır. Haftalık havuz bu hafta doğrudan KURATOR kaydı üretmedi (14 AKADEMİK ÖZEL kayıt); içerik, doğrulanmış gündem olguları ile haftanın ölçüm/simülasyon literatürünün kesişiminden üretilmiştir. Hiçbir haber iddiası, sayı veya alıntı kaynağı dışında kullanılmamış; doğrulanamayan her başlık ayrıca işaretlenmiştir. AB Çocuk Cinsel İstismarı Tüzüğü'nde yasama süreci sonuçlanmamıştır: 8 Aralık 2026 turu anlaşmasız kapanmıştır, yasa kabul veya ret edilmemiştir.*
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/cocuk-dijital-kisitlamalar.md|Çocuklar için Dijital Kısıtlamalar]]
+- [[concepts/cocuk-istismari.md|cocuk-istismari]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/komplo-inanclari.md|Komplo İnançları]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/populizm.md|Popülizm]]
+- [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/misinforeview-hks-harvard-edu.md|Harvard Kennedy School Misinformation Review]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/youtube.md|YouTube]]
