@@ -2535,3 +2535,8 @@
 - Source files: 2026-12-14_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-14] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-30_uspstf-ai-is-fast-but-is-it-trustworthy-for-system.md]] — USPSTF: AI is fast, but is it trustworthy for systematic reviews?
+- Source files: 2026-12-14_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+

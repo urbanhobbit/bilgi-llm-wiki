@@ -768,4 +768,5 @@
 - [[raw/articles/2026-11-16_total-simulated-survey-error-designing-and-diagnos.md|Total Simulated Survey Error: Designing and Diagnosing Survey Responses from Large Language Models]]
 - [[raw/articles/2026-12-05_polarizing-effects-of-political-propaganda.md|Polarizing Effects of Political Propaganda]]
 - [[raw/articles/2027-03-01_mobilized-how-bipartisan-interest-groups-advance-d.md|Mobilized: How Bipartisan Interest Groups Advance Democracy and Reduce Polarization]]
+- [[raw/articles/2026-11-30_uspstf-ai-is-fast-but-is-it-trustworthy-for-system.md|USPSTF: AI is fast, but is it trustworthy for systematic reviews?]]
 
