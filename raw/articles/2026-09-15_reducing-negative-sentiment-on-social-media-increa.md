@@ -55,5 +55,11 @@ Bu çalışma, Türkiye'de doğrudan tekrarlanabilir nadir saha tasarımlarında
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/han-icerik-filtreleme.md|HAN İçerik Filtreleme]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/stanford-university.md|Stanford University]]
+- [[entities/x-com.md|X (Twitter)]]
 - [[entities/arxiv-org.md|Arxiv Org]]
