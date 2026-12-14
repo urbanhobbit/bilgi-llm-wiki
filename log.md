@@ -2540,3 +2540,8 @@
 - Source files: 2026-12-14_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-14] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-09-15_reducing-negative-sentiment-on-social-media-increa.md]] — Reducing negative sentiment on social media increases well-being
+- Source files: 2026-12-14_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
