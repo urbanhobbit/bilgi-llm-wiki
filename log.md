@@ -2530,3 +2530,8 @@
 - Source files: 2026-12-13_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-14] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2027-03-01_mobilized-how-bipartisan-interest-groups-advance-d.md]] — Mobilized: How Bipartisan Interest Groups Advance Democracy and Reduce Polarization
+- Source files: 2026-12-14_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
