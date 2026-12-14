@@ -56,5 +56,10 @@ Türkiye'de çıkar grubu literatürü zayıf, ama iki aktarım noktası var. (1
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/iki-partili-cikar-gruplari.md|İki Partili Çıkar Grupları ve Depolarizasyon]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/partizan-kimlik.md|Partizan Kimlik]]
+- [[concepts/siyasal-katilim.md|Siyasal Katılım]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/press-uchicago-edu.md|University of Chicago Press]]
