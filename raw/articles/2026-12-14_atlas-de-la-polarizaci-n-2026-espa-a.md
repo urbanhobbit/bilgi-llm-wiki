@@ -56,5 +56,9 @@ Türkiye için iki düzeyde kullanılabilir. (1) **Ölçüm çerçevesi**: Atlas
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/atlas-de-la-polarizacion.md|Atlas de la Polarización]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/more-in-common.md|More in Common]]
