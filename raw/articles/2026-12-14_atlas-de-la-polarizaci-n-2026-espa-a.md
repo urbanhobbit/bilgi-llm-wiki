@@ -48,6 +48,18 @@ More in Common España'nın ikinci yıllık **Atlas de la Polarización**'ı (sa
 
 Türkiye için iki düzeyde kullanılabilir. (1) **Ölçüm çerçevesi**: Atlas'ın beş polarizasyon türü (algılanan, ideolojik, duygusal-toplumsal, sistemsel, kültürel) Türkiye'deki kamuoyu tartışmasına doğrudan uygulanabilir; Türkiye'de kutuplaşma genellikle tek bir istatistikle (ör. seçmenler arası mesafe) okunuyor. Atlas'ın ayırt edici tarafı, **algılanan kutuplaşmanın gerçek kutuplaşmadan ayrı ölçülmesi** — Türkiye'de 'toplum çok kutuplaştı' algısının kendisi bir veri olarak yok. (2) **Siyasi psikoloji aktarımı**: göçün en derin fay hattı haline gelmesi ve 'bölünme artık aşılamaz' algısının %43'e çıkması Türkiye için de uyarı — kutuplaşma ölçümünde ekonomi ve Kürt meselesi eksenlerinin yanına **göç** ekseni eklenmeden yapılan analizler yanlış eksende kutuplaşma raporlama riski taşır. Uyarı: rapor İspanya'ya özgü, seçim kampanyası sırasında yapıldı ve örneklem çevrimiçi kotalı — Türkiye'de aynı anket uygulansa telefonla anket yöntemiyle yapılan TÜİK/CIS verileriyle karşılaştırılabilir olmayabilir.
 
+## 🔁 Tekrar Paylaşım — 14 Aralık 2026 (Torcal, doğrudan PDF)
+
+Aynı rapor iki tweet ile geldi; ikincisi (14 Aralık 2026, 11:31 UTC, 10 beğeni / 4 RT / 586 görüntüleme) El País'ten geçmeden **doğrudan PDF'e** bağlanıyor:
+
+> "@moreincommon.es/pdfs/atlas-polarizacion-2026.pdf — Imprescindible lectura del Atlas de polarizacion... La polarizacion ha crecido pese a estar muy alta desde 2021. Mis últimos datos coinciden claramente con este informe. **Los datos son devastadores!!! Gran preocupación.**"
+
+Üç ek bilgi:
+
+1. **Kanıt zinciri kısaldı** — birinci tweet El País haberine, ikinci tweet doğrudan rapora gidiyor; ikisi de aynı 2026 edisyonu (ayrı sayfa açılmadı, bu bölüm eklendi).
+2. **Torcal'ın vurgusu değişti** — ilkinde "son yasama dönemi özellikle kutuplaştırıcı", ikincisinde "2021'den beri zaten çok yüksek olduğu halde **daha da arttı**" ve "veriler yıkıcı". Yani Torcal'ın okuması, **düzey değil trend** üzerine: kutuplaşma zaten yüksekken artmaya devam etmesi.
+3. **"Mis últimos datos coinciden"** — Torcal kendi panel verisini kastediyor; bu veri wiki'de kayıtlı değil, bağımsız doğrulama olarak anılıyor ama kaynağı gösterilmiyor. Doğrulanmamış olarak işaretlendi.
+
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
@@ -62,3 +74,4 @@ Türkiye için iki düzeyde kullanılabilir. (1) **Ölçüm çerçevesi**: Atlas
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/more-in-common.md|More in Common]]
+- [[entities/mariano-torcal.md|Mariano Torcal]]
