@@ -50,3 +50,14 @@ Türkiye için doğrudan karşılığı olan bir kurumsal vaka: Sağlık Bakanl�
 ## 🏷 Retorik Roller
 
 - 🏛 **Politika Önerisi**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/kanit-sentezinde-yapay-zeka.md|Kanıt Sentezinde Yapay Zekâ]]
+- [[concepts/yapay-zeka-yonetisimi.md|Yapay Zekâ Yönetişimi]]
+- [[concepts/yapay-zeka-ile-bilimsel-modelleme.md|Yapay Zekâ ile Bilimsel Modelleme]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/ahrq-gov.md|AHRQ]]
+- [[entities/medicaleconomics-com.md|Medical Economics]]
