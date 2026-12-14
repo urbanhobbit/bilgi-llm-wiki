@@ -2545,3 +2545,8 @@
 - Source files: 2026-12-14_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-14] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-14_atlas-de-la-polarizaci-n-2026-espa-a.md]] — Atlas de la Polarización 2026 (España)
+- Source files: 2026-12-14_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+
