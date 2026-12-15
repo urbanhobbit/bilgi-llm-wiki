@@ -55,7 +55,11 @@ Türkiye için doğrudan bir uyarı var: derleme, kavramsal ayrımın **İngiliz
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/bilimsel-dezenformasyon-arastirmalari.md|Bilimsel Dezenformasyon Araştırmaları Haritası]]
+- [[concepts/bilimsel-iletisim.md|Bilimsel İletişim]]
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/misinformation-resilience-indexes.md|Misinformation Resilience Indexes]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/universidad-de-cadiz.md|Universidad de Cádiz]]
