@@ -55,6 +55,8 @@ Türkiye makalede açıkça **ikinci kademe** ülke olarak geçiyor (Çin, Meksi
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/anlati-egemenligi.md|Anlatı Egemenliği (Narrative Dominance)]]
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/british-journal-of-political-science.md|British Journal of Political Science]]
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
