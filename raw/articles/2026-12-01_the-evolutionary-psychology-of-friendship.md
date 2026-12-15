@@ -52,5 +52,8 @@ Jessica D. Ayers (Boise State) ve Jaimie Arona Krems (UCLA / Oklahoma Center for
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/dostluk-rekabeti.md|Dostluk Rekabeti]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/jaimie-arona-krems.md|Jaimie Arona Krems]]
 - [[entities/osf-io.md|Osf Io]]
