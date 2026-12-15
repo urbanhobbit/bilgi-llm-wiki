@@ -53,5 +53,8 @@ Türkiye bağlamında iki kullanımı var. (1) **Kapanma eşiği**: '%75 ve üze
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/ajan-tabanli-salgin-simulasyonu.md|Ajan-Tabanlı Salgın Simülasyonu]]
+- [[concepts/yapay-zeka-ile-bilimsel-modelleme.md|Yapay Zeka ile Bilimsel Modelleme]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
