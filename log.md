@@ -2565,3 +2565,8 @@
 - Source files: 2026-12-15_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-15] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-11_simulating-non-linear-epidemic-dynamics-an-agent-b.md]] — Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions
+- Source files: 2026-12-15_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+

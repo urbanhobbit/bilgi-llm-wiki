@@ -774,4 +774,5 @@
 - [[raw/articles/2026-12-01_the-evolutionary-psychology-of-friendship.md|The evolutionary psychology of friendship]]
 - [[raw/articles/2026-11-06_scientific-disinformation-research-in-communicatio.md|Scientific Disinformation Research in Communications: A Systematic Mapping Review of Themes, Methods and Knowledge Gaps]]
 - [[raw/articles/2026-03-14_unraveling-honest-responding-a-systematic-review-o.md|Unraveling honest responding: a systematic review on the effectiveness of social desirability bias reduction methods in survey research]]
+- [[raw/articles/2026-12-11_simulating-non-linear-epidemic-dynamics-an-agent-b.md|Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions]]
 
