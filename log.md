@@ -2550,3 +2550,8 @@
 - Source files: 2026-12-14_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-15] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_the-evolutionary-psychology-of-friendship.md]] — The evolutionary psychology of friendship
+- Source files: 2026-12-15_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
