@@ -55,5 +55,9 @@ Türkiye'de anket araştırmasının **en zayıf halkası** bu: anketçiler gene
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/sosyal-istenirlik-yanliligi.md|Sosyal İstenirlik Yanlılığı (Social Desirability Bias)]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/quality-and-quantity.md|Quality & Quantity]]
 - [[entities/springer.md|Springer]]
