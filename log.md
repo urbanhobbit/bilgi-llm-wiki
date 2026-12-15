@@ -2555,3 +2555,8 @@
 - Source files: 2026-12-15_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-15] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-06_scientific-disinformation-research-in-communicatio.md]] — Scientific Disinformation Research in Communications: A Systematic Mapping Review of Themes, Methods and Knowledge Gaps
+- Source files: 2026-12-15_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+

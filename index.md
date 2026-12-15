@@ -772,4 +772,5 @@
 - [[raw/articles/2026-09-15_reducing-negative-sentiment-on-social-media-increa.md|Reducing negative sentiment on social media increases well-being]]
 - [[raw/articles/2026-12-14_atlas-de-la-polarizaci-n-2026-espa-a.md|Atlas de la Polarización 2026 (España)]]
 - [[raw/articles/2026-12-01_the-evolutionary-psychology-of-friendship.md|The evolutionary psychology of friendship]]
+- [[raw/articles/2026-11-06_scientific-disinformation-research-in-communicatio.md|Scientific Disinformation Research in Communications: A Systematic Mapping Review of Themes, Methods and Knowledge Gaps]]
 
