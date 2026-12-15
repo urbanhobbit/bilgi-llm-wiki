@@ -2570,3 +2570,8 @@
 - Source files: 2026-12-15_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-15] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-14_russia-s-narrative-dominance-beyond-the-west-const.md]] — Russia's Narrative Dominance beyond the West: Constructing an Alternative Information Order
+- Source files: 2026-12-15_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+
