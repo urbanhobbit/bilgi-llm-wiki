@@ -54,6 +54,11 @@ Türkiye'de bu literatür neredeyse yok — ama pratikte OLUYOR: anket şirketle
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/sentetik-katilimcilar.md|Sentetik Katılımcılar (Synthetic Respondents)]]
+- [[concepts/sentetik-populasyonlar.md|Sentetik Popülasyonlar]]
+- [[concepts/sentetik-agentlarin-psikometrik-gecerliligi.md|Sentetik Agentların Psikometrik Geçerliliği]]
+- [[concepts/toplam-simule-edilmis-anket-hatasi.md|Toplam Simüle Edilmiş Anket Hatası]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/manuel-goyanes.md|Manuel Goyanes]]
 - [[entities/frontiersin-org.md|Frontiersin Org]]
