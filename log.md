@@ -2575,3 +2575,8 @@
 - Source files: 2026-12-15_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-16] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-11_using-large-language-models-to-generate-synthetic-.md]] — Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges
+- Source files: 2026-12-16_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
