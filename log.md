@@ -2580,3 +2580,8 @@
 - Source files: 2026-12-16_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-16] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md]] — Affective polarisation in CSES Module 6: a replication pipeline and an exploratory test of GenAI occupational exposure
+- Source files: 2026-12-16_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+

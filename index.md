@@ -777,4 +777,5 @@
 - [[raw/articles/2026-12-11_simulating-non-linear-epidemic-dynamics-an-agent-b.md|Simulating Non-Linear Epidemic Dynamics: An Agent-Based Evaluation of Intervention Strategies and Metapopulation Interactions]]
 - [[raw/articles/2026-12-14_russia-s-narrative-dominance-beyond-the-west-const.md|Russia's Narrative Dominance beyond the West: Constructing an Alternative Information Order]]
 - [[raw/articles/2026-12-11_using-large-language-models-to-generate-synthetic-.md|Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges]]
+- [[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md|Affective polarisation in CSES Module 6: a replication pipeline and an exploratory test of GenAI occupational exposure]]
 

@@ -53,6 +53,16 @@ Türkiye'de nitel araştırma (derinlemesine görüşme, odak grubu, saha notlar
 - **Anahtar kavramlar (yayıncı):** large language models, ChatGPT, research ethics, algorithmic bias, AI transparency, AI-assisted data analysis, research design.
 - **X'te dolaşımı:** [@TheQualReport (The Qualitative Report)](https://x.com/TheQualReport/status/2112907550291116254) — 21 Ekim 2026, "Explore AI through a qualitative research lens" çerçevesiyle bölümü duyurdu; gönderi doğrudan DOI'ye gidiyor (aracı link yok).
 
+## 🔁 Aynı kaynak yeniden geldi (16 Aralık 2026)
+
+Kullanıcı aynı DOI'yi tekrar gönderdi (`10.1079/9781800626607.0008`) — yeni sayfa açılmadı. Bu turda **CABI Digital Library sayfası** treg.web.extract ile açıldı (doğrudan istek 403 Cloudflare döndü; çıkarım 9.697 karakter: özet + tam kaynakça + dizin). Yeni doğrulanan ayrıntılar:
+
+- **Yazar dibi:** Ann Armstrong'un e-postası `nu.edu` (National University, ABD) — sayfadaki kurum bilgisi bu.
+- **Editör:** Dr Prokopis A. Christou (Cyprus University of Technology); kitap DOI'si `10.1079/9781800626607.0000`.
+- **ISBN:** 978-1-80062-658-4 (hardback) · 978-1-80062-659-1 (ePDF) · 978-1-80062-660-7 (ePUB). Bölüm **8**; önceki `...0007`, sonraki `...0009` (AI in Ethnography).
+- **Kaynakça** (yayıncı sayfasından): Braun & Clarke 2006/2019/2022, Creswell & Poth 2024, Miles-Huberman-Saldaña 2022, Merriam & Tisdell 2016, DeWalt & DeWalt 2011, Roberts vd. 2024 (*Critical Perspectives on Accounting* 99:102722 — LLM "assistance": vaatler ve tehlikeler), Zhang vd. 2023 (QualiGPT, arXiv 2310.07061), Christou 2023a/b, OpenAI 2024.
+- **Erişim teyidi:** sayfa "Get full access to this chapter" duvarı gösteriyor — gövde yok. Önceki kayıttaki "kapalı erişim" notu doğrulandı.
+
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
@@ -62,7 +72,10 @@ Türkiye'de nitel araştırma (derinlemesine görüşme, odak grubu, saha notlar
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/nitel-arastirmada-llm.md|Nitel Araştırmada LLM Kullanımı]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/cabi-international.md|CABI (CAB International)]]
 
 ### 📄 İlgili Makaleler
 - [[raw/articles/2026-06-16_the-use-and-methodological-reporting-of-large-lang.md|The use and methodological reporting of large language models in qualitative research]] — LLM kullanımının raporlanma pratiği
