@@ -54,9 +54,12 @@ Türkiye CSES Modül 6'da **yok** (16 çalışma arasında Türkiye yok) — yan
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/duygusal-kutuplasma-endeksi.md|Duygusal Kutuplaşma Endeksi (Reiljan API)]]
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populist-oylama.md|Popülist Oy Verme]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/cses-org.md|CSES (Comparative Study of Electoral Systems)]]
