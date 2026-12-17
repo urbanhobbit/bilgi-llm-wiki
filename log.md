@@ -2585,3 +2585,8 @@
 - Source files: 2026-12-16_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-17] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_how-divided-are-we-polarization-political-violence.md]] — How Divided Are We? Polarization & Political Violence in the United States
+- Source files: 2026-12-16_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+
