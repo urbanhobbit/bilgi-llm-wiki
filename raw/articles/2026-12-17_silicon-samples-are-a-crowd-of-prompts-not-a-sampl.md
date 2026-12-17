@@ -54,5 +54,10 @@ Türkiye'de 'sentetik seçmen / yapay zekâ ile anket simülasyonu' tartışmas�
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/silikon-ornekleme.md|Silikon Örnekleme (Silicon Sampling)]]
+- [[concepts/sentetik-katilimcilar.md|Sentetik Katılımcılar (Synthetic Respondents)]]
+- [[concepts/silikon-denekler-ve-grup-deneyi-tahmini.md|Silikon Denekler ve Grup Deneyi Tahmini]]
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/dirk-wulff.md|Dirk U. Wulff]]
