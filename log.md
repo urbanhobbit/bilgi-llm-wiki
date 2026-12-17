@@ -2590,3 +2590,8 @@
 - Source files: 2026-12-16_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-17] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-16_asymmetric-polarization-affective-hostility-and-do.md]] — Asymmetric Polarization: Affective Hostility and Dominant-Party Politics in Mexico, 2024
+- Source files: 2026-12-17_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+

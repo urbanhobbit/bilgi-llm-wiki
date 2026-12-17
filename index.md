@@ -779,4 +779,5 @@
 - [[raw/articles/2026-12-11_using-large-language-models-to-generate-synthetic-.md|Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges]]
 - [[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md|Affective polarisation in CSES Module 6: a replication pipeline and an exploratory test of GenAI occupational exposure]]
 - [[raw/articles/2026-12-01_how-divided-are-we-polarization-political-violence.md|How Divided Are We? Polarization & Political Violence in the United States]]
+- [[raw/articles/2026-12-16_asymmetric-polarization-affective-hostility-and-do.md|Asymmetric Polarization: Affective Hostility and Dominant-Party Politics in Mexico, 2024]]
 
