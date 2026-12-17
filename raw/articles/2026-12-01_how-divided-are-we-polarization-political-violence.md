@@ -56,6 +56,12 @@ Türkiye'ye doğrudan taşınamaz: rapor **yalnız ABD** üzerine ve 'şiddet d�
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/algilama-boslugu.md|Algılama Boşluğu (Perception Gap)]]
+- [[concepts/yanlis-kutuplasma.md|Yanlış Kutuplaşma]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
 - [[concepts/siyasal-siddet.md|Siyasal Şiddet]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/harry-frank-guggenheim-foundation.md|Harry Frank Guggenheim Foundation (HFG)]]
+- [[entities/more-in-common.md|More in Common]]
