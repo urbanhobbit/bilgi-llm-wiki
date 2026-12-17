@@ -780,4 +780,5 @@
 - [[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md|Affective polarisation in CSES Module 6: a replication pipeline and an exploratory test of GenAI occupational exposure]]
 - [[raw/articles/2026-12-01_how-divided-are-we-polarization-political-violence.md|How Divided Are We? Polarization & Political Violence in the United States]]
 - [[raw/articles/2026-12-16_asymmetric-polarization-affective-hostility-and-do.md|Asymmetric Polarization: Affective Hostility and Dominant-Party Politics in Mexico, 2024]]
+- [[raw/articles/2026-12-17_silicon-samples-are-a-crowd-of-prompts-not-a-sampl.md|Silicon Samples Are a Crowd of Prompts, Not a Sample of People]]
 

@@ -2595,3 +2595,8 @@
 - Source files: 2026-12-17_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-17] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-17_silicon-samples-are-a-crowd-of-prompts-not-a-sampl.md]] — Silicon Samples Are a Crowd of Prompts, Not a Sample of People
+- Source files: 2026-12-17_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
