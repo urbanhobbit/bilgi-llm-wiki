@@ -55,10 +55,14 @@ Bu vaka **Türkiye için doğrudan karşılaştırma değil**, çünkü Meksika 
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/fosil-yakit-subvansiyonu-geri-tepmesi.md|Fosil Yakıt Sübvansiyonu Geri Tepmesi (Fuel Subsidy Backlash)]]
+- [[concepts/yapisal-asimetri.md|Yapısal Asimetri (Kutuplaşmada)]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/negative-partisanship.md|Negatif Partizanlik]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/raul-zepeda-gil.md|Raúl Zepeda Gil]]
+- [[entities/sergio-bejar.md|Sergio Béjar]]
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
