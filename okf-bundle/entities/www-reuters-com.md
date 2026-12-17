@@ -24,8 +24,8 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 40 931](/references/ocuklar-ve-dijital-ortam-40-931.md)
-- [Ocuklar Ve Dijital Ortam 48 939](/references/ocuklar-ve-dijital-ortam-48-939.md)
-- [Ocuklar Ve Dijital Ortam 49 940](/references/ocuklar-ve-dijital-ortam-49-940.md)
-- [Ocuklar Ve Dijital Ortam 50 941](/references/ocuklar-ve-dijital-ortam-50-941.md)
-- [Ocuklar Ve Dijital Ortam 56 947](/references/ocuklar-ve-dijital-ortam-56-947.md)
+- [Ocuklar Ve Dijital Ortam 40 931](../../raw/articles/2026-06-26_article-from-www-reuters-com-greece-expected-annou.md)
+- [Ocuklar Ve Dijital Ortam 48 939](../../raw/articles/2026-06-26_greece-plans-social-media-ban-for-children-under-1.md)
+- [Ocuklar Ve Dijital Ortam 49 940](../../raw/articles/ocuklar-ve-dijital-ortam-49-940.md)
+- [Ocuklar Ve Dijital Ortam 50 941](../../raw/articles/ocuklar-ve-dijital-ortam-50-941.md)
+- [Ocuklar Ve Dijital Ortam 56 947](../../raw/articles/ocuklar-ve-dijital-ortam-56-947.md)

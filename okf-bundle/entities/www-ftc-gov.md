@@ -21,5 +21,5 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 22 913](/references/ocuklar-ve-dijital-ortam-22-913.md)
-- [Ocuklar Ve Dijital Ortam 37 928](/references/ocuklar-ve-dijital-ortam-37-928.md)
+- [Ocuklar Ve Dijital Ortam 22 913](../../raw/articles/2026-06-26_complying-with-coppa-federal-trade-commission-guid.md)
+- [Ocuklar Ve Dijital Ortam 37 928](../../raw/articles/2026-06-26_article-from-www-ftc-gov-childrens-online-privacy-.md)

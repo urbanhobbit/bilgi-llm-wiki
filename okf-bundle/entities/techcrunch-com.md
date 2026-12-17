@@ -22,6 +22,6 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 41 932](/references/ocuklar-ve-dijital-ortam-41-932.md)
-- [Ocuklar Ve Dijital Ortam 70 961](/references/ocuklar-ve-dijital-ortam-70-961.md)
-- [Ocuklar Ve Dijital Ortam 71 962](/references/ocuklar-ve-dijital-ortam-71-962.md)
+- [Ocuklar Ve Dijital Ortam 41 932](../../raw/articles/2026-06-26_article-from-techcrunch-com-social-media-ban-child.md)
+- [Ocuklar Ve Dijital Ortam 70 961](../../raw/articles/2026-06-26_social-media-ban-for-children-countries-comparison.md)
+- [Ocuklar Ve Dijital Ortam 71 962](../../raw/articles/2026-06-26_social-media-ban-children.md)

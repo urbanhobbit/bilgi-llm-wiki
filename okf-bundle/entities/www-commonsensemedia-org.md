@@ -24,8 +24,8 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 11 902](/references/ocuklar-ve-dijital-ortam-11-902.md)
-- [Ocuklar Ve Dijital Ortam 13 904](/references/ocuklar-ve-dijital-ortam-13-904.md)
-- [Ocuklar Ve Dijital Ortam 5 896](/references/ocuklar-ve-dijital-ortam-5-896.md)
-- [Ocuklar Ve Dijital Ortam 69 960](/references/ocuklar-ve-dijital-ortam-69-960.md)
-- [Ocuklar Ve Dijital Ortam 8 899](/references/ocuklar-ve-dijital-ortam-8-899.md)
+- [Ocuklar Ve Dijital Ortam 11 902](../../raw/articles/2026-06-26_article-from-www-commonsensemedia-org-teen-social-.md)
+- [Ocuklar Ve Dijital Ortam 13 904](../../raw/articles/2026-06-26_article-from-www-commonsensemedia-org-the-state-of.md)
+- [Ocuklar Ve Dijital Ortam 5 896](../../raw/articles/2026-06-26_2026-national-survey-kids-and-technology-common-se.md)
+- [Ocuklar Ve Dijital Ortam 69 960](../../raw/articles/2026-06-26_common-sense-media-research-the-state-of-kids-and-.md)
+- [Ocuklar Ve Dijital Ortam 8 899](../../raw/articles/2026-06-26_article-from-www-commonsensemedia-org-childrens-me.md)

@@ -21,5 +21,5 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 32 923](/references/ocuklar-ve-dijital-ortam-32-923.md)
-- [Ocuklar Ve Dijital Ortam 34 925](/references/ocuklar-ve-dijital-ortam-34-925.md)
+- [Ocuklar Ve Dijital Ortam 32 923](../../raw/articles/2026-06-26_article-from-bianet-org-265342-dijital-guvenligin-.md)
+- [Ocuklar Ve Dijital Ortam 34 925](../../raw/articles/2026-06-26_265342-dijital-guvenligin-secim-surecindeki-onemi.md)

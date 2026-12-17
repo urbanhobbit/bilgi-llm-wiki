@@ -23,7 +23,7 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Akademik Yayn 11 978](/references/akademik-yayn-11-978.md)
-- [Akademik Yayn 2 969](/references/akademik-yayn-2-969.md)
-- [Akademik Yayn 6 973](/references/akademik-yayn-6-973.md)
-- [Akademik Yayn 7 974](/references/akademik-yayn-7-974.md)
+- [Akademik Yayn 11 978](../../raw/articles/2026-06-26_oxford-academic-poq-article-doi-10-1093-poq-nfag01.md)
+- [Akademik Yayn 2 969](../../raw/articles/2026-06-26_academic-article-public-opinion-quarterly-oxford-u.md)
+- [Akademik Yayn 6 973](../../raw/articles/2026-06-26_nfag014.md)
+- [Akademik Yayn 7 974](../../raw/articles/2026-06-26_oxford-academic-public-opinion-quarterly-advanced-.md)

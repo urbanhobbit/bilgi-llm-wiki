@@ -20,4 +20,4 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Bethlehem Tekola On Emotion In Research 738](/references/bethlehem-tekola-on-emotion-in-research-738.md)
+- [Bethlehem Tekola On Emotion In Research 738](../../raw/articles/2026-06-26_bethlehem-tekola-on-emotion-in-research.md)

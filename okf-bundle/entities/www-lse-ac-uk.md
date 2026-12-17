@@ -22,6 +22,6 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 2 893](/references/ocuklar-ve-dijital-ortam-2-893.md)
-- [Ocuklar Ve Dijital Ortam 75 966](/references/ocuklar-ve-dijital-ortam-75-966.md)
-- [Ocuklar Ve Dijital Ortam 76 967](/references/ocuklar-ve-dijital-ortam-76-967.md)
+- [Ocuklar Ve Dijital Ortam 2 893](../../raw/articles/2026-06-26_child-rights-and-digital-regulation-lse-digital-fu.md)
+- [Ocuklar Ve Dijital Ortam 75 966](../../raw/articles/2026-06-26_lse-conference-child-rights-and-digital-regulation.md)
+- [Ocuklar Ve Dijital Ortam 76 967](../../raw/articles/2026-06-26_child-rights-regulation-event-lse-digital-futures-.md)

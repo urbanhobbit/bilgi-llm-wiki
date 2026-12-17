@@ -22,6 +22,6 @@ timestamp: 2026-05-21 00:00:00+00:00
 
 ## İlişkili Referanslar
 
-- [Ocuklar Ve Dijital Ortam 30 921](/references/ocuklar-ve-dijital-ortam-30-921.md)
-- [Ocuklar Ve Dijital Ortam 54 945](/references/ocuklar-ve-dijital-ortam-54-945.md)
-- [Ocuklar Ve Dijital Ortam 9 900](/references/ocuklar-ve-dijital-ortam-9-900.md)
+- [Ocuklar Ve Dijital Ortam 30 921](../../raw/articles/2026-06-26_article-from-www-bbc-com-20260317-how-kids-are-act.md)
+- [Ocuklar Ve Dijital Ortam 54 945](../../raw/articles/2026-06-26_article-from-www-bbc-com-world-europe-greece-socia.md)
+- [Ocuklar Ve Dijital Ortam 9 900](../../raw/articles/2026-06-26_article-from-www-bbc-com-education-childrens-onlin.md)
