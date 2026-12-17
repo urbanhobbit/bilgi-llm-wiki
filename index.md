@@ -781,4 +781,5 @@
 - [[raw/articles/2026-12-01_how-divided-are-we-polarization-political-violence.md|How Divided Are We? Polarization & Political Violence in the United States]]
 - [[raw/articles/2026-12-16_asymmetric-polarization-affective-hostility-and-do.md|Asymmetric Polarization: Affective Hostility and Dominant-Party Politics in Mexico, 2024]]
 - [[raw/articles/2026-12-17_silicon-samples-are-a-crowd-of-prompts-not-a-sampl.md|Silicon Samples Are a Crowd of Prompts, Not a Sample of People]]
+- [[raw/articles/2026-12-16_fuelling-polarisation-amlo-energy-subsidies-and-th.md|Fuelling Polarisation: AMLO, Energy Subsidies and the 2018 Mexican Presidential Election]]
 

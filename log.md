@@ -2600,3 +2600,8 @@
 - Source files: 2026-12-17_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-17] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-16_fuelling-polarisation-amlo-energy-subsidies-and-th.md]] — Fuelling Polarisation: AMLO, Energy Subsidies and the 2018 Mexican Presidential Election
+- Source files: 2026-12-17_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
