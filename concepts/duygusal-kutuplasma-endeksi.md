@@ -11,7 +11,7 @@ timestamp: '2026-12-16T03:20:00Z'
 created: 2026-12-16
 updated: 2026-12-16
 sources:
-- raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicatio.md
+- raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md
 related:
 - duygusal-kutuplasma
 - sosyal-kutuplasma

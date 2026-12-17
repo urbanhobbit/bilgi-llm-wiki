@@ -11,7 +11,7 @@ timestamp: '2026-11-06T18:20:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populists.md
+- raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populis.md
 confidence: high
 ---
 
@@ -36,6 +36,6 @@ confidence: high
 
 ## Bu wiki'de VoxEU kolonundan türetilen kayıtlar
 
-- [[raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populists.md|Ajzenman, Aksoy & Pickard: popülist yönetim altında yetişmek ve sıfır-toplamlı inançlar]] — alttaki makale: "Populist rule and the formation of zero-sum beliefs" (SSRN WP 7438339).
+- [[raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populis.md|Ajzenman, Aksoy & Pickard: popülist yönetim altında yetişmek ve sıfır-toplamlı inançlar]] — alttaki makale: "Populist rule and the formation of zero-sum beliefs" (SSRN WP 7438339).
 
 Kurum: [cepr.org](https://cepr.org/) · VoxEU: [cepr.org/voxeu](https://cepr.org/voxeu)

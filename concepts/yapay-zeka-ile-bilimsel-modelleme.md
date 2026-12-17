@@ -12,7 +12,7 @@ timestamp: '2026-11-06T19:35:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-models.md
+- raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-m.md
 related:
 - concepts/siyaset-bilimi-metodolojisi.md
 - concepts/yapay-zeka-yonetisimi.md
@@ -60,4 +60,4 @@ Aynı mantık sosyal bilimde de işliyor: bir anket modeli, bir oy tahmin modeli
 
 Türkiye'de seçim modellemesi ve kamuoyu simülasyonu tam bu noktada: model belirsizliği (çoklu spesifikasyon) yerine tek nokta tahmini dolaşıma giriyor.
 
-Kayıt: [[raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-models.md|Macke, Gedon & Wahl (2026, Anthropic Science Blog)]]
+Kayıt: [[raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-m.md|Macke, Gedon & Wahl (2026, Anthropic Science Blog)]]

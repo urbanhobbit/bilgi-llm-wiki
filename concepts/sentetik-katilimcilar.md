@@ -12,7 +12,7 @@ timestamp: '2026-12-16T01:30:00Z'
 created: 2026-12-16
 updated: 2026-12-16
 sources:
-- raw/articles/2026-12-11_using-large-language-models-to-generate-synthetic-respon.md
+- raw/articles/2026-12-11_using-large-language-models-to-generate-synthetic-.md
 related:
 - sentetik-populasyonlar
 - sentetik-agentlarin-psikometrik-gecerliligi

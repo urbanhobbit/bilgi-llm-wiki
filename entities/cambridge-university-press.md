@@ -26,7 +26,7 @@ sources:
 
 ## Wiki'deki Kaynaklar (1)
 
-- [[raw/articles/2026-09-01_measuring-partisanship-and-representation-in-online.md|Measuring Partisanship and Representation in Online Congressional Communications]]
+- [[raw/articles/2026-09-01_measuring-partisanship-and-representation-in-onlin.md|Measuring Partisanship and Representation in Online Congressional Communications]]
 
 ## Political Analysis hattı
 

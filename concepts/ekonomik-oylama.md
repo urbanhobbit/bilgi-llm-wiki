@@ -12,7 +12,7 @@ timestamp: '2026-11-06T17:05:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-05_zilinsky-maga-republicans-economy-hardship.md
+- raw/articles/2026-11-05_zilinsky-schaffner-maga-vs-non-maga-republicans-on.md
 related:
 - concepts/partizan-kimlik.md
 - concepts/diploma-divide.md

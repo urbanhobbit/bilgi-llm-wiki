@@ -14,7 +14,7 @@ timestamp: '2026-11-05T02:00:00Z'
 created: '2026-11-05'
 updated: '2026-11-05'
 sources:
-- raw/articles/2026-11-04_from-voice-to-influence-how-childrens-participation-ca.md
+- raw/articles/2026-11-04_from-voice-to-influence-how-children-s-participati.md
 ---
 
 # Şükran Uçuş
@@ -27,7 +27,7 @@ Türkiye'den uluslararası bir platformda çocuk katılımı hakkında yazan isi
 
 ## Bu Wiki'de
 
-- **2026-11-04 — "From Voice to Influence: How Children's Participation Can Help Shape the Future"**: UNCRC m.12 temelli katılım hakkı, Hart merdiveni eleştirisi, Lundy'nin dört unsuru, tokenizmin üç maliyeti → [[raw/articles/2026-11-04_from-voice-to-influence-how-childrens-participation-ca.md|kayıt]].
+- **2026-11-04 — "From Voice to Influence: How Children's Participation Can Help Shape the Future"**: UNCRC m.12 temelli katılım hakkı, Hart merdiveni eleştirisi, Lundy'nin dört unsuru, tokenizmin üç maliyeti → [[raw/articles/2026-11-04_from-voice-to-influence-how-children-s-participati.md|kayıt]].
 
 ## İlgili
 

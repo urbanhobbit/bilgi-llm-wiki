@@ -25,7 +25,7 @@ sources:
 
 ## Wiki İlişkileri
 
-- [[raw/articles/2026-09-12_partisans-misperceive-and-are-influenced-by-dyna.md|Loustau et al. (2026) — Partisans misperceive and are influenced by dynamic norms]]
+- [[raw/articles/2026-09-12_partisans-misperceive-and-are-influenced-by-dynami.md|Loustau et al. (2026) — Partisans misperceive and are influenced by dynamic norms]]
 
 ## Not
 

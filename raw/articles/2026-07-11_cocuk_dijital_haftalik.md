@@ -54,8 +54,6 @@ Speyer, Stockmann, Dilek, Onursal-Beşgül ve ark. tarafından Cooperation and C
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
-- [[concepts/dijital-ucurum.md|Dijital Uçurum]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 ### 🏛 İlgili Kurum/Kişiler
-- [[entities/sage-publications.md|SAGE Publications]]
-- [[entities/oxford-university-press.md|Oxford University Press]]
+- [[entities/journals-sagepub-com.md|SAGE Publications]]

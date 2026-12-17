@@ -93,7 +93,7 @@ When the user asks you to lint or health-check the wiki:
 
 Each entry in `wiki/index.md` is one line:
 
-    - [[Page Name]] — one-line summary
+    - `Page Name` — one-line summary
 
 Organized under category headers: Sources, Entities, Concepts, Synthesis.
 

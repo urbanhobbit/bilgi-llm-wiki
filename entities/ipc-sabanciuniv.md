@@ -11,7 +11,7 @@ timestamp: '2026-11-06T18:25:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_briones-beyond-climate-denial-misinformation-turkiye.md
+- raw/articles/2026-11-06_briones-beyond-climate-denial-misinformation-on-cl.md
 confidence: high
 ---
 
@@ -32,6 +32,6 @@ Rapor "analiz" ise bulgular **hakemli değil**; sayı aktarırken rapordaki kayn
 
 ## Bu wiki'de IPC yayınları
 
-- [[raw/articles/2026-11-06_briones-beyond-climate-denial-misinformation-turkiye.md|Briones (2026): Beyond Climate Denial — Türkiye'de iklim dezenformasyonu]]
+- [[raw/articles/2026-11-06_briones-beyond-climate-denial-misinformation-on-cl.md|Briones (2026): Beyond Climate Denial — Türkiye'de iklim dezenformasyonu]]
 
 Kurum: [ipc.sabanciuniv.edu](https://ipc.sabanciuniv.edu/en)

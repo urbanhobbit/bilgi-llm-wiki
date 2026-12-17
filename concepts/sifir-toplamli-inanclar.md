@@ -12,7 +12,7 @@ timestamp: '2026-11-06T18:30:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populists.md
+- raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populis.md
 related:
 - concepts/populizm.md
 - concepts/populist-oylama.md
@@ -58,4 +58,4 @@ Ajzenman, Aksoy & Pickard (2026), 53 ülkede 260.000'den fazla katılımcıyla, 
 
 Türkiye bu literatürde iki yerde birden duruyor: (1) sıfır toplamlı düşünmede **ABD ile arasındaki farkın büyüklüğü ölçek olarak kullanılıyor** — yani Türkiye yüksek sıfır toplamlı inanç havuzunun tepesinde; (2) 2000'lerin başından itibaren iktidarda olan bir yönetim altında **birden fazla kuşak** biçimlendirici yıllarını geçirdi. Ajzenman vd.'nin tasarımı Türkiye'ye uygulanabilir: WVS/ISSP Türkiye dalgaları + doğum kohortu karşılaştırması. Kritik nokta, popülist lider sınıflandırmasında Türkiye'nin nasıl kodlandığı — sınıflandırma seçimi sonucu doğrudan belirler.
 
-Kayıt: [[raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populists.md|Ajzenman, Aksoy & Pickard (2026, VoxEU/SSRN)]]
+Kayıt: [[raw/articles/2026-11-06_ajzenman-aksoy-pickard-coming-of-age-under-populis.md|Ajzenman, Aksoy & Pickard (2026, VoxEU/SSRN)]]

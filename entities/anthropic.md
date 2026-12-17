@@ -11,7 +11,7 @@ timestamp: '2026-11-06T19:30:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-models.md
+- raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-m.md
 confidence: high
 ---
 
@@ -33,6 +33,6 @@ Yapay zeka şirketi; kendini **Public Benefit Corporation** olarak tanımlıyor.
 
 ## Bu wiki'de Anthropic kaynaklı kayıtlar
 
-- [[raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-models.md|Macke, Gedon & Wahl: AI'a bilimsel model kurdurmak]] — Science Blog konuk yazısı; üç adımlı modelleme çerçevesi ve simülasyona dayalı çıkarım (SBI).
+- [[raw/articles/2026-11-06_macke-gedon-wahl-teaching-ai-to-build-scientific-m.md|Macke, Gedon & Wahl: AI'a bilimsel model kurdurmak]] — Science Blog konuk yazısı; üç adımlı modelleme çerçevesi ve simülasyona dayalı çıkarım (SBI).
 
 Site: [anthropic.com](https://www.anthropic.com/)

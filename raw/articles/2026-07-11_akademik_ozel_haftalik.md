@@ -20,4 +20,3 @@ Bu hafta (7-11 Temmuz 2026) AKADEMİK ÖZEL kategorisinde yeni kaynak tespit edi
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
-- [[concepts/akademik-arastirma-metodolojisi.md|Akademik Araştırma Metodolojisi]]

@@ -13,7 +13,7 @@ timestamp: '2026-11-05T01:00:00Z'
 created: '2026-11-05'
 updated: '2026-11-05'
 sources:
-- raw/articles/2026-11-04_designing-behavioral-profiles-for-language-model-sim.md
+- raw/articles/2026-10-31_designing-behavioral-profiles-for-language-model-s.md
 ---
 
 # Robin Na
@@ -26,7 +26,7 @@ MIT'de araştırmacı. Çalışma alanı: **LLM'lerin insan davranışını sim�
 
 ## Bu Wiki'de
 
-- **2026-10-31 — "Designing Behavioral Profiles for Language Model Simulation of Out-of-Distribution Human Behavior"** (arXiv:2611.00661): üç oyun ailesinde tek özellikli profillerin genel amaçlı persona kütüphanelerini geçtiği; daha fazla özelliğin fayda sağlamadığı; bazı özelliklerin simülasyonu profilsizden kötüleştirdiği çalışma → [[raw/articles/2026-11-04_designing-behavioral-profiles-for-language-model-sim.md|kayıt]].
+- **2026-10-31 — "Designing Behavioral Profiles for Language Model Simulation of Out-of-Distribution Human Behavior"** (arXiv:2611.00661): üç oyun ailesinde tek özellikli profillerin genel amaçlı persona kütüphanelerini geçtiği; daha fazla özelliğin fayda sağlamadığı; bazı özelliklerin simülasyonu profilsizden kötüleştirdiği çalışma → [[raw/articles/2026-10-31_designing-behavioral-profiles-for-language-model-s.md|kayıt]].
 
 ## İlgili
 

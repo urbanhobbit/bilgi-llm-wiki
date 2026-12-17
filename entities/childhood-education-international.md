@@ -14,7 +14,7 @@ timestamp: '2026-11-05T02:00:00Z'
 created: '2026-11-05'
 updated: '2026-11-05'
 sources:
-- raw/articles/2026-11-04_from-voice-to-influence-how-childrens-participation-ca.md
+- raw/articles/2026-11-04_from-voice-to-influence-how-children-s-participati.md
 ---
 
 # Childhood Education International (CE International)
@@ -27,7 +27,7 @@ Kurumun yayın çizgisi, çocukları yalnızca korunacak taraf değil **karar s�
 
 ## Bu Wiki'de
 
-- **2026-11-04 — "From Voice to Influence"** (Şükran Uçuş): çocuk katılımında ses-etki boşluğu, Lundy modeli, AI/iklim/eğitim arenaları → [[raw/articles/2026-11-04_from-voice-to-influence-how-childrens-participation-ca.md|kayıt]].
+- **2026-11-04 — "From Voice to Influence"** (Şükran Uçuş): çocuk katılımında ses-etki boşluğu, Lundy modeli, AI/iklim/eğitim arenaları → [[raw/articles/2026-11-04_from-voice-to-influence-how-children-s-participati.md|kayıt]].
 
 ## İlgili
 

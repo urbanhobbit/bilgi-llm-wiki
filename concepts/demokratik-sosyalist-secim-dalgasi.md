@@ -38,4 +38,4 @@ Seçim sonrası *The Economist*'in veri ekibinden Dan Rosenheck, **her yarış i
 **Yöntemsel uyarılar:** (1) beklenen oy payı modelleri aday kalitesi, eyalet eğilimi ve ulusal salınımı aynı anda kontrol etmeye çalışır; sonuç **model spesifikasyonuna duyarlıdır**; (2) tek yarış (Michigan) üzerinden genelleme yapılamaz; (3) ön seçim zaferi ile genel seçim performansı farklı sorulardır — 2026 verisi ikincisinde ılımlı avantajına işaret ediyor, ama bu "solcu adaylar seçilemez" demek değil, **"dalga yılında fark dalganın büyüklüğünde saklı"** demek.
 
 ## Bağlantılı
-[[concepts/populizm.md|Popülizm]] · [[concepts/partizan-kimlik.md|Partizan Kimlik]] · [[concepts/abd-secim-sistemi.md|ABD Seçim Sistemi]] · [[raw/articles/2026-11-06_rosenheck-blue-wave-powered-by-moderate-democrats.md|Rosenheck (2026): ılımlılar tezi]]
+[[concepts/populizm.md|Popülizm]] · [[concepts/partizan-kimlik.md|Partizan Kimlik]] · [[concepts/abd-secim-sistemi.md|ABD Seçim Sistemi]] · [[raw/articles/2026-11-06_rosenheck-the-blue-wave-was-powered-by-moderate-de.md|Rosenheck (2026): ılımlılar tezi]]

@@ -252,16 +252,10 @@ Bu tablonun Türkiye açısından kritik noktası şudur: **çocuk koruması ger
 - [[concepts/dijital-okuryazarlik.md|Dijital Okuryazarlık]]
 - [[concepts/dijital-vatandaslik.md|Dijital Vatandaşlık]]
 - [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation]]
-- [[concepts/prebunking.md|Ön-Yanıltma (Pre-bunking)]]
-- [[concepts/kutuplasma.md|Kutuplaşma]]
-- [[concepts/llm-nitel-arastirma.md|LLM ve Nitel Araştırma Etiği]]
+- [[concepts/nitel-arastirmada-llm.md|LLM ve Nitel Araştırma Etiği]]
 
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/btk.md|BTK (Bilgi Teknolojileri ve İletişim Kurumu)]]
-- [[entities/kvkk.md|KVKK (Kişisel Verileri Koruma Kurumu)]]
-- [[entities/tbmm-dijital-mecralar-komisyonu.md|TBMM Dijital Mecralar Komisyonu]]
-- [[entities/aile-sosyal-hizmetler-bakanligi.md|Aile ve Sosyal Hizmetler Bakanlığı]]
-- [[entities/meb.md|MEB (Millî Eğitim Bakanlığı)]]
 - [[entities/unicef.md|UNICEF]]
 - [[entities/esafety-commissioner.md|eSafety Commissioner (Avustralya)]]
 

@@ -12,7 +12,7 @@ created: '2026-11-06'
 updated: '2026-11-06'
 sources:
 - raw/articles/2026-11-05_zilinsky-educational-polarization-by-race.md
-- raw/articles/2026-11-05_zilinsky-maga-republicans-economy-hardship.md
+- raw/articles/2026-11-05_zilinsky-schaffner-maga-vs-non-maga-republicans-on.md
 confidence: medium
 ---
 
@@ -35,6 +35,6 @@ NORC at the University of Chicago'nun yürüttüğü **tarafsız, 50 eyaletlik s
 ## Bu wiki'de CHEP verisiyle üretilen kayıtlar
 
 - [[raw/articles/2026-11-05_zilinsky-educational-polarization-by-race.md|Eğitim kutuplaşması ırka göre değişiyor]] — eğitim makasının beyaz seçmende 39, siyahta 3 puan olması.
-- [[raw/articles/2026-11-05_zilinsky-maga-republicans-economy-hardship.md|MAGA ve non-MAGA Cumhuriyetçiler ekonomiye nasıl bakıyor]] — aynı zorluklara farklı hükümler.
+- [[raw/articles/2026-11-05_zilinsky-schaffner-maga-vs-non-maga-republicans-on.md|MAGA ve non-MAGA Cumhuriyetçiler ekonomiye nasıl bakıyor]] — aynı zorluklara farklı hükümler.
 
 Kurum: [NORC at the University of Chicago](https://www.norc.org/) · proje duyurusu: [norc.org](https://www.norc.org/research/library/norc-launches-civic-health-and-elections-project.html)

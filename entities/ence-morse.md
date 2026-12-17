@@ -13,7 +13,7 @@ timestamp: '2026-11-04T17:00:00Z'
 created: '2026-11-04'
 updated: '2026-11-04'
 sources:
-- raw/articles/2026-11-04_the-voting-groups-that-powered-the-democratic-sweep.md
+- raw/articles/2026-11-04_washington-post-the-voting-groups-that-powered-the.md
 ---
 
 # Ence Morse
@@ -26,7 +26,7 @@ The Washington Post'ta veri gazetecisi. Çalışmaları seçim sonuçlarını il
 
 ## Bu Wiki'de
 
-- **2026-11-04 — "The voting groups that powered the Democratic sweep":** ilçe tipolojisiyle (Hispanik çoğunluklu, düşük gelirli, genç, kırsal) Demokratlara kaymayı ölçen analiz → [[raw/articles/2026-11-04_the-voting-groups-that-powered-the-democratic-sweep.md|kayıt]].
+- **2026-11-04 — "The voting groups that powered the Democratic sweep":** ilçe tipolojisiyle (Hispanik çoğunluklu, düşük gelirli, genç, kırsal) Demokratlara kaymayı ölçen analiz → [[raw/articles/2026-11-04_washington-post-the-voting-groups-that-powered-the.md|kayıt]].
 
 ## İlgili
 

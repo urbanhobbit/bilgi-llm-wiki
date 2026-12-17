@@ -9,7 +9,7 @@ tags:
   - open-access
   - academic-institution
 sources:
-  - raw/articles/2026-09-25_one-sentence-at-a-time-a-quantitative-history-of.md
+  - raw/articles/2026-09-25_one-sentence-at-a-time-a-quantitative-history-of-r.md
 ---
 
 # HAL Open Archive (hal.science)
@@ -22,4 +22,4 @@ Fransa'nın ulusal açık erişim arşivi (Hyper Articles en Ligne); CNRS ve CCS
 - Künye: `https://api.archives-ouvertes.fr/search/?q=halId_s:hal-<id>&wt=json` — `title_s`, `authFullName_s`, `abstract_s`, `producedDate_s`, `docType_s`, `fileMain_s`, `journalTitle_s` alanları anahtarsız gelir.
 - Tam metin alternatifi: OpenAlex kaydındaki `locations[]` içinden OSF/SocArXiv, DIAL (UCLouvain), arXiv veya yayıncı sürümüne geçilir — HAL'in kendi PDF'i genellikle en zor yoldur.
 
-**Bağlantılı çalışmalar:** [[raw/articles/2026-09-25_one-sentence-at-a-time-a-quantitative-history-of.md|One Sentence at a Time: A Quantitative History of Rationality in Economic Thought]] (hal-05431080; Anubis nedeniyle tam metin SocArXiv v3 üzerinden okundu)
+**Bağlantılı çalışmalar:** [[raw/articles/2026-09-25_one-sentence-at-a-time-a-quantitative-history-of-r.md|One Sentence at a Time: A Quantitative History of Rationality in Economic Thought]] (hal-05431080; Anubis nedeniyle tam metin SocArXiv v3 üzerinden okundu)

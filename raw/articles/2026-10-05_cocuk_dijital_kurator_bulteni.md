@@ -632,25 +632,19 @@ Bu haftanın üç veri katmanı bir araya geldiğinde Türkiye için dört sonu�
 
 ### 🧠 İlgili Kavramlar
 
-- [[concepts/tasarimla-guvenlik.md|Tasarımla Güvenlik (Safety by Design)]]
 - [[concepts/yas-dogrulama.md|Yaş Doğrulama / Yaş Güvencesi (Age Assurance)]]
-- [[concepts/bagimlilik-yapici-tasarim.md|Bağımlılık Yapıcı Tasarım (Addictive Design)]]
-- [[concepts/cevrimici-cocuk-guvenligi.md|Çevrimiçi Çocuk Güvenliği]]
 - [[concepts/dezenformasyon.md|Dezenformasyon ve Düzeltme (Correction)]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/dijital-okuryazarlik.md|Dijital Okuryazarlık]]
-- [[concepts/deepfake.md|Deepfake / Nudify]]
 
 ### 🏛 İlgili Kurum/Kişiler
 
-- [[entities/eu-commission.md|Avrupa Komisyonu]]
+- [[entities/european-commission.md|Avrupa Komisyonu]]
 - [[entities/edmo.md|European Digital Media Observatory (EDMO)]]
 - [[entities/ofcom.md|Ofcom (Birleşik Krallık)]]
-- [[entities/esafety.md|eSafety Commissioner (Avustralya)]]
+- [[entities/esafety-commissioner.md|eSafety Commissioner (Avustralya)]]
 - [[entities/ftc.md|Federal Trade Commission (FTC)]]
 - [[entities/unicef.md|UNICEF]]
-- [[entities/tbmm.md|TBMM — Dijital Mecralar Komisyonu]]
-- [[entities/siber-guvenlik-baskanligi.md|Siber Güvenlik Başkanlığı]]
 
 ---
 

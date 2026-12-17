@@ -10,7 +10,7 @@ timestamp: '2026-12-16T03:22:00Z'
 created: 2026-12-16
 updated: 2026-12-16
 sources:
-- raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicatio.md
+- raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md
 confidence: medium
 ---
 # CSES — Comparative Study of Electoral Systems
@@ -25,6 +25,6 @@ Ulusal seçim sonrası anketlerini **ortak bir modül** etrafında birleştiren 
 
 ## Bu wiki'deki işi
 
-[[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicatio.md|Lenik (2026)]] — Modül 6'daki 16 seçim çalışması için Reiljan duygusal kutuplaşma endeksi ve GenAI mesleki maruziyeti testi. Ön sürüm uyarısı: değerler tam sürümle değişebilir.
+[[raw/articles/2026-12-14_affective-polarisation-in-cses-module-6-a-replicat.md|Lenik (2026)]] — Modül 6'daki 16 seçim çalışması için Reiljan duygusal kutuplaşma endeksi ve GenAI mesleki maruziyeti testi. Ön sürüm uyarısı: değerler tam sürümle değişebilir.
 
 Kavram: [[concepts/duygusal-kutuplasma-endeksi.md|Duygusal Kutuplaşma Endeksi (Reiljan API)]].

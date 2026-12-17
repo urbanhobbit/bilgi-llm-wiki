@@ -11,7 +11,7 @@ timestamp: '2026-11-06T19:00:00Z'
 created: '2026-11-06'
 updated: '2026-11-06'
 sources:
-- raw/articles/2026-11-06_rosenheck-blue-wave-powered-by-moderate-democrats.md
+- raw/articles/2026-11-06_rosenheck-the-blue-wave-was-powered-by-moderate-de.md
 confidence: high
 ---
 
@@ -40,6 +40,6 @@ Yani **başlık, alt başlık, tarih, okuma süresi ve açılış paragrafı** a
 
 ## Bu wiki'de The Economist kaynaklı kayıtlar
 
-- [[raw/articles/2026-11-06_rosenheck-blue-wave-powered-by-moderate-democrats.md|Rosenheck: mavi dalgayı ılımlı Demokratlar taşıdı]] — abonelik duvarı; yalnız lede + yazarın X özeti, Michigan marjı arşivden doğrulandı.
+- [[raw/articles/2026-11-06_rosenheck-the-blue-wave-was-powered-by-moderate-de.md|Rosenheck: mavi dalgayı ılımlı Demokratlar taşıdı]] — abonelik duvarı; yalnız lede + yazarın X özeti, Michigan marjı arşivden doğrulandı.
 
 Site: [economist.com](https://www.economist.com/)

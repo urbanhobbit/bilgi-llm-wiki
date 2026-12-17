@@ -12,7 +12,7 @@ timestamp: '2026-12-15T19:50:00Z'
 created: 2026-12-15
 updated: 2026-12-15
 sources:
-- raw/articles/2026-12-14_russia-s-narrative-dominance-beyond-the-west-constructi.md
+- raw/articles/2026-12-14_russia-s-narrative-dominance-beyond-the-west-const.md
 related:
 - dezenformasyon
 - sosyal-kutuplasma

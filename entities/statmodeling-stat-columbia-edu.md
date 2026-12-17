@@ -9,7 +9,7 @@ tags:
   - political-science
   - academic-institution
 sources:
-  - raw/articles/2026-10-27_six-questions-about-political-polarization-and.md
+  - raw/articles/2026-10-27_six-questions-about-political-polarization-and-my-.md
   - raw/articles/2026-08-18_the-improvement-in-political-analysis-in-the-past-.md
 ---
 
@@ -20,5 +20,5 @@ Andrew Gelman'ın (Columbia University, siyaset bilimi + istatistik) ve konuk ya
 **Erişim notu (2026-10):** `statmodeling.stat.columbia.edu` doğrudan isteklere **403** dönebiliyor (bot filtresi). Wayback'te yeni yazılar için anlık görüntü genellikle yok; microlink yalnız künye veriyor. Çalışan yol: `https://r.jina.ai/<yazı-url>` — tam metni ve yorumları markdown olarak verir.
 
 **Bağlantılı çalışmalar:**
-- [[raw/articles/2026-10-27_six-questions-about-political-polarization-and.md|Six questions about political polarization and my responses]] — ölçüm üçlüsü, elit→taban sızması ve Senato/gerrymandering karşı-örneği.
+- [[raw/articles/2026-10-27_six-questions-about-political-polarization-and-my-.md|Six questions about political polarization and my responses]] — ölçüm üçlüsü, elit→taban sızması ve Senato/gerrymandering karşı-örneği.
 - [[raw/articles/2026-08-18_the-improvement-in-political-analysis-in-the-past-.md|The improvement in political analysis in the past 25 years]] — Morris, Silver ve McKown-Dawson üzerinden istatistiksel iş akışı.
