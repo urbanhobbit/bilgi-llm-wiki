@@ -1,7 +1,7 @@
 ---
 type: concept
 title: 'Duygusal Sermaye ve Duygusal Habitus (Emotional Capital)'
-description: 'Duyguları yönetme, üzerine düşünme ve söze dökme kapasitesinin Bourdieu'cu sermaye biçimi olarak okunması: duygusal sermaye, duygusal habitus ve duygusal refleksivite kavramları; alanlar arası geçişte "duygusal kod çevirisi" yükü ve bunun eşitsiz dağılımı.'
+description: 'Duyguları yönetme, üzerine düşünme ve söze dökme kapasitesinin Bourdieu''cu sermaye biçimi olarak okunması: duygusal sermaye, duygusal habitus ve duygusal refleksivite kavramları; alanlar arası geçişte "duygusal kod çevirisi" yükü ve bunun eşitsiz dağılımı.'
 tags:
 - kavram
 - duygu-sosyolojisi

@@ -1,7 +1,7 @@
 ---
 type: entity
 title: Samuel P. Huntington
-description: 'Medeniyetler Çatışması' tezinin (1993, 1996) yazarı; siyasal düzen, demokratikleşme ve medeniyetçilik literatürünün kurucu isimlerinden.
+description: 'Medeniyetler Çatışması'' tezinin (1993, 1996) yazarı; siyasal düzen, demokratikleşme ve medeniyetçilik literatürünün kurucu isimlerinden.'
 tags:
 - person
 - political-scientist

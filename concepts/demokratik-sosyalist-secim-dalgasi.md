@@ -1,7 +1,7 @@
 ---
 type: concept
 title: Demokratik Sosyalist Seçim Dalgası (Mamdani Etkisi, DSA)
-description: 'ABD'de demokratik sosyalist adayların 2025-2026 seçim kazanımları: New York City belediye başkanlığı, kongre ön seçimlerinde görevli deviren zaferler ve "seçilebilirlik" tartışması.'
+description: 'ABD''de demokratik sosyalist adayların 2025-2026 seçim kazanımları: New York City belediye başkanlığı, kongre ön seçimlerinde görevli deviren zaferler ve "seçilebilirlik" tartışması.'
 tags:
 - kavram
 - sol-siyaset

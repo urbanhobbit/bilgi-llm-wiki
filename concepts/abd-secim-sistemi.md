@@ -1,7 +1,7 @@
 ---
 type: concept
 title: ABD Seçim Sistemi (Ara Seçimler, Senato Matematiği, Redistricting)
-description: 'ABD federal seçimlerinin yapısı: iki yıllık ara seçim döngüsü, Senato sınıf sistemi ve çoğunluk matematiği, Temsilciler Meclisi'nin yeniden bölgelendirilmesi, Oy Hakkı Yasası rejimi.'
+description: 'ABD federal seçimlerinin yapısı: iki yıllık ara seçim döngüsü, Senato sınıf sistemi ve çoğunluk matematiği, Temsilciler Meclisi''nin yeniden bölgelendirilmesi, Oy Hakkı Yasası rejimi.'
 tags:
 - kavram
 - secim-sistemleri

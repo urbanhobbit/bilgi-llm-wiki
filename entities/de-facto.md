@@ -1,8 +1,7 @@
 ---
 type: entity
 title: DE FACTO (Portekiz)
-description: EDMO'nun Portekiz hub'ı. İklim dezenformasyonu konusunda aktif: klima
-  cihazlarının kentsel ısı adası etkisi mitlerini çürüttü.
+description: 'EDMO''nun Portekiz hub''ı. İklim dezenformasyonu konusunda aktif: klima cihazlarının kentsel ısı adası etkisi mitlerini çürüttü.'
 tags:
 - hub
 - edmo

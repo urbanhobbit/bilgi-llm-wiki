@@ -1,10 +1,7 @@
 ---
 type: concept
 title: Mis/Disinformation Resilience Indexes (Dezenformasyon Direnç Endeksleri)
-description: 'IPIE TP2026.1 raporunda sistematik olarak karşılaştırılan 10 index:
-  GDI, MRMI, DRI, GVI, GPI, FIMI, ROD, EV, MLI, MVI. Üç ana kategori: politika odaklı,
-  akademik odaklı ve kamu odaklı.
-  ]
+description: 'IPIE TP2026.1 raporunda sistematik olarak karşılaştırılan 10 index: GDI, MRMI, DRI, GVI, GPI, FIMI, ROD, EV, MLI, MVI. Üç ana kategori: politika odaklı, akademik odaklı ve kamu odaklı.'
 resources:
 - https://www.ipie.info/research/tp2026-1-misinformation-disinformation-resilience-index-review
 doi: 10.61452/MBPE3349
