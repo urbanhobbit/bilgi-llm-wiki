@@ -55,8 +55,11 @@ Makale **Türkiye'yi adıyla ve tam olarak bu çerçevede anıyor** (s. 5 ve 9):
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/yapisal-asimetri.md|Yapısal Asimetri (Kutuplaşmada)]]
+- [[concepts/duygusal-kutuplasma-endeksi.md|Duygusal Kutuplaşma Endeksi (Reiljan API)]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/sergio-bejar.md|Sergio Béjar]]
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
