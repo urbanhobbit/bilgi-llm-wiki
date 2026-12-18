@@ -2605,3 +2605,8 @@
 - Source files: 2026-12-17_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-18] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-10-09_characterizing-llm-artificial-societies-with-the-s.md]] — Characterizing LLM Artificial Societies with the Standard Cross-Cultural Sample
+- Source files: 2026-12-18_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
