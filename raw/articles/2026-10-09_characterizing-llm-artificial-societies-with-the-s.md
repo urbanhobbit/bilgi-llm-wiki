@@ -54,6 +54,11 @@ Türkiye'den bu konuda çalışan araştırmacı için **en pratik katkı 'ölç
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/sccs-toplum-duzeyi-degerlendirme.md|Toplum Düzeyi Değerlendirme (SCCS Profili)]]
+- [[concepts/sentetik-toplum-ve-llm-simulasyonu.md|Sentetik Toplum ve LLM Simülasyonu]]
+- [[concepts/silikon-ornekleme.md|Silikon Örnekleme (Silicon Sampling)]]
+- [[concepts/ajan-tabanli-salgin-simulasyonu.md|Ajan Tabanlı Salgın Simülasyonu]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/standard-cross-cultural-sample.md|Standard Cross-Cultural Sample (SCCS)]]
 - [[entities/arxiv-org.md|Arxiv Org]]
