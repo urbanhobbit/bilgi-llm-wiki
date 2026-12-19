@@ -4,3 +4,7 @@ vendor/
 .venv-mcp/
 __pycache__/
 *.pyc
+
+# kutuplaşma bibliyografyası — GitHub Action üretir, Pages'e koyar
+output/kutuplasma*
+output/.crossref-cache.json

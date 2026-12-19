@@ -1,0 +1,83 @@
+# Kutuplaşma bibliyografyası + Zotero RSS beslemesi
+#
+# Wiki'ye yeni kaynak geldiğinde scripts/export_polarization.py'yi çalıştırır ve
+# çıktıları GitHub Pages'e koyar:
+#   https://urbanhobbit.github.io/bilgi-llm-wiki/kutuplasma.xml   ← Zotero > New Feed > From URL
+#   .../kutuplasma.ris | .bib | .json | kutuplasma-rapor.md
+#
+# Hiçbir anahtar/secret gerekmez. main'e commit atmaz (VPS pipeline'ıyla çakışmaz).
+# Bir kerelik kurulum: Settings > Pages > Build and deployment > Source: "GitHub Actions".
+
+name: Kutuplaşma beslemesi
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "raw/articles/**"
+      - "scripts/export_polarization.py"
+      - "scripts/kutuplasma-index.html"
+      - ".github/workflows/kutuplasma-feed.yml"
+  schedule:
+    - cron: "17 3 * * *" # her gün 06:17 (İstanbul) — henüz kaydolmamış DOI'leri yeniden dener
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            raw/articles
+            scripts
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install pyyaml==6.0.2
+
+      # Crossref/doi.org yanıtları çalıştırmalar arasında saklanır;
+      # her seferinde yalnızca yeni kaynaklar için ağa çıkılır.
+      - uses: actions/cache@v4
+        with:
+          path: output/.crossref-cache.json
+          key: crossref-${{ github.run_id }}
+          restore-keys: crossref-
+
+      - name: Bibliyografyayı üret
+        run: python scripts/export_polarization.py . --feed-url "https://urbanhobbit.github.io/bilgi-llm-wiki/kutuplasma.xml"
+
+      - name: Site klasörünü hazırla
+        run: |
+          mkdir -p _site
+          cp output/kutuplasma.xml output/kutuplasma.ris output/kutuplasma.bib \
+             output/kutuplasma.json output/kutuplasma-rapor.md _site/
+          sed "s/__UPDATED__/$(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')/" \
+             scripts/kutuplasma-index.html > _site/index.html
+          touch _site/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
