@@ -56,5 +56,8 @@ Türkiye için iki açıdan önemli: (1) **TRT World** dört kanaldan biri ve **
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/aspect-tabanli-duygu-analizi.md|Yön-Özellikli Duygu Analizi (ABSA)]]
+- [[concepts/metin-madenciligi.md|Metin Madenciliği]]
 ### 🏛 İlgili Kurum/Kişiler
+- [[entities/daniel-miehling.md|Daniel Miehling]]
 - [[entities/arxiv-org.md|Arxiv Org]]
