@@ -2654,8 +2654,3 @@
 - Source files: 2026-12-19_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
-
-## [2026-12-19] tooling | Kutuplaşma bibliyografyası + Zotero RSS beslemesi
-- Script: scripts/export_polarization.py — raw/articles içinden kutuplaşma kaynaklarını seçer, DOI üzerinden Crossref/DataCite ile künyeyi tamamlar; RIS/BibTeX/CSL-JSON + RSS 1.0 (PRISM) beslemesi üretir
-- Action: .github/workflows/kutuplasma-feed.yml — her push ve günlük; çıktılar GitHub Pages (kutuplasma.xml)
-- İlk çalıştırma: 111 wiki dosyası → 96 tekil eser (74 DOI ile tam künye, 22 wiki bilgisinden)
