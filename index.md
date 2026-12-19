@@ -790,6 +790,5 @@
 - [[raw/articles/2026-12-14_mapping-affective-polarization-in-youtube-shorts-a.md|Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023–2024 Israel–Hamas War]]
 - [[raw/articles/2026-12-13_from-identity-to-moral-conviction-the-social-basis.md|From Identity to Moral Conviction: The Social Basis of Political Polarization in Türkiye]]
 - [[raw/articles/2026-12-14_feeling-divided-how-polarised-germany-really-is.md|Feeling divided? How polarised Germany really is]]
-- [[raw/articles/2026-12-18_why-congress-is-increasingly-on-the-attack-apsa-bl.md|Why Congress Is Increasingly on the Attack (APSA blog ozeti) — APSR: Measuring Partisanship and Representation in Online Congressional Communications (Kistner vd. 2026)]]
 - [[raw/articles/2026-12-17_redistribution-as-a-source-of-mass-polarization-a-.md|Redistribution as a Source of Mass Polarization: a Comparative Analysis of Latin America]]
 

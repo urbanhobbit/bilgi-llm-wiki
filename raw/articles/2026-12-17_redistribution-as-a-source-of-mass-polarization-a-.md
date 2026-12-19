@@ -58,3 +58,7 @@ Türkiye için **doğrudan değil, analojiyle** kullanışlı: 2000'lerde Türki
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/yeniden-dagitim-ve-kutuplasma.md|Yeniden Dağıtım ve Kitle Kutuplaşması (Redistribution → Mass Polarization)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/brazilian-political-science-review.md|Brazilian Political Science Review (BPSR)]]
