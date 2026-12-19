@@ -8,3 +8,4 @@ __pycache__/
 # kutuplaşma bibliyografyası — GitHub Action üretir, Pages'e koyar
 output/kutuplasma*
 output/.crossref-cache.json
+output/kunye.json
