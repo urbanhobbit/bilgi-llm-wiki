@@ -32,6 +32,8 @@ import sys
 from mcp.server.fastmcp import FastMCP
 
 WIKI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# get_concept govde siniri (karakter). Eskiden 6000 idi: 7000+ karakterlik sayfalar sessizce kesiliyordu.
+BODY_MAX = int(os.environ.get("WIKI_BODY_MAX", "30000"))
 
 # --- TEK KAYNAK: agirliklandirma hesabi scripts/graph_weights.py icinde -------
 sys.path.insert(0, os.path.join(WIKI, "scripts"))
@@ -129,7 +131,9 @@ def get_concept(slug: str) -> str:
         return f"Sayfa bulunamadi: {slug}\nIpucu: search() ile dogru slug'i bulun."
     key = sid if sid.startswith(("concepts/", "entities/")) else "concepts/" + sid
     rows = _graph().neighbors(key, k=15) if key.startswith("concepts/") else []
-    out = [body[:6000], "", "---", "## Komsular (normalize agirlikli)"]
+    if len(body) > BODY_MAX:  # cok uzun sayfalarda istemcinin baglamini korumak icin; kesildigini acikca soyle
+        body = body[:BODY_MAX] + f"\n\n[... metin kisaltildi: {BODY_MAX}/{len(body)} karakter; tamami: {sid}.md]"
+    out = [body, "", "---", "## Komsular (normalize agirlikli)"]
     for oid, lbl, sc, pm, jc, co in rows:
         out.append(f"- {lbl}  (score={sc}, PMI={pm}, ortak makale={co})")
     if not rows:
