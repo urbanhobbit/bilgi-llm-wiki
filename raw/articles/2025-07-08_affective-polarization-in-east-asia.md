@@ -57,3 +57,9 @@ Yi-ching Hsiao & Eric Chen-hua Yu — **"Affective polarization in East Asia"**,
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/issue-based-duygusal-kutuplasma.md|Konu-Temelli Duygusal Kutuplaşma (Issue-Based Affective Polarization)]]
+- [[concepts/duygusal-kutuplasma-endeksi.md|Duygusal Kutuplaşma Endeksi]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization (Torcal & Harteveld, 2025)]]
+- [[entities/mariano-torcal.md|Mariano Torcal]]

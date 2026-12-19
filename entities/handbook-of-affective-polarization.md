@@ -1,0 +1,25 @@
+---
+type: entity
+title: Handbook of Affective Polarization (Torcal & Harteveld, 2025)
+description: 'Mariano Torcal ve Eelco Harteveld''in derlediği, Edward Elgar tarafından 8 Temmuz 2025''te açık erişimli yayımlanan el kitabı. Duygusal kutuplaşmanın kavram, ölçüm, ülke/bölge ve nedenlerini kapsıyor; 10. bölüm Doğu Asya.'
+tags:
+- kitap
+- el-kitabi
+- duygusal-kutuplaşma
+- acid-erisim
+timestamp: '2026-12-19T06:52:00Z'
+created: 2026-12-19
+updated: 2026-12-19
+sources:
+- raw/articles/2025-07-08_affective-polarization-in-east-asia.md
+confidence: medium
+---
+# Handbook of Affective Polarization
+
+Mariano Torcal & Eelco Harteveld (ed.), Edward Elgar Publishing, 8 Temmuz 2025, ISBN 9781035310609 — **açık erişim**.
+
+## Bu wiki'de
+
+- [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Hsiao & Yu (2025), bölüm 10]] — Doğu Asya: Tayvan, Japonya, Güney Kore; s. 152–165, DOI `10.4337/9781035310609.00017`.
+- Editör: [[entities/mariano-torcal.md|Mariano Torcal]]
+- Bakınız: [[concepts/issue-based-duygusal-kutuplasma.md|Konu-Temelli Duygusal Kutuplaşma]]
