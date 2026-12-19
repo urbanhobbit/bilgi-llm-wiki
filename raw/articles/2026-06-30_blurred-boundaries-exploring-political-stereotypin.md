@@ -58,6 +58,9 @@ Eelco Harteveld, João Areal, Markus Wagner, Piotr Marczynski — **"Blurred bou
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/onvargi-ve-stereotipler.md|Önyargı ve Stereotipler]]
+- [[concepts/stereotipler-cagrisimlar-agi.md|Stereotipler Çağrışımlar Ağı Olarak (Web of Associations)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/journals-sagepub-com.md|Journals Sagepub Com]]
+- [[entities/eelco-harteveld.md|Eelco Harteveld]]
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization (Torcal & Harteveld, 2025)]]
