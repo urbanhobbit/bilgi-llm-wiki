@@ -791,4 +791,5 @@
 - [[raw/articles/2026-12-13_from-identity-to-moral-conviction-the-social-basis.md|From Identity to Moral Conviction: The Social Basis of Political Polarization in Türkiye]]
 - [[raw/articles/2026-12-14_feeling-divided-how-polarised-germany-really-is.md|Feeling divided? How polarised Germany really is]]
 - [[raw/articles/2026-12-17_redistribution-as-a-source-of-mass-polarization-a-.md|Redistribution as a Source of Mass Polarization: a Comparative Analysis of Latin America]]
+- [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Affective polarization in East Asia]]
 

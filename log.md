@@ -2649,3 +2649,8 @@
 - Source files: 2026-12-19_user-links-adhoc-1.json, 2026-12-19_120235_ingestion.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md]] — Affective polarization in East Asia
+- Source files: 2026-12-19_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
