@@ -4,6 +4,7 @@
 # çıktıları GitHub Pages'e koyar:
 #   https://urbanhobbit.github.io/bilgi-llm-wiki/kutuplasma.xml   ← Zotero > New Feed > From URL
 #   .../kutuplasma.ris | .bib | .json | kutuplasma-rapor.md
+#   .../kunye.json   ← tüm makalelerin künyesi; viz2 paneli ve zaman kaydırıcısı okur (CORS: *)
 #
 # Hiçbir anahtar/secret gerekmez. main'e commit atmaz (VPS pipeline'ıyla çakışmaz).
 # Bir kerelik kurulum: Settings > Pages > Build and deployment > Source: "GitHub Actions".
@@ -29,12 +30,12 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false   # pipeline sık push'luyor; uzun ilk çalıştırma iptal edilmesin, sıraya girsin
 
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 150  # ilk çalıştırma ~1800 makale için ~1 saat (Crossref tek eşzamanlı istek); sonra önbellekle birkaç dakika
     steps:
       - uses: actions/checkout@v4
         with:
@@ -48,22 +49,28 @@ jobs:
 
       - run: pip install pyyaml==6.0.2
 
-      # Crossref/doi.org yanıtları çalıştırmalar arasında saklanır;
-      # her seferinde yalnızca yeni kaynaklar için ağa çıkılır.
-      - uses: actions/cache@v4
+      # Crossref/doi.org yanıtları çalıştırmalar arasında saklanır; her seferinde yalnızca
+      # yeni kaynaklar için ağa çıkılır. İş yarıda kesilse de önbellek kaydedilir (if: always).
+      - uses: actions/cache/restore@v4
         with:
           path: output/.crossref-cache.json
           key: crossref-${{ github.run_id }}
           restore-keys: crossref-
 
-      - name: Bibliyografyayı üret
-        run: python scripts/export_polarization.py . --feed-url "https://urbanhobbit.github.io/bilgi-llm-wiki/kutuplasma.xml"
+      - name: Bibliyografyayı ve künyeyi üret
+        run: python scripts/export_polarization.py . --all --feed-url "https://urbanhobbit.github.io/bilgi-llm-wiki/kutuplasma.xml"
+
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: output/.crossref-cache.json
+          key: crossref-${{ github.run_id }}
 
       - name: Site klasörünü hazırla
         run: |
           mkdir -p _site
           cp output/kutuplasma.xml output/kutuplasma.ris output/kutuplasma.bib \
-             output/kutuplasma.json output/kutuplasma-rapor.md _site/
+             output/kutuplasma.json output/kutuplasma-rapor.md output/kunye.json _site/
           sed "s/__UPDATED__/$(TZ=Europe/Istanbul date '+%Y-%m-%d %H:%M')/" \
              scripts/kutuplasma-index.html > _site/index.html
           touch _site/.nojekyll

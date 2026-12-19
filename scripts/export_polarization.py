@@ -15,7 +15,10 @@ Akış:
      beslemesi; dergi TOC beslemeleri gibi Dublin Core + PRISM alanlarıyla) yazar.
 
 Kullanım:
-  python3 scripts/export_polarization.py [WIKI_KÖKÜ] [--offline] [--feed-url URL]
+  python3 scripts/export_polarization.py [WIKI_KÖKÜ] [--offline] [--feed-url URL] [--all]
+
+  --all  tüm raw/articles için de künye çıkarır: output/kunye.json
+         (viz2 makale paneli ve zaman kaydırıcısı bunu okur)
 
 GitHub Action (.github/workflows/kutuplasma-feed.yml) bunu her push'ta çalıştırıp
 çıktıları GitHub Pages'e koyar; Zotero > New Feed > From URL ile abone olunur.
@@ -41,7 +44,7 @@ import yaml
 TOPIC = re.compile(r"polari[sz]|kutupla", re.I)
 AFFECTIVE = re.compile(r"affective|affektif|duygusal kutup", re.I)
 DOI_RE = re.compile(r"10\.\d{4,9}/[^\s\"'<>\]\)`]+", re.I)
-UA = "bilgi-llm-wiki-export/1.0 (mailto:emre.erdogan@bilgi.edu.tr)"
+UA = "bilgi-llm-wiki-export/1.0 (+https://github.com/urbanhobbit/bilgi-llm-wiki)"
 TAG = "kutuplasma-wiki"
 
 # Yayıncı URL'sinden doğrudan DOI türetme kuralları
@@ -358,8 +361,7 @@ def to_rss(items, feed_url):
         dp = ((i.get("issued") or {}).get("date-parts") or [[None]])[0]
         date = "-".join(str(x).zfill(2) for x in dp) if dp and dp[0] else ""
         sp, _, ep = str(i.get("page", "")).partition("-")
-        desc = i.get("_desc", "")
-        desc = (desc[:600] + "…" if len(desc) > 600 else desc) + "\n\n" + i.get("note", "")
+        desc = i.get("_desc", "") + "\n\n" + i.get("note", "")
         out.append("  <item rdf:about=%s>\n" % quoteattr(link(i)))
         out.append(el("title", i.get("title", "")) + el("link", link(i)) + el("description", desc.strip()))
         out += [el("dc:creator", name_str(a)) for a in i.get("author", [])]
@@ -376,6 +378,30 @@ def to_rss(items, feed_url):
     return "".join(out)
 
 
+def write_kunye(recs, path):
+    """viz2 için sade künye sözlüğü: wiki düğüm kimliği (raw/articles/… .md'siz) -> künye.
+    a = yazarlar [soyad, ad] ya da kurum adı; y = yayın tarihi parçaları; ad = wiki'ye eklenme."""
+    def slim(i, r):
+        dp = ((i.get("issued") or {}).get("date-parts") or [[]])[0]
+        k = {"ty": i.get("type"), "t": i.get("title", ""),
+             "a": [a["literal"] if a.get("literal") else [a.get("family", ""), a.get("given", "")]
+                   for a in i.get("author", [])],
+             "y": [x for x in dp if x], "c": i.get("container-title", ""), "v": i.get("volume", ""),
+             "n": i.get("issue", ""), "p": i.get("page", ""), "pb": i.get("publisher", ""),
+             "doi": i.get("DOI", ""), "u": i.get("URL", ""), "s": i["_src"][0], "ad": r["added"][:10]}
+        return {x: v for x, v in k.items() if v not in ("", [], None)}
+    data = {"generated": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
+            "items": {r["path"][:-3]: slim(r["_item"], r) for r in recs if r.get("_item")}}
+    json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print("kunye.json:", len(data["items"]), "makale,", os.path.getsize(path) // 1024, "KB")
+
+
+def summary_of(body):
+    """Gövdedeki '## Summary' bölümünün tamamı (frontmatter description çoğunlukla '...' ile kesik önizleme)."""
+    m = re.search(r"^## Summary\s*\n([\s\S]*?)(?=^## |\Z)", body, re.M)
+    return re.sub(r"[ \t]+", " ", m.group(1)).strip() if m else ""
+
+
 # ---------------------------------------------------------------- ana akış
 def load_sources(root):
     recs = []
@@ -390,8 +416,6 @@ def load_sources(root):
             continue
         hay = " ".join([str(fm.get("title", "")), str(fm.get("description", "")),
                         " ".join(map(str, fm.get("tags") or []))])
-        if not TOPIC.search(hay):
-            continue
         body = text[m.end():]
         au = re.search(r"\*\*Author\(s\):\*\*\s*(.+)", body)
         url = str(fm.get("resource") or "").strip()
@@ -414,9 +438,10 @@ def load_sources(root):
             "issued": date_parts(fm.get("published")),
             "url": url,
             "doi": doi,
+            "topic": bool(TOPIC.search(hay)),
             "affective": bool(AFFECTIVE.search(hay)),
             "added": str(fm.get("timestamp", "")),
-            "desc": re.sub(r"\s+", " ", str(fm.get("description") or "")).strip(),
+            "desc": summary_of(body) or re.sub(r"\s+", " ", str(fm.get("description") or "")).strip(),
         })
     return recs
 
@@ -434,15 +459,19 @@ def main():
     os.makedirs(out, exist_ok=True)
     cr = Crossref(os.path.join(out, ".crossref-cache.json"), offline="--offline" in sys.argv)
 
-    recs = load_sources(root)
-    stats = {"kaynak": len(recs), "doi_wiki": 0, "doi_arama": 0, "crossref": 0, "wiki": 0}
-    by_key, items, used = {}, [], set()
-    for r in recs:
-        if r["doi"]:
-            stats["doi_wiki"] += 1
-        elif r["title"]:
+    everything = "--all" in sys.argv
+    recs = [r for r in load_sources(root) if everything or r["topic"]]
+    stats = {"kaynak": sum(r["topic"] for r in recs), "doi_wiki": 0, "doi_arama": 0, "crossref": 0, "wiki": 0}
+    by_key, all_items, used = {}, [], set()
+    for n, r in enumerate(recs, 1):
+        found = False
+        if not r["doi"] and r["title"]:
             r["doi"] = cr.find(r["title"], r["authors"])
-            if r["doi"]:
+            found = bool(r["doi"])
+        if r["topic"]:
+            if r["doi"] and not found:
+                stats["doi_wiki"] += 1
+            if found:
                 stats["doi_arama"] += 1
         c = cr.csl(r["doi"]) if r["doi"] else None
         if c and c.get("title"):
@@ -451,24 +480,36 @@ def main():
             item, src = from_wiki(r), "wiki"
             if r["doi"]:
                 item["DOI"] = r["doi"]
-        stats[src] += 1
+        if r["topic"]:
+            stats[src] += 1
         dkey = (item.get("DOI") or "").lower() or item.get("URL") or r["path"]
-        tags = [TAG, "affective-polarization" if r["affective"] else "polarization"]
+        tags = [TAG, "affective-polarization" if r["affective"] else "polarization"] if r["topic"] else []
         if dkey in by_key:  # aynı eser birden çok wiki dosyasında
             prev = by_key[dkey]
             prev["note"] += "\nwiki: " + r["path"]
             prev["_tags"] = sorted(set(prev["_tags"]) | set(tags))
+            prev["_topic"] = prev["_topic"] or r["topic"]
+            r["_item"] = prev
             continue
         item["note"] = "wiki: " + r["path"]
         item["_tags"] = tags
+        item["_topic"] = r["topic"]
         item["_src"] = src
         item["_added"] = r["added"]
         item["_desc"] = r["desc"]
-        item["id"] = citekey(item, used)
+        r["_item"] = item
         by_key[dkey] = item
-        items.append(item)
+        all_items.append(item)
+        if n % 200 == 0:
+            cr.save()
+            print("  …%d/%d" % (n, len(recs)), file=sys.stderr, flush=True)
     cr.save()
 
+    if everything:
+        write_kunye(recs, os.path.join(out, "kunye.json"))
+    items = [i for i in all_items if i["_topic"]]
+    for i in items:
+        i["id"] = citekey(i, used)
     items.sort(key=lambda i: i["id"])
     csl = [{k: v for k, v in i.items() if not k.startswith("_")} | {"keyword": ", ".join(i["_tags"])} for i in items]
     json.dump(csl, open(os.path.join(out, "kutuplasma.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
