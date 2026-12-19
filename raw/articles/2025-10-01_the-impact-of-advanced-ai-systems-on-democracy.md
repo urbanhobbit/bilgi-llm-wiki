@@ -58,3 +58,10 @@ Türkiye'de 2028 seçim döngüsü, 2024'te yürürlüğe giren **dezenformasyon
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/onvargi-ve-stereotipler.md|Önyargı ve Stereotipler]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/yapay-zeka-demokrasi-uc-duzey.md|AI ve Demokrasi — Üç Düzey Çerçevesi (Epistemik / Materyal / Temel)]]
+- [[concepts/yapay-zeka-demokrasi.md|Yapay Zeka ve Demokrasi]]
+- [[concepts/yapay-zeka-destekli-gorusmeler.md|Yapay Zeka Destekli Görüşmeler]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/bruce-schneier.md|Bruce Schneier]]
+- [[entities/anthropic.md|Anthropic]]
