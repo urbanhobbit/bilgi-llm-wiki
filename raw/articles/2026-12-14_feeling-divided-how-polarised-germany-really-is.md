@@ -53,3 +53,8 @@ Türkiye'deki 'kutuplaşma gerçekte ne kadar derin?' tartışması için kullan
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/kabul-edilebilirlik-enlemi.md|Kabul Edilebilirlik Enlemi (Latitude of Acceptance)]]
+- [[concepts/algilama-boslugu.md|Algılama Boşluğu]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/hiig.md|Alexander von Humboldt Institute for Internet and Society (HIIG)]]

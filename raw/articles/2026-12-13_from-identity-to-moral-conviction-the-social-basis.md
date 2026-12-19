@@ -55,3 +55,9 @@ Bu doğrudan **Türkiye üzerine, 2026 Mayıs saha verisiyle** yazılmış bir m
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/secici-deger-merkezilesmesi.md|Seçici Değer Merkezileşmesi (Selective Value Centralization)]]
+- [[concepts/ahlaki-temeller-kurami.md|Ahlaki Temeller Kuramı]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/liberal-dusunce-dergisi.md|Liberal Düşünce Dergisi]]
