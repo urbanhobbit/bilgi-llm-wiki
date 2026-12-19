@@ -2637,3 +2637,10 @@
 - Source files: 2026-12-18_user-links-adhoc-5.json, 2026-12-18_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] weekly | KURATOR Haftalık Bülten — Hafta 51/2026
+- Raw: [[raw/articles/2026-12-19_cocuk_dijital_kurator_bulteni.md]] — 6.086 kelime; 25 tekil kayıt (0 doğrudan KURATOR), 4 doğrulanmış haber olayı (İtalya, Fransa, AB KIDS Act, Türkiye TRT zirvesi)
+- Source: Bulten_Havuzu/cocuk_dijital/2026-12-19_cocuk_dijital.md
+
+## [2026-12-19] weekly | AKADEMİK ÖZEL TARAMA — Hafta 51/2026
+- Raw: [[raw/articles/2026-12-19_akademik_ozel.md]] — 9.594 kelime; 25 kayıt (14 derinlemesine, 11 kısa kayıt); 14 ÖZET bloğu 251–274 kelime
+- Source: Bulten_Havuzu/2026-12-19_akademik_ozel.md
