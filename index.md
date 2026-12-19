@@ -792,4 +792,5 @@
 - [[raw/articles/2026-12-14_feeling-divided-how-polarised-germany-really-is.md|Feeling divided? How polarised Germany really is]]
 - [[raw/articles/2026-12-17_redistribution-as-a-source-of-mass-polarization-a-.md|Redistribution as a Source of Mass Polarization: a Comparative Analysis of Latin America]]
 - [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Affective polarization in East Asia]]
+- [[raw/articles/2026-06-30_blurred-boundaries-exploring-political-stereotypin.md|Blurred boundaries: Exploring political stereotyping in Brazil, the United Kingdom, Germany, and Poland]]
 

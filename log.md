@@ -2654,3 +2654,8 @@
 - Source files: 2026-12-19_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-06-30_blurred-boundaries-exploring-political-stereotypin.md]] — Blurred boundaries: Exploring political stereotyping in Brazil, the United Kingdom, Germany, and Poland
+- Source files: 2026-12-19_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
