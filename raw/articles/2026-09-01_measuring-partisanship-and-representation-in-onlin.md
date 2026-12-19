@@ -49,11 +49,27 @@ Türkiye'de TBMM üyelerinin sosyal medya iletişimi, makalenin önerdiği mekan
 
 ---
 
+## 📎 2026-12-18 — APSA Public Scholarship özeti (Raymundo Lopez)
+
+APSA'nın 18 Aralık 2026 tarihli blog özeti (politicalsciencenow.com, "Why Congress Is Increasingly on the Attack") makalenin bulgularını şöyle aktarıyor:
+
+- Saldırı mesajlarının payı: 2010'ların başında **%5–10** → 2022'de **%15–20**
+- Partizan dil farkı: 2011'de küçük, 2022'de Twitter, Facebook ve e-posta bültenlerinde **neredeyse iki katı**
+- Etkileşim: Facebook'ta saldırılar **+%86 paylaşım, +%93 yorum**; Twitter'da **+%60 beğeni, +%80 retweet**; parti-üstü işbirliği ve icraat (credit claiming) **ortalamanın altında**
+- Anket ve deneysel çalışmalar: seçmenler icraat anlatan temsilcileri tercih ediyor → yazarların **"social media feedback mirage"** adını verdiği yanılsama
+- Demokratlar 2016 sonrası (Trump), Cumhuriyetçiler 2020 sonrası (Biden) saldırıyı artırdı
+- Ağustos 2025: Kongre üyelerinin **tamamı X'te**, **%99'u Facebook'ta**
+
+Kaynak: [APSA Political Science Now](https://politicalsciencenow.com/why-congress-is-increasingly-on-the-attack/) (18 Ara 2026, Raymundo Lopez — Michigan State University) · APSR künye: s. 1–18.
+
+---
+
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-geri-bildirim-yanilsamasi.md|Sosyal Medya Geri Bildirim Yanılsaması (Social Media Feedback Mirage)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
