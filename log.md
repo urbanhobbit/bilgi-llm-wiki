@@ -2615,3 +2615,8 @@
 - Source files: 2026-12-18_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-14_mapping-affective-polarization-in-youtube-shorts-a.md]] — Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023–2024 Israel–Hamas War
+- Source files: 2026-12-18_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+

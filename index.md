@@ -784,4 +784,5 @@
 - [[raw/articles/2026-12-16_fuelling-polarisation-amlo-energy-subsidies-and-th.md|Fuelling Polarisation: AMLO, Energy Subsidies and the 2018 Mexican Presidential Election]]
 - [[raw/articles/2026-10-09_characterizing-llm-artificial-societies-with-the-s.md|Characterizing LLM Artificial Societies with the Standard Cross-Cultural Sample]]
 - [[raw/articles/2025-10-01_the-impact-of-advanced-ai-systems-on-democracy.md|The impact of advanced AI systems on democracy]]
+- [[raw/articles/2026-12-14_mapping-affective-polarization-in-youtube-shorts-a.md|Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023–2024 Israel–Hamas War]]
 
