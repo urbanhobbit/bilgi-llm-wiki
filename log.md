@@ -2610,3 +2610,8 @@
 - Source files: 2026-12-18_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-10-01_the-impact-of-advanced-ai-systems-on-democracy.md]] — The impact of advanced AI systems on democracy
+- Source files: 2026-12-18_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
