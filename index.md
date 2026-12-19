@@ -785,4 +785,6 @@
 - [[raw/articles/2026-10-09_characterizing-llm-artificial-societies-with-the-s.md|Characterizing LLM Artificial Societies with the Standard Cross-Cultural Sample]]
 - [[raw/articles/2025-10-01_the-impact-of-advanced-ai-systems-on-democracy.md|The impact of advanced AI systems on democracy]]
 - [[raw/articles/2026-12-14_mapping-affective-polarization-in-youtube-shorts-a.md|Mapping Affective Polarization in YouTube Shorts: A Data-Driven Analysis of Political Communication During the 2023–2024 Israel–Hamas War]]
+- [[raw/articles/2026-12-13_from-identity-to-moral-conviction-the-social-basis.md|From Identity to Moral Conviction: The Social Basis of Political Polarization in Türkiye]]
+- [[raw/articles/2026-12-14_feeling-divided-how-polarised-germany-really-is.md|Feeling divided? How polarised Germany really is]]
 

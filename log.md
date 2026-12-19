@@ -2620,3 +2620,9 @@
 - Source files: 2026-12-18_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-13_from-identity-to-moral-conviction-the-social-basis.md]] — From Identity to Moral Conviction: The Social Basis of Political Polarization in Türkiye
+- Raw: [[raw/articles/2026-12-14_feeling-divided-how-polarised-germany-really-is.md]] — Feeling divided? How polarised Germany really is
+- Source files: 2026-12-18_user-links-adhoc-5.json, 2026-12-18_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+
