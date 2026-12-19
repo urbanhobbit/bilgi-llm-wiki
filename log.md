@@ -2644,3 +2644,9 @@
 ## [2026-12-19] weekly | AKADEMİK ÖZEL TARAMA — Hafta 51/2026
 - Raw: [[raw/articles/2026-12-19_akademik_ozel.md]] — 9.594 kelime; 25 kayıt (14 derinlemesine, 11 kısa kayıt); 14 ÖZET bloğu 251–274 kelime
 - Source: Bulten_Havuzu/2026-12-19_akademik_ozel.md
+## [2026-12-19] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-18_why-congress-is-increasingly-on-the-attack-apsa-bl.md]] — Why Congress Is Increasingly on the Attack (APSA blog ozeti) — APSR: Measuring Partisanship and Representation in Online Congressional Communications (Kistner vd. 2026)
+- Raw: [[raw/articles/2026-12-17_redistribution-as-a-source-of-mass-polarization-a-.md]] — Redistribution as a Source of Mass Polarization: a Comparative Analysis of Latin America
+- Source files: 2026-12-19_user-links-adhoc-1.json, 2026-12-19_120235_ingestion.json
+- Agent: OKF Ingestion Pipeline
+
