@@ -57,7 +57,9 @@ João Areal (University of Amsterdam / University of Lisbon ICS) — **"Many way
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/negative-partisanship.md|Negatif Partizanlik]]
+- [[concepts/olumsuz-oylama.md|Olumsuz Oylama (Negative Voting)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
-- [[entities/sciencedirect.md|Sciencedirect]]
+- [[entities/joao-areal.md|João Areal]]
+- [[entities/electoral-studies.md|Electoral Studies]]

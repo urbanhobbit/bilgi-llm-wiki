@@ -41,11 +41,28 @@ Clara Faulí Molas, Carolina Plescia, Diego Garzia & Frederico Ferreira da Silva
 
 ## Turkey Context
 
-**Doğrudan Türkiye yok** (7 AB ülkesi: AB ülkeleri). Türkiye'de 'karşı oy verme' literatürüne (ör. muhalefete 'anti-Erdoğan' oyu, negatif partizanlık) analoji olarak kullanılabilir: (a) **araçsal/ifade edici** ayrımı, Türkiye'de muhalefet seçmeninin ''kimin için' değil 'kime karşı'' oy verdiği tartışmasında ölçüm şablonu olur; (b) 'negatif oy **yüksek** değil, düşük ve araçsal' bulgusu, 'Türkiye'de negatif oy çok yüksek' tipi iddiaları test etmeye çağırır. ⚠️ Veri yalnız AB; Türkiye'de düzey/dağılım için doğrudan dış geçerlilik yok; makale Türkiye'yi kapsamıyor. Tam metin okunamadığı için Türkiye ile ilgili somut bir karşılaştırma da yapılamıyor.
+**Doğrudan Türkiye yok** (7 ülke: Avusturya, Belçika, Almanya, Macaristan, İtalya, Hollanda, Polonya). Türkiye'de 'karşı oy verme' literatürüne (ör. muhalefete 'anti-Erdoğan' oyu, negatif partizanlık) analoji olarak kullanılabilir: (a) **araçsal/ifade edici** ayrımı, Türkiye'de muhalefet seçmeninin ''kimin için' değil 'kime karşı'' oy verdiği tartışmasında ölçüm şablonu olur; (b) 'negatif oy **yüksek** değil, düşük ve araçsal' bulgusu, 'Türkiye'de negatif oy çok yüksek' tipi iddiaları test etmeye çağırır. ⚠️ Veri yalnız AB; Türkiye'de düzey/dağılım için doğrudan dış geçerlilik yok; makale Türkiye'yi kapsamıyor. Tam metin okunamadığı için Türkiye ile ilgili somut bir karşılaştırma da yapılamıyor.
 
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+
+---
+
+## 📎 2026-12-20 — Tam metin alındı (ScienceDirect, treg web.extract ~144 bin kr)
+
+⚠️ Önceki not geçersiz: tam metin **treg web.extract** (doi.org üzerinden) ile alındı; sayısal bulgular aşağıda.
+
+- **Yaygınlık: %11,4** (7 ülke toplamı) 'bir partiye karşı' oy verdiğini söylüyor — yüksek değil. Ülke bazında: **Avusturya %19, Macaristan %13, Almanya %12, Hollanda %10,5, İtalya %10, Belçika %8, Polonya %8**
+- **Tasarım:** 2024 AP seçimleri sonrası online anket (Avusturya AUTNES; diğerleri Dynata), saha 10–25 Haziran 2024 (Avusturya ulusal: 30 Eyl–13 Eki 2024); **N=5.446** (SEM modeli)
+- **Anlam yapısı (SEM, probit):** negatif anlam faktörü 1 SD → **+6,8 puan** negatif oy olasılığı; pozitif anlam faktörü 1 SD → **−9,9 puan** (pozitif anlamlar öne çekiyor: −0,80 vs +0,51 katsayı; iki faktör arası korelasyon −0,04)
+- **Latent sınıf (12 madde):** **%48 'yalnız pozitif'** (negatif oy %3,2) · **%32 'kararsız/ambivalent'** (negatif oy %12,8) · **%20 'ılık, olumlu çapası yok'** (negatif oy **%27,9**) — **'salt negatif / salt ifade edici / salt araçsal' bir seçmen grubu yok**
+- **Gerekçeler birlikte geliyor:** katılımcıların **%95,7'si** en az bir araçsal + bir ifade edici madde işaretlemiş; negatif oylayanların **%72'si** en az bir negatif araçsal + bir negatif ifade edici madde işaretlemiş
+- **Olumlu oyda pozitif üstünlük %80**, negatif oyda **%40**; negatif maddeler seçenlerin **%29–48'i**
+- En sık pozitif gerekçe: 'partinin kazanmasına/iyi gitmesine yardımcı olmak' **%89**; en az: 'partiyi ödüllendirmek' **%73,8**
+- **Sonuç:** negatif oylama **düşük yaygınlıkta**, hem araçsal hem ifade edici; ama sonuç-odaklı (araçsal) bileşen baskın; 'yıkıcılık' kaygısı abartılı
+- **Sınır:** kesitsel, tek anket dalgası; 7 AB ülkesi (BM dışı ülke yok); 'negatif oy' öz-bildirim
 
 ---
 

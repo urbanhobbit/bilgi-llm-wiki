@@ -35,5 +35,24 @@ Negatif partizanlik, partizan kimliğin 'kendi tarafını destekleme'den çok 'k
   bugün Trump yönetimi enerjisini tüketti ve Demokratların karşı çıkacağı aktif bir başkan yok. Beklenti: parti içi yarılmalar ve partiler arası
   koalisyonlar. Kaynak: [[raw/articles/2026-11-26_gelman-further-thoughts-partisanship-polarization.md|Further thoughts on partisanship and polarization]]
 
+
+## 2026-12-20 — Areal: "Many ways to hate" (negatif partizanlığın iki boyutu)
+
+**Ayrım:** (a) partiyi **şiddetle sevmeme** (tutumsal, 'party disdain') ve (b) **kendini o partiye karşı tanımlama** (kimliksel, negative identification) — literatür ikisini karıştırıyor. Areal, CONAP (Mart 2022, 9 ülke, N=14.193 / tam örneklem 18.121) ile dörtlü tipoloji kuruyor:
+
+| Grup (tam örneklem) | Pay | Negatif oy davranışı |
+|---|---|---|
+| Şiddetli hoşnutsuzluk **+** karşı-kimlik | %21,0 | en tutarlı düşmanca |
+| Yalnız şiddetli hoşnutsuzluk | **%24,2** | düşmanca ama kural ihlali/şiddet desteği yok |
+| Yalnız karşı-kimlik | %7,5 | **kural ihlali/şiddet desteği ARTAR** |
+| Ne biri ne öteki (non-partizan hariç) | %25,4 | — |
+| Non-partizan | %22,0 | — |
+
+- **Şiddetli hoşnutsuzluk %45** (gevşek eşik %57) · **negatif kimlik %34** (gevşek ölçümlerde >%50) — kısmen örtüşüyor
+- **Negatif kimliği ayıran:** siyasetin belirginliği (siyasi ilgi, olumlu parti kimliği, kültürel konularda çatışma) — ekonomik mesafe değil
+- **Kritik bulgu:** kendi tarafının **kural ihlali veya şiddetini destekleme** yalnız **negatif kimlikle** artıyor (şiddetli hoşnutsuzlukta artmıyor, hatta azalıyor)
+- Radikal sağ dış parti, iki boyutu en sıkı bağlayan grup
+- Kaynak: [[raw/articles/2026-12-20_many-ways-to-hate-varieties-of-negative-partisansh.md|Areal (2026/27), *Electoral Studies*]]
+
 ## Bağlantılı
 [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]] · [[concepts/partizan-kimlik.md|Partizan Kimlik]] · [[entities/andrew-gelman.md|Andrew Gelman]]
