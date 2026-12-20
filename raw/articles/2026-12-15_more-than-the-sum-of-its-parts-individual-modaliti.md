@@ -55,5 +55,7 @@ published: '2026-12-15'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/kisa-video-haber-dogrulama.md|Kısa Video Haber Doğrulama (Short-Video News Verification)]]
+- [[concepts/kisa-video-siniflandirmada-modalite-fazlaligi.md|Kısa Video Sınıflandırmada Modalite Fazlalığı]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/yannick-winkler.md|Yannick Winkler]]
