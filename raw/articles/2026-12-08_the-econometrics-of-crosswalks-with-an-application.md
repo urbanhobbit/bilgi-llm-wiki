@@ -56,5 +56,7 @@ published: '2026-12-08'
 - [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/crosswalk-olcum-hatasi.md|Crosswalk Ölçüm Hatası]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/mit.md|Mit]]
+- [[entities/daniel-millimet.md|Daniel L. Millimet]]
