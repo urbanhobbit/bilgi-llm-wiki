@@ -57,3 +57,6 @@ UNDPOLAR consortium (Norface Governance projesi 'Understanding and addressing po
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/undpolar.md|UNDPOLAR (Understanding and addressing political polarization in European democracies)]]
