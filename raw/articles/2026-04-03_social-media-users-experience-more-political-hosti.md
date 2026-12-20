@@ -53,5 +53,7 @@ published: '2026-04-03'
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/cevrimici-siyasi-dusmanlik.md|Çevrimiçi Siyasi Düşmanlık (Political Hostility)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/nature-com.md|Nature Com]]
+- [[entities/alexander-bor.md|Alexander Bor]]

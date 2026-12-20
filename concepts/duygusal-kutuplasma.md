@@ -46,3 +46,7 @@ Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle kom�
 - [[raw/articles/2026-07-23_partisan-hearts-polarized-minds.md|Partisan Hearts, Polarized Minds?]]
 - [[raw/articles/2026-07-31_changing-partisanship-contributes-significantly-to.md|Changing Partisanship Contributes Significantly to Rising Affective Polarization]]
 - [[raw/articles/2026-07-24_why-do-young-us-americans-avoid-cross-partisan-dat.md|Why Do Young US Americans Avoid Cross-Party Relationships?]]
+
+## 2026-12-20 — Bor vd. (Nature Human Behaviour): kutuplaşma ↔ düşmanlık ilişkisi yok
+
+30 ülke (Türkiye dahil), N=15.202 (Bor vd. 2026) ön-kayıtlı ankette **duygusal kutuplaşma ile çevrimiçi siyasi düşmanlık arasında ilişki bulunamadı** (SI bölüm I); yazarlar bunu "polarizasyon literatürüne dair son eleştiriyle tutarlı" diye not ediyor. Düşmanlığın yordayıcıları: **statü odaklı risk alma** (β=0,32) ve **çevrimdışı düşmanlık** (β=0,77). Ayrıntı: [[concepts/cevrimici-siyasi-dusmanlik.md|Çevrimiçi Siyasi Düşmanlık]].
