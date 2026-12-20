@@ -338,3 +338,37 @@ Sektör haberi (birincil kaynak değil): USPSTF 19–20 Kasım 2026 toplantısı
 - **Atlas de la Polarización 2026'nın beş tür baterisi**: Türkiye anketlerine iki soru eklenerek (aile sofrası; algılanan kutuplaşma) pilot uygulanabilir.
 - **HFG raporu (185 s.)**: algı boşluğu ölçüsü (%3–4'ün karşı tarafta %50 sanılması), Türkiye'de "karşı seçmen ne düşünüyor" sorusuna uyarlanabilir.
 - **Goyanes ve Sen vd.** için aynı hafta yayımlanan üç makale (TS²E, Silicon Samples, Goyanes) birlikte bir "sentetik katılımcı raporlama standardı" notuna dönüştürülebilir.
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/komplo-inanclari.md|Komplo İnançları]]
+- [[concepts/negative-partisanship.md|Negatif Partizanlik]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy and Misinformation (Platform Ekonomisi ve Dezenformasyon)]]
+- [[concepts/platform-is-modeli.md|Platform İş Modeli Reformu]]
+- [[concepts/populist-oylama.md|Popülist Oy Verme]]
+- [[concepts/populizm.md|Popülizm]]
+- [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
+- [[concepts/siyasal-siddet.md|Siyasal Şiddet]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/daniel-miehling.md|Daniel Miehling]]
+- [[entities/dirk-wulff.md|Dirk U. Wulff]]
+- [[entities/frontiersin-org.md|Frontiers]]
+- [[entities/ibis-reproductive-health.md|Ibis Reproductive Health]]
+- [[entities/jaimie-arona-krems.md|Jaimie Arona Krems]]
+- [[entities/manuel-goyanes.md|Manuel Goyanes]]
+- [[entities/more-in-common.md|More in Common]]
+- [[entities/political-communication.md|Political Communication]]
+- [[entities/press-uchicago-edu.md|University of Chicago Press]]
+- [[entities/sergio-bejar.md|Sergio Béjar]]
+- [[entities/universidad-de-cadiz.md|Universidad de Cádiz]]
+- [[entities/youtube.md|YouTube]]

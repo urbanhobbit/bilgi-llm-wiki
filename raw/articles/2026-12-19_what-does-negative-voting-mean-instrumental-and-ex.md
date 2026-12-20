@@ -52,5 +52,10 @@ Clara Faulí Molas, Carolina Plescia, Diego Garzia & Frederico Ferreira da Silva
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/olumsuz-oylama.md|Olumsuz Oylama (Negative Voting)]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/electoral-studies.md|Electoral Studies]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/sciencedirect.md|Sciencedirect]]

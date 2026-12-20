@@ -2664,3 +2664,8 @@
 - Source files: 2026-12-20_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-20_many-ways-to-hate-varieties-of-negative-partisansh.md]] — Many ways to hate: varieties of negative partisanship and their correlates
+- Source files: 2026-12-20_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+

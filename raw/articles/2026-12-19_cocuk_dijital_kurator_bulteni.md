@@ -301,3 +301,32 @@ Bu hafta Türkiye için **yeni** ölçüm verisi olarak yalnızca akademik havuz
 - **Türkiye yönetmeliğinde AI sohbet robotlarına dair hüküm:** resmî metin taranmadı → doğrulanamadı.
 - **Türkiye için gençlik maruziyet göstergesi:** yayımlanmış kaynak bulunamadı.
 - **SAGE (10.1177/16094069261469802), CEPR DP22252, OSF ×2:** Scrapling ile engelli; içerik hafta içi ingestion'da okundu (KURATOR kaynaklarında kullanılmadı).
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/affective-polarisation.md|Affective Polarisation]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-is-modeli.md|Platform İş Modeli Reformu]]
+- [[concepts/siyasal-siddet.md|Siyasal Şiddet]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/christian-montag.md|Christian Montag]]
+- [[entities/daniel-miehling.md|Daniel Miehling]]
+- [[entities/dirk-wulff.md|Dirk U. Wulff]]
+- [[entities/frontiersin-org.md|Frontiers]]
+- [[entities/more-in-common.md|More in Common]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/political-communication.md|Political Communication]]
+- [[entities/www-reuters-com.md|Reuters]]
+- [[entities/youtube.md|YouTube]]

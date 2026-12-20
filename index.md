@@ -794,4 +794,5 @@
 - [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Affective polarization in East Asia]]
 - [[raw/articles/2026-06-30_blurred-boundaries-exploring-political-stereotypin.md|Blurred boundaries: Exploring political stereotyping in Brazil, the United Kingdom, Germany, and Poland]]
 - [[raw/articles/2026-12-19_what-does-negative-voting-mean-instrumental-and-ex.md|What does negative voting mean? Instrumental and expressive motives]]
+- [[raw/articles/2026-12-20_many-ways-to-hate-varieties-of-negative-partisansh.md|Many ways to hate: varieties of negative partisanship and their correlates]]
 
