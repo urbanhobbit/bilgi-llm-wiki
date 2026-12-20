@@ -56,3 +56,7 @@ published: '2026-12-12'
 ## 🔗 İlgili Bağlantılar
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/sara-diri.md|Sara Diri]]
+
+### 🧠 İlgili Kavramlar
+- [[concepts/anti-gocmen-soylem-ve-ruh-sagligi.md|Anti-Göçmen Söylem ve Ruh Sağlığı]]
