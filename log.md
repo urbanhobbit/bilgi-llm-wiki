@@ -2669,3 +2669,8 @@
 - Source files: 2026-12-20_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2024-04-19_undpolar-survey-on-threats-identities-and-politica.md]] — UNDPOLAR survey on threats, identities, and political polarization
+- Source files: 2026-12-20_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
