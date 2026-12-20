@@ -51,3 +51,7 @@ published: '2025-12-01'
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/muzakereci-demokrasi.md|Müzakereci Demokrasi]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/ortak-iletisim-alanlari.md|Ortak İletişim Alanları (Shared Communicative Spaces)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/cherian-george.md|Cherian George]]
