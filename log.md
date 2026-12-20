@@ -2679,3 +2679,8 @@
 - Source files: 2026-12-20_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-11_responsible-vibe-researching-how-social-scientists.md]] — Responsible vibe researching: how social scientists should use coding agents
+- Source files: 2026-12-20_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+
