@@ -2684,3 +2684,8 @@
 - Source files: 2026-12-20_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-08_the-econometrics-of-crosswalks-with-an-application.md]] — The Econometrics of Crosswalks: With an Application to Political Polarization
+- Source files: 2026-12-20_user-links-adhoc-6.json
+- Agent: OKF Ingestion Pipeline
+

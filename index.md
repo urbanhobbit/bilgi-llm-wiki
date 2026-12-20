@@ -798,4 +798,5 @@
 - [[raw/articles/2024-04-19_undpolar-survey-on-threats-identities-and-politica.md|UNDPOLAR survey on threats, identities, and political polarization]]
 - [[raw/articles/2025-12-01_fighting-polarisation-shared-communicative-spaces-.md|Fighting Polarisation: Shared Communicative Spaces in Divided Democracies]]
 - [[raw/articles/2026-12-11_responsible-vibe-researching-how-social-scientists.md|Responsible vibe researching: how social scientists should use coding agents]]
+- [[raw/articles/2026-12-08_the-econometrics-of-crosswalks-with-an-application.md|The Econometrics of Crosswalks: With an Application to Political Polarization]]
 
