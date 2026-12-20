@@ -2674,3 +2674,8 @@
 - Source files: 2026-12-20_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-12-01_fighting-polarisation-shared-communicative-spaces-.md]] — Fighting Polarisation: Shared Communicative Spaces in Divided Democracies
+- Source files: 2026-12-20_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+

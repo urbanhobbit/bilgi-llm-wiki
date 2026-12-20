@@ -796,4 +796,5 @@
 - [[raw/articles/2026-12-19_what-does-negative-voting-mean-instrumental-and-ex.md|What does negative voting mean? Instrumental and expressive motives]]
 - [[raw/articles/2026-12-20_many-ways-to-hate-varieties-of-negative-partisansh.md|Many ways to hate: varieties of negative partisanship and their correlates]]
 - [[raw/articles/2024-04-19_undpolar-survey-on-threats-identities-and-politica.md|UNDPOLAR survey on threats, identities, and political polarization]]
+- [[raw/articles/2025-12-01_fighting-polarisation-shared-communicative-spaces-.md|Fighting Polarisation: Shared Communicative Spaces in Divided Democracies]]
 
