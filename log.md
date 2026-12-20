@@ -2699,3 +2699,8 @@
 - Source files: 2026-12-20_user-links-adhoc-8.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-04-03_social-media-users-experience-more-political-hosti.md]] — Social media users experience more political hostility in less economically equal and less democratic societies
+- Source files: 2026-12-20_user-links-adhoc-9.json
+- Agent: OKF Ingestion Pipeline
+

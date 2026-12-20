@@ -801,4 +801,5 @@
 - [[raw/articles/2026-12-08_the-econometrics-of-crosswalks-with-an-application.md|The Econometrics of Crosswalks: With an Application to Political Polarization]]
 - [[raw/articles/2026-12-12_confronting-the-impact-of-anti-immigrant-rhetoric-.md|Confronting the impact of anti-immigrant rhetoric on mental health outcomes among UK ethnic minorities: Parallel mediation models of internalised oppression and self-blame]]
 - [[raw/articles/2026-12-15_more-than-the-sum-of-its-parts-individual-modaliti.md|More Than the Sum of Its Parts? Individual modalities and their impact on classifying Political Short Videos with multimodal LLMs]]
+- [[raw/articles/2026-04-03_social-media-users-experience-more-political-hosti.md|Social media users experience more political hostility in less economically equal and less democratic societies]]
 
