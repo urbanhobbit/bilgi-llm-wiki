@@ -799,4 +799,5 @@
 - [[raw/articles/2025-12-01_fighting-polarisation-shared-communicative-spaces-.md|Fighting Polarisation: Shared Communicative Spaces in Divided Democracies]]
 - [[raw/articles/2026-12-11_responsible-vibe-researching-how-social-scientists.md|Responsible vibe researching: how social scientists should use coding agents]]
 - [[raw/articles/2026-12-08_the-econometrics-of-crosswalks-with-an-application.md|The Econometrics of Crosswalks: With an Application to Political Polarization]]
+- [[raw/articles/2026-12-12_confronting-the-impact-of-anti-immigrant-rhetoric-.md|Confronting the impact of anti-immigrant rhetoric on mental health outcomes among UK ethnic minorities: Parallel mediation models of internalised oppression and self-blame]]
 

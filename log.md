@@ -2689,3 +2689,8 @@
 - Source files: 2026-12-20_user-links-adhoc-6.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-12_confronting-the-impact-of-anti-immigrant-rhetoric-.md]] — Confronting the impact of anti-immigrant rhetoric on mental health outcomes among UK ethnic minorities: Parallel mediation models of internalised oppression and self-blame
+- Source files: 2026-12-20_user-links-adhoc-7.json
+- Agent: OKF Ingestion Pipeline
+
