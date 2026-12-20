@@ -2659,3 +2659,8 @@
 - Source files: 2026-12-19_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-19_what-does-negative-voting-mean-instrumental-and-ex.md]] — What does negative voting mean? Instrumental and expressive motives
+- Source files: 2026-12-20_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+

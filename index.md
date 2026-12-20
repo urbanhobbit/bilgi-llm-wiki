@@ -793,4 +793,5 @@
 - [[raw/articles/2026-12-17_redistribution-as-a-source-of-mass-polarization-a-.md|Redistribution as a Source of Mass Polarization: a Comparative Analysis of Latin America]]
 - [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Affective polarization in East Asia]]
 - [[raw/articles/2026-06-30_blurred-boundaries-exploring-political-stereotypin.md|Blurred boundaries: Exploring political stereotyping in Brazil, the United Kingdom, Germany, and Poland]]
+- [[raw/articles/2026-12-19_what-does-negative-voting-mean-instrumental-and-ex.md|What does negative voting mean? Instrumental and expressive motives]]
 

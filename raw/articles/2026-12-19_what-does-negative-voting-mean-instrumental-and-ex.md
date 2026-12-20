@@ -1,0 +1,56 @@
+---
+type: raw_article
+title: What does negative voting mean? Instrumental and expressive motives
+description: 'Clara Faulí Molas, Carolina Plescia, Diego Garzia & Frederico Ferreira
+  da Silva — **"What does negative voting mean? Instrumental and expressive motives"**,
+  *Electoral Studies* **105** (Şubat 2027): 1...'
+resource: https://www.sciencedirect.com/science/article/pii/S0261379426001642
+tags:
+- akademik
+- medium
+timestamp: '2026-12-20T05:59:39Z'
+source_file: 2026-12-20_user-links-adhoc-1.json
+category: AKADEMİK ÖZEL
+priority: medium
+roles:
+- method
+published: '2026-12-19'
+---
+
+# What does negative voting mean? Instrumental and expressive motives
+
+**Author(s):** Clara Faulí Molas; Carolina Plescia; Diego Garzia; Frederico Ferreira da Silva
+
+**Published:** 2026-12-19
+
+**Source:** [https://www.sciencedirect.com/science/article/pii/S0261379426001642](https://www.sciencedirect.com/science/article/pii/S0261379426001642)
+
+## Summary
+
+Clara Faulí Molas, Carolina Plescia, Diego Garzia & Frederico Ferreira da Silva — **"What does negative voting mean? Instrumental and expressive motives"**, *Electoral Studies* **105** (Şubat 2027): 103206, DOI `10.1016/j.electstud.2026.103206`, **açık erişim CC BY 4.0**, 2026 online (tweet 19 Ara 2026). **Soru:** 'Bir partiye karşı oy vermek' ne anlama geliyor — **ifade edici** (duygu/negatiflik) mi yoksa **araçsal** (partiyi performansından dolayı cezalandırma, bir partinin kazanmasını engelleme) gerekçeler mi baskın? Normatif kaygı: ifade edici negatif oylama demokrasi için zararlı (karşıtlık siyaseti); araçsal ise rasyonel hesap → normatif olarak istenebilir. **Veri/tasarım:** **2024 Avrupa Parlamentosu seçimleri sonrası** özgün seçim sonrası anketi, **7 ülke: Avusturya, Belçika, Almanya, Macaristan, İtalya, Hollanda, Polonya**; ayrıca (varsayımsal) ulusal seçimler için karşılaştırılabilir sorular; **yeni anket aracı** (negative voting ölçümü). **Bulgular (yayınlanan özet):** (1) **Negatif oylama yaygınlığı düşük** — seçmenlerin çoğu 'bir parti için' oy verme diyor; (2) bünyesinde **hem araçsal hem ifade edici** bileşen barındırıyor, **ama sonuç-odaklı (araçsal) gerekçelerle daha çok ilişkili** → 'negatif oylamanın yıkıcılığı' kaygısı **abartılı** olabilir; (3) negatif oylama, **bir parti için oy vermek üzere olumlu neden bulamayanlar** arasında daha yaygın. **ECPR 2025 konferans özeti (aynı ekip, Charles University, 20-23 May 2025; oturum: 'Polarisation in European Union politics: The 2024 European Parliament elections and beyond'):** negatif oylama **ifade ediciden çok araçsal** — 'olumlu oylamaya kıyasla daha araçsal'. ⚠️ **Kanıt boşluğu:** ScienceDirect tam metni **bot duvarı/CAPTCHA** ile kapalı (CDN 403 + 'Are you a robot?' — hem curl hem headless tarayıcı hem jina hem litescrape); yalnızca **yayınlanan özet**, **ECPR 2025 özeti** ve **tweet** alınabildi. **Katsayılar, N, ülke bazlı düzeyler ve anket aracının maddeleri metinde yok** — sayfadaki bulgular yazarların özet ifadeleridir, sayısal kanıt okunmadı. 
+
+## Key Points
+
+- Faulí Molas, Plescia, Garzia & Ferreira da Silva, 'What does negative voting mean? Instrumental and expressive motives', Electoral Studies 105 (Şubat 2027) 103206, DOI 10.1016/j.electstud.2026.103206, CC BY 4.0.
+- Veri: 2024 AP seçimleri sonrası anket, 7 ülke (Avusturya, Belçika, Almanya, Macaristan, İtalya, Hollanda, Polonya) + varsayımsal ulusal seçim soruları; yeni anket aracı.
+- Özet bulguları: negatif oylama yaygınlığı düşük; hem araçsal hem ifade edici; sonuç-odaklı/araçsal gerekçelerle daha çok ilişkili; yıkıcılık kaygısı abartılı olabilir.
+- Negatif oylama, bir partiye 'için' oy verecek olumlu nedeni olmayanlarda daha yaygın.
+- ECPR 2025 özeti: negatif oylama 'olumluya kıyasla daha araçsal' ifade edici değil; 7 ülke aynı set.
+- Kanıt zinciri: X (@Frederico_FS, 19 Ara 2026) → DOI → ScienceDirect CAPTCHA/403 (curl, headless, jina, litescrape, treg web.extract hepsi engelli) → yalnız özet + ECPR 2025 özeti.
+- ⚠️ Tam metin okunamadı: N, katsayılar, ülke bazlı yaygınlık ve anket maddeleri doğrulanmadı.
+
+## Turkey Context
+
+**Doğrudan Türkiye yok** (7 AB ülkesi: AB ülkeleri). Türkiye'de 'karşı oy verme' literatürüne (ör. muhalefete 'anti-Erdoğan' oyu, negatif partizanlık) analoji olarak kullanılabilir: (a) **araçsal/ifade edici** ayrımı, Türkiye'de muhalefet seçmeninin ''kimin için' değil 'kime karşı'' oy verdiği tartışmasında ölçüm şablonu olur; (b) 'negatif oy **yüksek** değil, düşük ve araçsal' bulgusu, 'Türkiye'de negatif oy çok yüksek' tipi iddiaları test etmeye çağırır. ⚠️ Veri yalnız AB; Türkiye'de düzey/dağılım için doğrudan dış geçerlilik yok; makale Türkiye'yi kapsamıyor. Tam metin okunamadığı için Türkiye ile ilgili somut bir karşılaştırma da yapılamıyor.
+
+## 🏷 Retorik Roller
+
+- 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/sciencedirect.md|Sciencedirect]]
