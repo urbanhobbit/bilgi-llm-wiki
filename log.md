@@ -2694,3 +2694,8 @@
 - Source files: 2026-12-20_user-links-adhoc-7.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-20] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-15_more-than-the-sum-of-its-parts-individual-modaliti.md]] — More Than the Sum of Its Parts? Individual modalities and their impact on classifying Political Short Videos with multimodal LLMs
+- Source files: 2026-12-20_user-links-adhoc-8.json
+- Agent: OKF Ingestion Pipeline
+
