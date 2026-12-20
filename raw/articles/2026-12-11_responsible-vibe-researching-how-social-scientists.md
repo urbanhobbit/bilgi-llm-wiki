@@ -55,5 +55,8 @@ published: '2026-12-11'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/sorumlu-vibe-arastirma.md|Sorumlu Vibe Araştırma (Responsible Vibe Researching)]]
+- [[concepts/nitel-arastirmada-llm.md|Nitel Araştırmada LLM]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/yongjun-zhang.md|Yongjun Zhang]]
