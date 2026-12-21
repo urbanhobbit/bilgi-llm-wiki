@@ -74,5 +74,8 @@ published: '2026-12-21'
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/kisa-video-haber-dogrulama.md|Kısa Video Haber Doğrulama (Short-Video News Verification)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/depolarizasyon-hesap-verebilirligi.md|Depolarizasyon ve Seçim Hesap Verebilirliği]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/selim-erdem-aytac.md|Selim Erdem Aytaç]]
+- [[entities/koc-university.md|Koc University]]
