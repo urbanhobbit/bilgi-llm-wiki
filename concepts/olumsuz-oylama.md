@@ -45,3 +45,7 @@ confidence: low
 
 - [[concepts/negative-partisanship.md|Negatif Partizanlik]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+
+## 2026-12-21 — Garzia & Ferreira da Silva (Cambridge Element): pozitivite mi, negativite mi?
+
+Cambridge Element *Affective Polarization and Electoral Behavior in Comparative Perspective* (DOI 10.1017/9781009695633; online 21 Ara 2026; **ücretli**) yazarların tweet'teki iddiası: "afektif kutuplaşma seçim tezahürleri söz konusu olunca kendinde kötü/iyi değil... **oy davranışı için hâlâ en çok önemli olan pozitivite (parti içi sevgi)**". ⚠️ Element tam metni okunamadı; iddia **doğrulanmadı** — ECPR 2026 özeti üç soru soruyor: katılım/parti tercihi etkisi, in-party love vs out-party disdain, zaman/kurum/arena farkı. Ayrıntı: [[raw/articles/2026-12-21_affective-polarization-and-electoral-behavior-in-c.md|sayfa]].

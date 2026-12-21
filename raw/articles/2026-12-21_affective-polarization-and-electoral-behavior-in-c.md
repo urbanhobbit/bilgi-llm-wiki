@@ -58,5 +58,8 @@ published: '2026-12-21'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/siyasal-katilim.md|Siyasal Katılım (Political Participation)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/olumsuz-oylama.md|Olumsuz Oylama (Negative Voting)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/diego-garzia.md|Diego Garzia]]
+- [[entities/frederico-ferreira-da-silva.md|Frederico Ferreira da Silva]]
