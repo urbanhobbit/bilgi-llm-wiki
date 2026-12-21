@@ -68,3 +68,8 @@ published: '2026-12-18'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/vr-perspektif-alma.md|VR Perspektif Alma]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/eli-adler.md|Eli Adler]]
