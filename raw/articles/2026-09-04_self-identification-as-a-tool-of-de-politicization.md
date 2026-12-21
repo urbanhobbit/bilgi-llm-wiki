@@ -63,3 +63,12 @@ published: '2026-09-04'
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/rusya-savas-gocu-kendini-adlandirma.md|Savaş Kaynaklı Rus Göçünde Kendini-Adlandırma]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/tomasz-rawski.md|Tomasz Rawski]]
