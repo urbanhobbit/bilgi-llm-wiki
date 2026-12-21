@@ -2721,3 +2721,8 @@
 - Source files: 2026-12-21_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_affective-polarization-and-democratic-erosion-the-.md]] — Affective Polarization and Democratic Erosion: The Role of Electoral Accountability
+- Source files: 2026-12-21_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+

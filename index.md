@@ -805,4 +805,5 @@
 - [[raw/articles/2026-04-03_social-media-users-experience-more-political-hosti.md|Social media users experience more political hostility in less economically equal and less democratic societies]]
 - [[raw/articles/2026-12-21_affective-polarization-and-electoral-behavior-in-c.md|Affective Polarization and Electoral Behavior in Comparative Perspective]]
 - [[raw/articles/2026-12-17_going-personal-personalist-parties-and-leader-cent.md|Going personal: Personalist parties and leader-centered affective polarization]]
+- [[raw/articles/2026-12-21_affective-polarization-and-democratic-erosion-the-.md|Affective Polarization and Democratic Erosion: The Role of Electoral Accountability]]
 
