@@ -2726,3 +2726,8 @@
 - Source files: 2026-12-21_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-14_the-contribution-of-media-education-to-countering-.md]] — The Contribution of Media Education to Countering Media Disinformation Through Religious and Literary Discourse From the Perspective of Value Determinism Theory
+- Source files: 2026-12-21_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+

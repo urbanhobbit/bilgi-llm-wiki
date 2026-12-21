@@ -806,4 +806,5 @@
 - [[raw/articles/2026-12-21_affective-polarization-and-electoral-behavior-in-c.md|Affective Polarization and Electoral Behavior in Comparative Perspective]]
 - [[raw/articles/2026-12-17_going-personal-personalist-parties-and-leader-cent.md|Going personal: Personalist parties and leader-centered affective polarization]]
 - [[raw/articles/2026-12-21_affective-polarization-and-democratic-erosion-the-.md|Affective Polarization and Democratic Erosion: The Role of Electoral Accountability]]
+- [[raw/articles/2026-12-14_the-contribution-of-media-education-to-countering-.md|The Contribution of Media Education to Countering Media Disinformation Through Religious and Literary Discourse From the Perspective of Value Determinism Theory]]
 
