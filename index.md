@@ -809,4 +809,5 @@
 - [[raw/articles/2026-12-14_the-contribution-of-media-education-to-countering-.md|The Contribution of Media Education to Countering Media Disinformation Through Religious and Literary Discourse From the Perspective of Value Determinism Theory]]
 - [[raw/articles/2026-12-18_rewiring-conflict-downstream-neural-effects-of-vr-.md|Rewiring conflict: Downstream neural effects of VR-based intergroup interventions on conflict-related content processing]]
 - [[raw/articles/2026-09-04_digital-twins-are-funhouse-mirrors-five-systematic.md|Digital twins are funhouse mirrors: Five systematic distortions]]
+- [[raw/articles/2026-12-21_post-truth-populism-as-a-political-strategy-theory.md|Post-truth populism as a political strategy: theory, concept, and practice]]
 

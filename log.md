@@ -2741,3 +2741,8 @@
 - Source files: 2026-12-21_user-links-adhoc-6.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_post-truth-populism-as-a-political-strategy-theory.md]] — Post-truth populism as a political strategy: theory, concept, and practice
+- Source files: 2026-12-21_user-links-adhoc-7.json
+- Agent: OKF Ingestion Pipeline
+
