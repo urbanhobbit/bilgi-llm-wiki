@@ -2736,3 +2736,8 @@
 - Source files: 2026-12-21_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-09-04_digital-twins-are-funhouse-mirrors-five-systematic.md]] — Digital twins are funhouse mirrors: Five systematic distortions
+- Source files: 2026-12-21_user-links-adhoc-6.json
+- Agent: OKF Ingestion Pipeline
+
