@@ -2746,3 +2746,8 @@
 - Source files: 2026-12-21_user-links-adhoc-7.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-09-04_self-identification-as-a-tool-of-de-politicization.md]] — Self-Identification as a Tool of (De-)Politicization: Making Sense of the Post-2022 War-Induced Migration from Russia
+- Source files: 2026-12-21_user-links-adhoc-8.json
+- Agent: OKF Ingestion Pipeline
+
