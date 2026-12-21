@@ -2704,3 +2704,8 @@
 - Source files: 2026-12-20_user-links-adhoc-9.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_affective-polarization-and-electoral-behavior-in-c.md]] — Affective Polarization and Electoral Behavior in Comparative Perspective
+- Source files: 2026-12-21_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
