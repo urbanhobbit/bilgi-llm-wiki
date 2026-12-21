@@ -61,5 +61,7 @@ published: '2026-12-21'
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/post-truth-populizm.md|Post-Truth Popülizm (Strateji Olarak)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/www-tandfonline-com.md|Www Tandfonline Com]]
+- [[entities/oguz-ufuk-haksever.md|Oğuz Ufuk Haksever]]
