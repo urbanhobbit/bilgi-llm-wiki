@@ -56,3 +56,8 @@ Türkiye üzerine değil; ancak iki kavramsal araç Türkiye tartışmalarına a
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
+- [[concepts/deger-determinizmi.md|Değer Determinizmi (Value Determinism Theory)]]
+- [[concepts/media-literacy-fact-checking.md|Media Literacy ve Fact-Checking]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/boucheta-rahima.md|Boucheta Rahima]]
