@@ -63,3 +63,14 @@ Türkiye verisi yok (ABD-temsili Twin-2K-500 örneklemi). **Türkiye araştırma
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/dijital-ikiz-bozulmalari.md|Dijital İkiz Bozulmaları (Five Distortions)]]
+- [[concepts/sentetik-katilimcilar.md|Sentetik Katılımcılar]]
+- [[concepts/dijital-ikizler.md|Dijital İkizler (Program Değerlendirmede)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/tianyi-peng.md|Tianyi Peng]]

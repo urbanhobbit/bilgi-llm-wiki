@@ -59,3 +59,7 @@ Kanıt, sentetik katılımcıların **yardımcı yöntemsel araç** olarak kulla
 Türkiye'de bu literatür neredeyse yok ama pratikte sentetik panel/panel benzeri üretim yaygınlaşıyor. Türkiye'de kamuoyu araştırması zaten temsil tartışmalarıyla (kotalar, telefonla anket, seçmen kütüğü) malul; sentetik katılımcı bunun üstüne doğrulanmamış bir katman ekler. Review'da Türkiye verisi yok.
 
 Bkz. [[concepts/sentetik-populasyonlar.md|Sentetik Popülasyonlar]], [[concepts/sentetik-agentlarin-psikometrik-gecerliligi.md|Sentetik Agentların Psikometrik Geçerliliği]], [[concepts/toplam-simule-edilmis-anket-hatasi.md|Toplam Simüle Edilmiş Anket Hatası]].
+
+## 2026-12-21 — Peng vd. (Science Advances): dijital ikizler "funhouse mirror" — beş sistematik bozulma
+
+19 ön-kayıtlı alt çalışma, 164 sonuç, 1.784 katılımcı, GPT-4.1: birey düzeyi korelasyon **r ≈ 0,20**; tam-persona ile **demografi-only** ikiz arasında doğruluk farkı **yok** (0,748 vs 0,746, p=.37); ikizler boş-persona ikizine insandan daha yakın. Bozulmalar: yetersiz bireyselleşme, klişeleştirme, temsil yanlılığı, ideolojik yanlılık, aşırı rasyonellik. Ayrıntı: [[concepts/dijital-ikiz-bozulmalari.md|Dijital İkiz Bozulmaları]] · [[raw/articles/2026-09-04_digital-twins-are-funhouse-mirrors-five-systematic.md|makale sayfası]].
