@@ -1,3 +1,10 @@
+## [2026-12-21] weekly | KURATOR Haftalık Bülten — Hafta 52/2026
+- Raw: [[raw/articles/2026-12-21_cocuk_dijital_kurator_bulteni.md]] — 7,650 kelime; havuz 16 kayıt (0 doğrudan KURATOR), 7 doğrulanmış haber olayı (AB TikTok cezası, Hindistan NCPCR, Japonya paneli, eSafety altı ay, 2026/15 genelge, Avrupa turu, Guardian deepfake)
+- Source: Bulten_Havuzu/cocuk_dijital/2026-12-21_cocuk_dijital.md
+- Akademik omurga: arXiv API (5 makale) — havuz kutuplaşma literatürü olduğu için çocuk dijital kesişimi yok
+- Erişim: 14 adres → 9 açık, 1 kısmi (Kyodo), 4 erişilemedi/zaman aşımı (eSafety PDF + rapor sayfası, ppc.land 403, EC presscorner JS kabuğu)
+- Türkiye: e-Devlet belirteci 50. günde duyurulmamış, 31 Mart 2027'ye 100 gün; genelge m.15 okul denetimi; tasarım yükümlülüğü mevzuatta yok
+
 ## [2026-12-19] ingest | EDMO Weekly Pulse — 17 December 2026 (33. sayı, yıl sonu)
 - Kaynak: https://edmo.eu/publications/33-pulses-later-almost-a-year-of-disinformation-in-review/ (yayın: 17 Aralık 2026; bilgi kesim tarihi 16 Aralık)
 - Raw: [[raw/articles/2026-12-17-edmo-weekly-pulse.md]] — 5 bölüm tam (ON THE RISE, ZOOM-IN/3 vaka, ELECTION BEAT/3 vaka, GLOBAL PULSE/3 vaka, ON A DIFFERENT NOTE)
