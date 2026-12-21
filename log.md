@@ -2709,3 +2709,8 @@
 - Source files: 2026-12-21_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-17_going-personal-personalist-parties-and-leader-cent.md]] — Going personal: Personalist parties and leader-centered affective polarization
+- Source files: 2026-12-21_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
