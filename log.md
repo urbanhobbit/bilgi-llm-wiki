@@ -2731,3 +2731,8 @@
 - Source files: 2026-12-21_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-21] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-18_rewiring-conflict-downstream-neural-effects-of-vr-.md]] — Rewiring conflict: Downstream neural effects of VR-based intergroup interventions on conflict-related content processing
+- Source files: 2026-12-21_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+
