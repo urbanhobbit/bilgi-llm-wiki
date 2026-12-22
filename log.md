@@ -2761,3 +2761,8 @@
 - Source files: 2026-12-22_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-17_fact-checking-in-t-rkiye-a-large-scale-computation.md]] — Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content
+- Source files: 2026-12-22_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
