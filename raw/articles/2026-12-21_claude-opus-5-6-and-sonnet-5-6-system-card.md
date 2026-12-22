@@ -72,3 +72,8 @@ Türkiye verisi yok (şirket sistem kartı). **Türkiye için doğrudan ilgi:**
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zekâ ile Etki Operasyonları]]
+- [[concepts/yapay-zeka-yonetisimi.md|Yapay Zekâ Yönetişimi]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/anthropic.md|Anthropic]]
