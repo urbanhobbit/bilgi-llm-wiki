@@ -65,3 +65,8 @@ Türkiye verisi yok (İspanyolca karpuslar). **Türkiye için aktarım:** (a) T�
 ## 🔗 İlgili Bağlantılar
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/encarnacion-hidalgo-tenorio.md|Encarnación Hidalgo-Tenorio]]
+
+### 🧠 İlgili Kavramlar
+- [[concepts/slm-nefret-soylemi-uyusmazligi.md|Küçük Dil Modelleri ve Nefret Söylemi]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
