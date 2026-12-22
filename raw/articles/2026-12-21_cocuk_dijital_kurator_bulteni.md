@@ -421,3 +421,35 @@ KURATOR için 2027'nin ilk işi: *"Türkiye çocuk dijital paneli"* önerisi. eS
 - **K6 (Kessler Psychological Distress Scale):** Altı soruluk ruhsal sıkıntı ölçeği (6–30); eSafety panelinde 19 ve üzeri "yüksek sıkıntı".
 - **NCPCR:** Hindistan Ulusal Çocuk Hakları Koruma Komisyonu.
 - **Kids Wallet:** Yunanistan'ın 1 Ocak 2027'de devreye girecek devlet yaş doğrulama uygulaması.
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/ai-generated-disinformation.md|AI-Generated Disinformation (Yapay Zeka Dezenformasyonu)]]
+- [[concepts/cocuk-dijital-kisitlamalar.md|Çocuklar için Dijital Kısıtlamalar]]
+- [[concepts/cocuk-istismari.md|cocuk-istismari]]
+- [[concepts/dijital-haklar.md|Dijital Haklar]]
+- [[concepts/dijital-okuryazarlik.md|Dijital Okuryazarlık]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/kisa-video-haber-dogrulama.md|Kısa Video Haber Doğrulama (Short-Video News Verification)]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/siber-zorbalik.md|Siber Zorbalık]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/tavsan-deligi-etkisi.md|Tavşan Deliği Etkisi (Rabbit Hole Effect)]]
+- [[concepts/turkiye-okul-saldirilari.md|Türkiye'de Okul Saldırıları ve Okul Güvenliği]]
+- [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/bianet-org.md|Bianet]]
+- [[entities/guardian.md|Guardian]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/university-of-texas-austin.md|University of Texas at Austin]]
+- [[entities/www-reuters-com.md|Reuters]]
+- [[entities/www-theguardian-com.md|The Guardian]]
+- [[entities/youtube.md|YouTube]]
