@@ -815,4 +815,5 @@
 - [[raw/articles/2026-12-19_can-small-language-models-detect-hate-speech-when-.md|Can Small Language Models Detect Hate Speech? When Humans and Models Disagree]]
 - [[raw/articles/2026-12-17_fact-checking-in-t-rkiye-a-large-scale-computation.md|Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content]]
 - [[raw/articles/2026-12-21_social-norms-of-in-group-favoritism-across-politic.md|Social Norms of In-Group Favoritism Across Political and Non-Political Identity Domains]]
+- [[raw/articles/2026-12-21_encouraging-anticonformity-can-reduce-polarization.md|Encouraging Anticonformity Can Reduce Polarization in Divided Groups]]
 

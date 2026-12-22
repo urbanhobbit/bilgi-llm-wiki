@@ -2771,3 +2771,8 @@
 - Source files: 2026-12-22_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_encouraging-anticonformity-can-reduce-polarization.md]] — Encouraging Anticonformity Can Reduce Polarization in Divided Groups
+- Source files: 2026-12-22_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+
