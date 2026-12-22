@@ -2756,3 +2756,8 @@
 - Source files: 2026-12-22_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-19_can-small-language-models-detect-hate-speech-when-.md]] — Can Small Language Models Detect Hate Speech? When Humans and Models Disagree
+- Source files: 2026-12-22_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+

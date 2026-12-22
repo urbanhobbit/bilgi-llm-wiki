@@ -812,4 +812,5 @@
 - [[raw/articles/2026-12-21_post-truth-populism-as-a-political-strategy-theory.md|Post-truth populism as a political strategy: theory, concept, and practice]]
 - [[raw/articles/2026-09-04_self-identification-as-a-tool-of-de-politicization.md|Self-Identification as a Tool of (De-)Politicization: Making Sense of the Post-2022 War-Induced Migration from Russia]]
 - [[raw/articles/2026-12-21_claude-opus-5-6-and-sonnet-5-6-system-card.md|Claude Opus 5.6 and Sonnet 5.6 System Card]]
+- [[raw/articles/2026-12-19_can-small-language-models-detect-hate-speech-when-.md|Can Small Language Models Detect Hate Speech? When Humans and Models Disagree]]
 
