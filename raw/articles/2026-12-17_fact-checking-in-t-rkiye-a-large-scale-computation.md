@@ -88,3 +88,5 @@ published: '2026-12-17'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/enes-altuncu.md|Enes Altuncu]]
+- [[concepts/turkiye-dogrulama-ekosistemi.md|Türkiye Doğrulama Ekosistemi (IFCN / Non-IFCN / DMM)]]
