@@ -76,3 +76,8 @@ Türkiye verisi yok (İspanya: 2 lab + 1 kota anket). **Türkiye için değeri v
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/cambridge-university-press.md|Cambridge University Press]]
+- [[entities/luis-miller.md|Luis Miller]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/kimlik-alanlari-ve-grup-ici-kayirma-normlari.md|Kimlik Alanları ve Grup-İçi Kayırma Normları]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
