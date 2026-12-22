@@ -2776,3 +2776,8 @@
 - Source files: 2026-12-22_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-10-02_a-methodological-justification-of-positionality-an.md]] — A Methodological Justification of Positionality and Reflexivity Reflections: Why, How, and When They Increase Methodological Integrity
+- Source files: 2026-12-22_user-links-adhoc-6.json
+- Agent: OKF Ingestion Pipeline
+
