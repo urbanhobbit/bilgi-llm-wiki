@@ -811,4 +811,5 @@
 - [[raw/articles/2026-09-04_digital-twins-are-funhouse-mirrors-five-systematic.md|Digital twins are funhouse mirrors: Five systematic distortions]]
 - [[raw/articles/2026-12-21_post-truth-populism-as-a-political-strategy-theory.md|Post-truth populism as a political strategy: theory, concept, and practice]]
 - [[raw/articles/2026-09-04_self-identification-as-a-tool-of-de-politicization.md|Self-Identification as a Tool of (De-)Politicization: Making Sense of the Post-2022 War-Induced Migration from Russia]]
+- [[raw/articles/2026-12-21_claude-opus-5-6-and-sonnet-5-6-system-card.md|Claude Opus 5.6 and Sonnet 5.6 System Card]]
 

@@ -2751,3 +2751,8 @@
 - Source files: 2026-12-21_user-links-adhoc-8.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_claude-opus-5-6-and-sonnet-5-6-system-card.md]] — Claude Opus 5.6 and Sonnet 5.6 System Card
+- Source files: 2026-12-22_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
