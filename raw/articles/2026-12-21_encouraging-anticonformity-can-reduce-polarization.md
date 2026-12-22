@@ -73,3 +73,9 @@ Türkiye verisi yok (ABD Prolific örneklemi, Viyana/Wrocław/CSH ekibi). **Tür
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/mirta-galesic.md|Mirta Galesic]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/anti-konformite-ve-kutuplasma.md|Anti-Konformite ile Kutuplaşma Azaltma]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+- [[concepts/muzakereci-demokrasi.md|Müzakereci Demokrasi]]
