@@ -71,3 +71,7 @@ Türkiye verisi yok. **Türkiye araştırmaları ve siyaset bilimi pratiği içi
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/journals-sagepub-com.md|Journals Sagepub Com]]
+- [[entities/heidi-m-levitt.md|Heidi M. Levitt]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/konumsallik-ve-refleksivite.md|Konumsallık ve Refleksivite (Metodolojik Gerekçe)]]
