@@ -814,4 +814,5 @@
 - [[raw/articles/2026-12-21_claude-opus-5-6-and-sonnet-5-6-system-card.md|Claude Opus 5.6 and Sonnet 5.6 System Card]]
 - [[raw/articles/2026-12-19_can-small-language-models-detect-hate-speech-when-.md|Can Small Language Models Detect Hate Speech? When Humans and Models Disagree]]
 - [[raw/articles/2026-12-17_fact-checking-in-t-rkiye-a-large-scale-computation.md|Fact-Checking in Türkiye: A Large-Scale Computational Analysis of Institutional Practices and Content]]
+- [[raw/articles/2026-12-21_social-norms-of-in-group-favoritism-across-politic.md|Social Norms of In-Group Favoritism Across Political and Non-Political Identity Domains]]
 

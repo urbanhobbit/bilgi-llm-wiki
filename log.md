@@ -2766,3 +2766,8 @@
 - Source files: 2026-12-22_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-22] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_social-norms-of-in-group-favoritism-across-politic.md]] — Social Norms of In-Group Favoritism Across Political and Non-Political Identity Domains
+- Source files: 2026-12-22_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+
