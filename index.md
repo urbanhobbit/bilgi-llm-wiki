@@ -824,4 +824,5 @@
 - [[raw/articles/2026-12-04_taking-the-median-voter-seriously-experimental-and.md|Taking the median voter seriously: experimental and observational evaluation of the extremity penalty in U.S. congressional elections]]
 - [[raw/articles/2025-07-08_affective-polarization-and-democratic-backsliding.md|Affective polarization and democratic backsliding]]
 - [[raw/articles/2026-12-23_the-history-of-redistributive-arguments-in-the-u-s.md|The History of Redistributive Arguments in the U.S. Congress, 1900–2025]]
+- [[raw/articles/2026-12-23_affective-polarization-and-counterinsurgency-effor.md|Affective Polarization and Counterinsurgency Efforts: How Divided Societies Constrain State Response to Insurgency]]
 

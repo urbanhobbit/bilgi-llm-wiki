@@ -2812,3 +2812,8 @@
 - Source files: 2026-12-23_user-links-adhoc-7.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-23_affective-polarization-and-counterinsurgency-effor.md]] — Affective Polarization and Counterinsurgency Efforts: How Divided Societies Constrain State Response to Insurgency
+- Source files: 2026-12-23_user-links-adhoc-8.json
+- Agent: OKF Ingestion Pipeline
+
