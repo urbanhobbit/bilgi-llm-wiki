@@ -820,4 +820,6 @@
 - [[raw/articles/2026-12-15_what-can-synthetic-personas-and-ai-focus-groups-te.md|What Can Synthetic Personas and AI Focus Groups Tell You?]]
 - [[raw/articles/2026-12-22_opinion-dynamics-across-coupled-topics-a-multidime.md|Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering]]
 - [[raw/articles/2025-03-11_affective-polarization-in-the-face-of-crisis-the-i.md|Affective Polarization in the Face of Crisis: The Impact of the COVID-19 Pandemic and De-Escalation Policies in Spain]]
+- [[raw/articles/2026-08-26_las-7-causas-de-la-polarizaci-n.md|Las 7 causas de la polarización]]
+- [[raw/articles/2026-12-04_taking-the-median-voter-seriously-experimental-and.md|Taking the median voter seriously: experimental and observational evaluation of the extremity penalty in U.S. congressional elections]]
 

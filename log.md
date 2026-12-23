@@ -2796,3 +2796,9 @@
 - Source files: 2026-12-23_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-08-26_las-7-causas-de-la-polarizaci-n.md]] — Las 7 causas de la polarización
+- Raw: [[raw/articles/2026-12-04_taking-the-median-voter-seriously-experimental-and.md]] — Taking the median voter seriously: experimental and observational evaluation of the extremity penalty in U.S. congressional elections
+- Source files: 2026-12-23_user-links-adhoc-4.json, 2026-12-23_user-links-adhoc-5.json
+- Agent: OKF Ingestion Pipeline
+
