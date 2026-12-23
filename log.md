@@ -2817,3 +2817,8 @@
 - Source files: 2026-12-23_user-links-adhoc-8.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-15_do-citizens-democratic-views-depend-on-how-they-fe.md]] — Do citizens' democratic views depend on how they feel? Probably not
+- Source files: 2026-12-23_user-links-adhoc-9.json
+- Agent: OKF Ingestion Pipeline
+

@@ -825,4 +825,5 @@
 - [[raw/articles/2025-07-08_affective-polarization-and-democratic-backsliding.md|Affective polarization and democratic backsliding]]
 - [[raw/articles/2026-12-23_the-history-of-redistributive-arguments-in-the-u-s.md|The History of Redistributive Arguments in the U.S. Congress, 1900–2025]]
 - [[raw/articles/2026-12-23_affective-polarization-and-counterinsurgency-effor.md|Affective Polarization and Counterinsurgency Efforts: How Divided Societies Constrain State Response to Insurgency]]
+- [[raw/articles/2026-12-15_do-citizens-democratic-views-depend-on-how-they-fe.md|Do citizens' democratic views depend on how they feel? Probably not]]
 
