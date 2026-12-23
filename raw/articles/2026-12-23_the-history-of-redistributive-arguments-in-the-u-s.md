@@ -75,3 +75,7 @@ published: '2026-12-23'
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/x-com.md|X Com]]
+- [[entities/morten-stostad.md|Morten Nyborg Støstad]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/yeniden-dagitim-soylemi-ve-yasama-baglantisi.md|Yeniden Dağıtım Söylemi ve Yasama Bağlantısı (ABD Kongresi, 1900–2025)]]
