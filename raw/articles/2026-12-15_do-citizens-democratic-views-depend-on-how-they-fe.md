@@ -68,3 +68,8 @@ published: '2026-12-15'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/onlinelibrary-wiley-com.md|Onlinelibrary Wiley Com]]
+- [[entities/lilliana-mason.md|Lilliana Mason]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/duygu-durumu-ve-demokratik-tutumlar.md|Duygu Durumu ve Demokratik Tutumlar (Null Bulgu)]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
