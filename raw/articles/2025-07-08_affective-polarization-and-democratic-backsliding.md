@@ -78,3 +78,8 @@ published: '2025-07-08'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/kotucul-kutuplasma-ve-demokratik-gerileme.md|Kötücül Kutuplaşma ve Demokratik Gerileme]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/murat-somer.md|Murat Somer]]
+- [[entities/jennifer-mccoy.md|Jennifer McCoy]]
