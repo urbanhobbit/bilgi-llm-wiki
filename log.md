@@ -2802,3 +2802,8 @@
 - Source files: 2026-12-23_user-links-adhoc-4.json, 2026-12-23_user-links-adhoc-5.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-and-democratic-backsliding.md]] — Affective polarization and democratic backsliding
+- Source files: 2026-12-23_user-links-adhoc-6.json
+- Agent: OKF Ingestion Pipeline
+
