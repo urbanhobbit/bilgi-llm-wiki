@@ -53,3 +53,12 @@ published: '2026-12-15'
 ## Turkey Context
 
 Türkiye verisi yok. **Türkiye'de pazar/siyaset araştırması yapan ekipler için:** (a) sentetik persona/AI odak grubu **satın alma ve tedarik** kararı için kısa bir kontrol listesi veriyor — özellikle "hangi veriye dayanıyor", "eksik veride ne yapıyor", "insan yanıtıyla nasıl doğrulanmış" soruları Türkiye'de tedarikçi tekliflerini değerlendirirken doğrudan kullanılabilir; (b) Türkiye'de **siyasi kutuplaşma/kararsız seçmen** araştırmasında AI odak grubu (ör. "sosyal medyada kararsızların tartışması") ile sentetik veri kullanımı yükseliyor — bu metin, bu araçların **saha öncesi** ile **karar/rapor** aşamasını ayırma kuralı veriyor; (c) Türkiye'de bir sentetik persona aracının doğrulanması (insan yanıtlarıyla karşılaştırma) henüz yayınlanmış bir çalışma değil — bu boşluk Türkiye uyarlaması için araştırma fırsatı. **Uyarı:** sektör blogu ve sağlayıcı tanıtımı; Türkiye'ye dair hiçbir veri içermiyor.
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/sentetik-odak-gruplari.md|Sentetik Odak Grupları]]
+- [[concepts/sentetik-katilimcilar.md|Sentetik Katılımcılar]]
+- [[concepts/dijital-ikizler.md|Dijital İkizler]]
+- [[concepts/dijital-ikiz-bozulmalari.md|Dijital İkiz Bozulmaları]]
