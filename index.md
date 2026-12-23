@@ -817,4 +817,5 @@
 - [[raw/articles/2026-12-21_social-norms-of-in-group-favoritism-across-politic.md|Social Norms of In-Group Favoritism Across Political and Non-Political Identity Domains]]
 - [[raw/articles/2026-12-21_encouraging-anticonformity-can-reduce-polarization.md|Encouraging Anticonformity Can Reduce Polarization in Divided Groups]]
 - [[raw/articles/2026-10-02_a-methodological-justification-of-positionality-an.md|A Methodological Justification of Positionality and Reflexivity Reflections: Why, How, and When They Increase Methodological Integrity]]
+- [[raw/articles/2026-12-15_what-can-synthetic-personas-and-ai-focus-groups-te.md|What Can Synthetic Personas and AI Focus Groups Tell You?]]
 

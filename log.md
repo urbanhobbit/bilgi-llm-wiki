@@ -2781,3 +2781,8 @@
 - Source files: 2026-12-22_user-links-adhoc-6.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-15_what-can-synthetic-personas-and-ai-focus-groups-te.md]] — What Can Synthetic Personas and AI Focus Groups Tell You?
+- Source files: 2026-12-23_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
