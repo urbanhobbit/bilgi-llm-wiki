@@ -818,4 +818,5 @@
 - [[raw/articles/2026-12-21_encouraging-anticonformity-can-reduce-polarization.md|Encouraging Anticonformity Can Reduce Polarization in Divided Groups]]
 - [[raw/articles/2026-10-02_a-methodological-justification-of-positionality-an.md|A Methodological Justification of Positionality and Reflexivity Reflections: Why, How, and When They Increase Methodological Integrity]]
 - [[raw/articles/2026-12-15_what-can-synthetic-personas-and-ai-focus-groups-te.md|What Can Synthetic Personas and AI Focus Groups Tell You?]]
+- [[raw/articles/2026-12-22_opinion-dynamics-across-coupled-topics-a-multidime.md|Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering]]
 

@@ -2786,3 +2786,8 @@
 - Source files: 2026-12-23_user-links-adhoc-1.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-22_opinion-dynamics-across-coupled-topics-a-multidime.md]] — Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering
+- Source files: 2026-12-23_user-links-adhoc-2.json
+- Agent: OKF Ingestion Pipeline
+
