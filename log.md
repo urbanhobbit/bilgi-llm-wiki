@@ -2807,3 +2807,8 @@
 - Source files: 2026-12-23_user-links-adhoc-6.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-23_the-history-of-redistributive-arguments-in-the-u-s.md]] — The History of Redistributive Arguments in the U.S. Congress, 1900–2025
+- Source files: 2026-12-23_user-links-adhoc-7.json
+- Agent: OKF Ingestion Pipeline
+
