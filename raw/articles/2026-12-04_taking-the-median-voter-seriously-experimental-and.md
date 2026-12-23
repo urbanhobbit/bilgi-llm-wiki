@@ -70,3 +70,9 @@ Türkiye verisi yok (ABD House, 2008–2022). **Türkiye çalışmaları için d
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/asirilik-cezasi-ve-medyan-secmen.md|Aşırılık Cezası ve Medyan Seçmen (ABD Kongre Seçimleri)]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/isaac-hale.md|Isaac Hale]]
+- [[entities/cambridge-university-press.md|Cambridge University Press]]

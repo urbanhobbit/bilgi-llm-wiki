@@ -69,3 +69,5 @@ Türkiye verisi yok (İspanya dergisi, İspanyolca). **Türkiye tartışmasına 
 ### 🧠 İlgili Kavramlar
 - [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
