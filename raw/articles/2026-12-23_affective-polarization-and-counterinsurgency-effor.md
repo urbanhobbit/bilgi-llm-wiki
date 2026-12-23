@@ -63,3 +63,8 @@ published: '2026-12-23'
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/www-tandfonline-com.md|Www Tandfonline Com]]
+- [[entities/buse-duveroglu.md|Buse Duveroglu]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/afektif-kutuplasma-ve-karsi-ayaklanma.md|Afektif Kutuplaşma ve Karşı-Ayaklanma "Yanıt Tuzağı"]]
+- [[concepts/kotucul-kutuplasma-ve-demokratik-gerileme.md|Kötücül Kutuplaşma ve Demokratik Gerileme]]
