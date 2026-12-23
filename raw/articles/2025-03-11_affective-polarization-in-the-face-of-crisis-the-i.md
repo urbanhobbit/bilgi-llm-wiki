@@ -72,3 +72,7 @@ Türkiye verisi yok (İspanyol paneli). **Türkiye için değeri:**
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/academic-oup-com.md|Academic Oup Com]]
+- [[entities/carol-galais.md|Carol Galais]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/afektif-kutuplasma-ve-kriz-soklari.md|Afektif Kutuplaşma ve Kriz Şokları]]
