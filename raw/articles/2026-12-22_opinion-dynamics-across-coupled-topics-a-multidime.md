@@ -72,3 +72,9 @@ Türkiye verisi yok (SBM simülasyonları + ABD merkezli r/PoliticalCompass ağ�
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/andres-abeliuk.md|Andrés Abeliuk]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/cok-boyutlu-friedkin-johnsen-ve-konu-baglantisi.md|Çok Boyutlu Friedkin–Johnsen ve Konular Arası Etki]]
+- [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
