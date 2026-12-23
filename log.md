@@ -2791,3 +2791,8 @@
 - Source files: 2026-12-23_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-23] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-03-11_affective-polarization-in-the-face-of-crisis-the-i.md]] — Affective Polarization in the Face of Crisis: The Impact of the COVID-19 Pandemic and De-Escalation Policies in Spain
+- Source files: 2026-12-23_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+

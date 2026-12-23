@@ -819,4 +819,5 @@
 - [[raw/articles/2026-10-02_a-methodological-justification-of-positionality-an.md|A Methodological Justification of Positionality and Reflexivity Reflections: Why, How, and When They Increase Methodological Integrity]]
 - [[raw/articles/2026-12-15_what-can-synthetic-personas-and-ai-focus-groups-te.md|What Can Synthetic Personas and AI Focus Groups Tell You?]]
 - [[raw/articles/2026-12-22_opinion-dynamics-across-coupled-topics-a-multidime.md|Opinion Dynamics Across Coupled Topics: A Multidimensional Friedkin-Johnsen Model of Polarization, Disagreement, and Algorithmic Filtering]]
+- [[raw/articles/2025-03-11_affective-polarization-in-the-face-of-crisis-the-i.md|Affective Polarization in the Face of Crisis: The Impact of the COVID-19 Pandemic and De-Escalation Policies in Spain]]
 
