@@ -2842,3 +2842,9 @@
 - Source files: 2026-12-24_user-links-adhoc-4.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-07-07_can-we-trust-llms-inter-model-reliability-and-geop.md]] — Can We Trust LLMs? Inter-model Reliability and Geopolitical Bias under Zero-Shot Classification
+- Raw: [[raw/articles/2026-08-30_the-second-image-re-analyzed-the-attitudinal-effec.md]] — The Second Image Re-Analyzed: The Attitudinal Effects of Democracy on Conflict and Cooperation
+- Source files: 2026-12-24_user-links-adhoc-6.json, 2026-12-24_user-links-adhoc-7.json
+- Agent: OKF Ingestion Pipeline
+
