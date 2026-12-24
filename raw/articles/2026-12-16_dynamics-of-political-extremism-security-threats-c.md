@@ -74,3 +74,9 @@ published: '2026-12-16'
 - [[concepts/platform-seffaflik.md|platform-seffaflik]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/onlinelibrary-wiley-com.md|Onlinelibrary Wiley Com]]
+- [[entities/amir-freund.md|Amir Freund]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/siyasi-asirilik-dinamikleri-ve-ayna-goruntusu.md|Siyasi Aşırılık Dinamikleri ve Ayna-Görüntüsü Tepkiler]]
+- [[concepts/partizan-siddet-ve-firsat-yapilari.md|Partizan Şiddet ve Fırsat Yapıları]]
+- [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
