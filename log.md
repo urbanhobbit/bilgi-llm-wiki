@@ -2837,3 +2837,8 @@
 - Source files: 2026-12-24_user-links-adhoc-3.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-15_the-polarization-barrier-critical-dynamics-of-poli.md]] — The Polarization Barrier: Critical Dynamics of Political Alternatives
+- Source files: 2026-12-24_user-links-adhoc-4.json
+- Agent: OKF Ingestion Pipeline
+
