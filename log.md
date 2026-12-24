@@ -2868,3 +2868,8 @@
 - Source files: 2026-12-24_user-links-adhoc-12.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-16_ai-makes-persuasion-easier-researchers-must-acknow.md]] — AI makes persuasion easier. Researchers must acknowledge and confront the risks
+- Source files: 2026-12-24_user-links-adhoc-13.json
+- Agent: OKF Ingestion Pipeline
+

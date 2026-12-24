@@ -836,4 +836,5 @@
 - [[raw/articles/2026-12-16_dynamics-of-political-extremism-security-threats-c.md|Dynamics of political extremism: Security threats, constitutional crises, and the role of political orientation]]
 - [[raw/articles/2026-12-18_crowdsourced-fact-checking-for-misinformation-a-jo.md|Crowdsourced Fact-Checking for Misinformation: A Journey Through Nine Years of Research (2018–2026)]]
 - [[raw/articles/2026-12-01_moderating-content-hosting-platforms.md|Moderating Content-Hosting Platforms]]
+- [[raw/articles/2026-12-16_ai-makes-persuasion-easier-researchers-must-acknow.md|AI makes persuasion easier. Researchers must acknowledge and confront the risks]]
 
