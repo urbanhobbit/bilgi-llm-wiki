@@ -2863,3 +2863,8 @@
 - Source files: 2026-12-24_user-links-adhoc-11.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_moderating-content-hosting-platforms.md]] — Moderating Content-Hosting Platforms
+- Source files: 2026-12-24_user-links-adhoc-12.json
+- Agent: OKF Ingestion Pipeline
+
