@@ -2822,3 +2822,8 @@
 - Source files: 2026-12-23_user-links-adhoc-9.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-10-16_ai-can-persuade-people-to-take-political-actions.md]] — AI can persuade people to take political actions
+- Source files: 2026-12-24_user-links-adhoc-1.json
+- Agent: OKF Ingestion Pipeline
+
