@@ -834,4 +834,5 @@
 - [[raw/articles/2026-08-30_the-second-image-re-analyzed-the-attitudinal-effec.md|The Second Image Re-Analyzed: The Attitudinal Effects of Democracy on Conflict and Cooperation]]
 - [[raw/articles/2025-12-20_for-digital-mass-persuasion-exposure-matters-more-.md|For digital mass persuasion, exposure matters more than persuasiveness]]
 - [[raw/articles/2026-12-16_dynamics-of-political-extremism-security-threats-c.md|Dynamics of political extremism: Security threats, constitutional crises, and the role of political orientation]]
+- [[raw/articles/2026-12-18_crowdsourced-fact-checking-for-misinformation-a-jo.md|Crowdsourced Fact-Checking for Misinformation: A Journey Through Nine Years of Research (2018–2026)]]
 

@@ -2858,3 +2858,8 @@
 - Source files: 2026-12-24_user-links-adhoc-10.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-18_crowdsourced-fact-checking-for-misinformation-a-jo.md]] — Crowdsourced Fact-Checking for Misinformation: A Journey Through Nine Years of Research (2018–2026)
+- Source files: 2026-12-24_user-links-adhoc-11.json
+- Agent: OKF Ingestion Pipeline
+
