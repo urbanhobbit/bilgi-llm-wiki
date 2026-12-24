@@ -76,3 +76,7 @@ published: '2026-12-18'
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/crowdsourced-teyit-ve-truthfulness-olcumleri.md|Crowdsourced Teyit ve Truthfulness Ölçümleri]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/michael-soprano.md|Michael Soprano]]

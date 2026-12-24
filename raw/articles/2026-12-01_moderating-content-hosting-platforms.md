@@ -73,3 +73,9 @@ published: '2026-12-01'
 ### 🧠 İlgili Kavramlar
 - [[concepts/platform-is-modeli.md|Platform İş Modeli Reformu]]
 - [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/platform-moderasyonu-ve-yarim-agizli-uygulama.md|Platform Moderasyonu ve Yarım Ağızla Uygulama]]
+- [[concepts/platform-economy-misinformation.md|Platform Economy & Misinformation]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/robin-ng.md|Robin Ng]]
+- [[entities/greg-taylor.md|Greg Taylor]]
