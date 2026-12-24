@@ -66,3 +66,12 @@ published: '2026-08-30'
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/demokratik-baris-ve-rejim-tipi-algisi.md|Demokratik Barış ve Rejim Tipi Algısı]]
+- [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/joshua-kertzer.md|Joshua D. Kertzer]]

@@ -57,3 +57,7 @@ Türkiye'de ekonomik performans algıları ile rejim desteği arasındaki ilişk
 - [[concepts/populizm.md|Popülizm]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/nber.md|NBER]]
+- [[entities/daron-acemoglu.md|Daron Acemoglu]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/ekonomik-yanlis-algi-ve-populist-destek.md|Ekonomik Yanlış Algı ve Popülist Destek]]

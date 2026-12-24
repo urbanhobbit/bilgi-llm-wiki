@@ -59,3 +59,13 @@ published: '2026-07-07'
 ## 🏷 Retorik Roller
 
 - 🧩 **Yöntem**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/llm-zero-shot-siniflandirma-guvenilirligi.md|LLM Zero-Shot Sınıflandırma Güvenilirliği]]
+- [[concepts/llm-destekli-anotasyon.md|LLM Destekli Anotasyon]]
+- [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/akin-unver.md|Akın Ünver]]
