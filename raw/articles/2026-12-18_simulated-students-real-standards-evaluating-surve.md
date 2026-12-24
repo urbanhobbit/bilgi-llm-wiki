@@ -73,3 +73,7 @@ published: '2026-12-18'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/ze-wang.md|Ze Wang]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/sentetik-katilimci-psikometrisi.md|Sentetik Katılımcı Psikometrisi: 23 LLM Simülasyonu]]
