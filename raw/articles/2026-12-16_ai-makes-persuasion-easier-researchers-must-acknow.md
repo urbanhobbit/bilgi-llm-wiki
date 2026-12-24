@@ -78,3 +78,11 @@ published: '2026-12-16'
 - [[concepts/komplo-inanclari.md|Komplo İnançları]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/pnas-org.md|Pnas Org]]
+- [[entities/erik-hermann.md|Erik Hermann]]
+- [[entities/robert-cialdini.md|Robert Cialdini]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/cift-kullanimli-ai-ikna-arastirmasi-ve-yonetisim.md|Çift Kullanımlı AI İkna Araştırması ve Yönetişimi]]
+- [[concepts/yapay-zeka-ikna-ve-siyasi-eylem.md|Yapay Zeka İkna ve Siyasi Eylem]]
+- [[concepts/kitlesel-iknada-maruz-kalma-ve-ikna-edicilik.md|Kitlesel İknada Maruz Kalma ve İkna Edicilik]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zeka Etki Operasyonları]]
