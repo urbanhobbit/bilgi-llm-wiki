@@ -2848,3 +2848,8 @@
 - Source files: 2026-12-24_user-links-adhoc-6.json, 2026-12-24_user-links-adhoc-7.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-12-20_for-digital-mass-persuasion-exposure-matters-more-.md]] — For digital mass persuasion, exposure matters more than persuasiveness
+- Source files: 2026-12-24_user-links-adhoc-9.json
+- Agent: OKF Ingestion Pipeline
+

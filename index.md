@@ -832,4 +832,5 @@
 - [[raw/articles/2026-12-15_the-polarization-barrier-critical-dynamics-of-poli.md|The Polarization Barrier: Critical Dynamics of Political Alternatives]]
 - [[raw/articles/2026-07-07_can-we-trust-llms-inter-model-reliability-and-geop.md|Can We Trust LLMs? Inter-model Reliability and Geopolitical Bias under Zero-Shot Classification]]
 - [[raw/articles/2026-08-30_the-second-image-re-analyzed-the-attitudinal-effec.md|The Second Image Re-Analyzed: The Attitudinal Effects of Democracy on Conflict and Cooperation]]
+- [[raw/articles/2025-12-20_for-digital-mass-persuasion-exposure-matters-more-.md|For digital mass persuasion, exposure matters more than persuasiveness]]
 
