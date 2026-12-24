@@ -75,3 +75,7 @@ published: '2026-12-15'
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/arxiv-org.md|Arxiv Org]]
+- [[entities/nuno-crokidakis.md|Nuno Crokidakis]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/kutuplasma-bariyeri-ve-alternatif-partiler.md|Kutuplaşma Bariyeri ve Alternatif Partiler]]
