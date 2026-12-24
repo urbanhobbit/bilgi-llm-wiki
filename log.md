@@ -2832,3 +2832,8 @@
 - Source files: 2026-12-24_user-links-adhoc-2.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-and-political-violence.md]] — Affective polarization and political violence
+- Source files: 2026-12-24_user-links-adhoc-3.json
+- Agent: OKF Ingestion Pipeline
+
