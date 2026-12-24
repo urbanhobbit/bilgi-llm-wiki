@@ -71,3 +71,8 @@ published: '2021-11-01'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/cok-duzeyli-toplum-modeli-osi-analojisi.md|Çok Düzeyli Toplum Modeli (OSI Benzetmesi)]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/sociologia-divertida.md|Sociología Divertida (blog)]]
