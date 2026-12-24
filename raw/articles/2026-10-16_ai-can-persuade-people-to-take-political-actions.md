@@ -73,3 +73,8 @@ published: '2026-10-16'
 - [[concepts/yapay-zeka-cocuklar.md|Yapay Zeka ve Çocuklar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/pnas-org.md|Pnas Org]]
+- [[entities/kobi-hackenburg.md|Kobi Hackenburg]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/yapay-zeka-ikna-ve-siyasi-eylem.md|Yapay Zeka İknası ve Siyasi Eylem]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zeka Etki Operasyonları]]
