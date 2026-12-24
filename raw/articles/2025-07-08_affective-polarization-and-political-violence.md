@@ -69,3 +69,9 @@ published: '2025-07-08'
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/siyasal-siddet.md|Siyasal Şiddet]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/partizan-siddet-ve-firsat-yapilari.md|Partizan Şiddet ve Fırsat Yapıları (PVOS)]]
+
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/lars-erik-berntzen.md|Lars Erik Berntzen]]
