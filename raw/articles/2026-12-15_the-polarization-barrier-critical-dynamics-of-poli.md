@@ -4,7 +4,7 @@ title: 'The Polarization Barrier: Critical Dynamics of Political Alternatives'
 description: '**Nuno Crokidakis** (Instituto de Física, Universidade Federal Fluminense,
   Niterói/RJ, Brezilya) & **Jaime L. C. da C. Filho** (Instituto Federal do Pará,
   Castanhal/PA, Brezilya) — **"The Polarization...'
-resource: https://arxiv.org/abs/2612.24673
+resource: https://doi.org/10.3390/e28121406
 tags:
 - akademik
 - medium
@@ -27,7 +27,7 @@ published: '2026-12-15'
 
 ## Summary
 
-**Nuno Crokidakis** (Instituto de Física, Universidade Federal Fluminense, Niterói/RJ, Brezilya) & **Jaime L. C. da C. Filho** (Instituto Federal do Pará, Castanhal/PA, Brezilya) — **"The Polarization Barrier: Critical Dynamics of Political Alternatives"**, arXiv **2612.24673v1** [physics.soc-ph; çapraz: cond-mat.stat-mech, cs.SI, nlin.AO], **15 Ara 2026** (MDPI tarzı taslak, 27 s.), tam PDF 423.173 B / 171.631 kr okundu. Kaynak: kullanıcı iki yüzeyden gönderdi — **arxivnews.org** popüler özeti (17 Ara 2026) + arXiv abs bağlantısı. 
+**Nuno Crokidakis** (Instituto de Física, Universidade Federal Fluminense, Niterói/RJ, Brezilya) & **Jaime L. C. da C. Filho** (Instituto Federal do Pará, Castanhal/PA, Brezilya) — **"The Polarization Barrier: Critical Dynamics of Political Alternatives"**, arXiv **2612.24673v1** [physics.soc-ph; çapraz: cond-mat.stat-mech, cs.SI, nlin.AO], **15 Ara 2026** (arXiv v1; **17 Ara 2026'da *Entropy* 28(12):1406 olarak yayımlandı**, DOI `10.3390/e28121406`, CC BY 4.0, 27 s.), tam PDF 423.173 B / 171.631 kr okundu. Kaynak: kullanıcı iki yüzeyden gönderdi — **arxivnews.org** popüler özeti (17 Ara 2026) + arXiv abs bağlantısı (`arcxiv.org` yazım hatası → arxiv.org). 
 **Soru:** Yüksek kutuplaşmış bir seçim ortamında **alternatif bir siyasi güç** (üçüncü yol, merkez aday, bağımsız hareket) ne zaman büyüyüp kalıcı olabilir? "Talep var ama oy yok" çelişkisini açıklayan bir mekanizma. 
 **Model (2 bağlı doğrusal olmayan ODE):** 
 - `dA/dt = β·A(1−A) − δ·P·A` — A = alternatifin seçmen payı [0,1]; β = içsel büyüme hızı (kampanya, medya, ağızdan etki); **δ·P·A** = kutuplaşmanın baskısı (stratejik oy: "en kötünün kazanmasını önlemek için iki kutuptan birine oy"). A=0 değişmez → model "sıfırdan doğuş"u değil **marjinal alternatifin büyüyüp büyüyemeyeceğini** tanımlıyor. 
@@ -41,7 +41,7 @@ published: '2026-12-15'
 • **Sağlamlık:** genel doğrusal olmayan eşleşme fonksiyonlarıyla da (Hill tipi vb.) **bariyer ve istila (invasion) kriteri korunuyor**; ama iki eşiğin sıralaması ve faz yapısı fonksiyon biçimine göre değişebiliyor. 
 • **Küresel dinamik:** iç başlangıç koşulları için **tek denge** (parametrelere göre), çoklu kararlılık yok, sürekli salınım yok → sonuç başlangıç desteğinden bağımsız ama *geçiş yolu* bağlı. 
 **Yorum (yazarlar):** Brezilya'yı "talep var, oy yok" örneği olarak veriyor: Mayıs 2026'da ~%32 bağımsız seçmen; Ekim 2026 ilk turda ilk iki aday (Flávio Bolsonaro + Lula) geçerli oyların ~%92,2'si, diğerleri toplam %7,8 (TSE verisi). ABD'de δ mekanizması (stratejik koordinasyon) açık. 
-**⚠️ Sınırlar (yazarlar):** **kasıtlı olarak minimal**; tek alternatif (çoklu alternatif yok), seçmen heterojenliği yok, stokastik gürültü yok, ağ yapısı yok, zamana bağlı kampanya etkileri yok, seçim sistemi kurumsal farkları yok; **gizli talep (latent demand) ayrı değişken değil**; parametrelerin ampirik tahmini yapılmamış; makale **hakemli dergide yayımlanmamış** (MDPI şablonunda "submitted to Journal Not Specified"); Brezilya/ABD örnekleri anlatısal, modelin testi değil.
+**⚠️ Sınırlar (yazarlar):** **kasıtlı olarak minimal**; tek alternatif (çoklu alternatif yok), seçmen heterojenliği yok, stokastik gürültü yok, ağ yapısı yok, zamana bağlı kampanya etkileri yok, seçim sistemi kurumsal farkları yok; **gizli talep (latent demand) ayrı değişken değil**; parametrelerin ampirik tahmini yapılmamış; makale *Entropy* 28(12):1406'da (17 Ara 2026, CC BY 4.0; "Collective Behavior and Emergent Phenomena in Complex Systems" özel sayısı) yayımlandı; arXiv v1 (15 Ara) ile aynı içerik; Brezilya/ABD örnekleri anlatısal, modelin testi değil.
 
 ## Key Points
 

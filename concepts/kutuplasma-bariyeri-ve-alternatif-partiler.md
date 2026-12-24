@@ -21,7 +21,7 @@ confidence: low
 ---
 # Kutuplaşma Bariyeri ve Alternatif Partiler
 
-**Kaynak:** Crokidakis & Filho (2026), arXiv 2612.24673.
+**Kaynak:** Crokidakis & Filho (2026), *Entropy* 28(12):1406 (DOI 10.3390/e28121406) / arXiv 2612.24673.
 
 ## Model
 
@@ -43,7 +43,8 @@ confidence: low
 
 ## Sınır
 
-- 2 denklemli minimal model; ampirik parametre yok; hakemli değil.
+- 2 denklemli minimal model; ampirik parametre yok.
+- Yayın: *Entropy* 28(12):1406 (17 Ara 2026, CC BY 4.0); arXiv v1 15 Ara 2026.
 
 ## İlgili
 
