@@ -2873,3 +2873,8 @@
 - Source files: 2026-12-24_user-links-adhoc-13.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2021-11-01_un-modelo-gen-rico-de-sociedad-basado-en-las-teor-.md]] — Un modelo genérico de sociedad basado en las teorías sociológicas integradoras (macro-micro) y técnicas de diseño de sistemas de información
+- Source files: 2026-12-24_user-links-adhoc-14.json
+- Agent: OKF Ingestion Pipeline
+
