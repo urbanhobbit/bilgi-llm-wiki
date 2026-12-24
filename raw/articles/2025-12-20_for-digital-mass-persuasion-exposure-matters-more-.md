@@ -80,3 +80,10 @@ published: '2025-12-20'
 - [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/substack-com.md|Substack Com]]
+- [[entities/ben-tappin.md|Ben M. Tappin]]
+- [[entities/jay-van-bavel.md|Jay Van Bavel]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/kitlesel-iknada-maruz-kalma-ve-ikna-edicilik.md|Kitlesel İknada Maruz Kalma ve İkna Edicilik]]
+- [[concepts/yapay-zeka-ikna-ve-siyasi-eylem.md|Yapay Zeka İkna ve Siyasi Eylem]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
