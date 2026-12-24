@@ -2853,3 +2853,8 @@
 - Source files: 2026-12-24_user-links-adhoc-9.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-24] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-16_dynamics-of-political-extremism-security-threats-c.md]] — Dynamics of political extremism: Security threats, constitutional crises, and the role of political orientation
+- Source files: 2026-12-24_user-links-adhoc-10.json
+- Agent: OKF Ingestion Pipeline
+
