@@ -65,3 +65,8 @@ published: '2026-08-21'
 ## 🔗 İlgili Bağlantılar
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/journals-sagepub-com.md|Journals Sagepub Com]]
+- [[entities/jigar-d-bhatt.md|Jigar D. Bhatt]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/rct-kalkinmada-deneysel-mudahale-ve-degerlendirme-riski.md|RCT Kalkınmada Deneysel Müdahale ve Değerlendirme Riski]]
+- [[concepts/nedensellik-tahmin-ve-aciklama-ayrimi.md|Nedensellik, Tahmin ve Açıklama Ayrımı]]
