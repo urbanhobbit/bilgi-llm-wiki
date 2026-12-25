@@ -2878,3 +2878,8 @@
 - Source files: 2026-12-24_user-links-adhoc-14.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-24_authoritarian-storytelling-in-the-liberal-sphere-r.md]] — Authoritarian storytelling in the liberal sphere: Reassessing the mechanisms of illiberal narrative persuasion
+- Source files: 2026-12-24_user-links-adhoc-15.json
+- Agent: OKF Ingestion Pipeline
+
