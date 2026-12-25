@@ -2903,3 +2903,8 @@
 - Source files: 2026-12-25_user-links-adhoc-19.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-23_modeling-trends-in-aggregate-public-opinion-using-.md]] — Modeling Trends in Aggregate Public Opinion Using Multiple Survey Sources: An Overview of Approaches, Assumptions, and Tradeoffs
+- Source files: 2026-12-25_user-links-adhoc-20.json
+- Agent: OKF Ingestion Pipeline
+
