@@ -2888,3 +2888,8 @@
 - Source files: 2026-12-25_user-links-adhoc-16.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-18_echoes-of-conflict-eu-polarization-salience-and-eu.md]] — Echoes of conflict: EU polarization, salience and eurosceptic voting in European elections
+- Source files: 2026-12-25_user-links-adhoc-17.json
+- Agent: OKF Ingestion Pipeline
+
