@@ -839,4 +839,5 @@
 - [[raw/articles/2026-12-16_ai-makes-persuasion-easier-researchers-must-acknow.md|AI makes persuasion easier. Researchers must acknowledge and confront the risks]]
 - [[raw/articles/2021-11-01_un-modelo-gen-rico-de-sociedad-basado-en-las-teor-.md|Un modelo genérico de sociedad basado en las teorías sociológicas integradoras (macro-micro) y técnicas de diseño de sistemas de información]]
 - [[raw/articles/2026-12-24_authoritarian-storytelling-in-the-liberal-sphere-r.md|Authoritarian storytelling in the liberal sphere: Reassessing the mechanisms of illiberal narrative persuasion]]
+- [[raw/articles/2026-12-03_judicial-polarization-in-parliamentary-democracies.md|Judicial polarization in parliamentary democracies: Evidence from the Spanish constitutional tribunal]]
 

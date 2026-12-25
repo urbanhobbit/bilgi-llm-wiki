@@ -2883,3 +2883,8 @@
 - Source files: 2026-12-24_user-links-adhoc-15.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-03_judicial-polarization-in-parliamentary-democracies.md]] — Judicial polarization in parliamentary democracies: Evidence from the Spanish constitutional tribunal
+- Source files: 2026-12-25_user-links-adhoc-16.json
+- Agent: OKF Ingestion Pipeline
+
