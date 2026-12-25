@@ -2898,3 +2898,8 @@
 - Source files: 2026-12-25_user-links-adhoc-18.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-08-21_when-randomistas-rule-the-field-randomized-experim.md]] — When randomistas rule the field: Randomized experiments, entanglement, and funding for the poor
+- Source files: 2026-12-25_user-links-adhoc-19.json
+- Agent: OKF Ingestion Pipeline
+

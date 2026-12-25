@@ -842,4 +842,5 @@
 - [[raw/articles/2026-12-03_judicial-polarization-in-parliamentary-democracies.md|Judicial polarization in parliamentary democracies: Evidence from the Spanish constitutional tribunal]]
 - [[raw/articles/2026-12-18_echoes-of-conflict-eu-polarization-salience-and-eu.md|Echoes of conflict: EU polarization, salience and eurosceptic voting in European elections]]
 - [[raw/articles/2026-12-18_causality-prediction-and-explanation-in-social-sci.md|Causality, Prediction, and Explanation in Social Science]]
+- [[raw/articles/2026-08-21_when-randomistas-rule-the-field-randomized-experim.md|When randomistas rule the field: Randomized experiments, entanglement, and funding for the poor]]
 
