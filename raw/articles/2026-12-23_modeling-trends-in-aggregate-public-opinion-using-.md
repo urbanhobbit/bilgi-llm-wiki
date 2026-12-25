@@ -78,3 +78,9 @@ published: '2026-12-23'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/gizil-kamuoyu-egilimi-modelleri-coklu-anket-kaynaklari.md|Gizil Kamuoyu Eğilimi Modelleri (Çoklu Anket Kaynakları)]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/piotr-koc.md|Piotr Koc]]
+- [[entities/marta-kolczynska.md|Marta Kołczyńska]]
