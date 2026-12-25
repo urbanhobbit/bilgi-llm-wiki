@@ -81,3 +81,8 @@ published: '2026-12-18'
 - [[concepts/platform-seffaflik.md|platform-seffaflik]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/ab-siyasallasmasi-kutuplasma-ve-salience.md|AB Siyasallaşması: Kutuplaşma mı Salience mi?]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/rosa-m-navarrete.md|Rosa M. Navarrete]]
+- [[entities/alexander-hartland.md|Alexander Hartland]]
