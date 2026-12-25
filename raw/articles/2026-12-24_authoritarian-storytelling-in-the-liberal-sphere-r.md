@@ -80,3 +80,10 @@ published: '2026-12-24'
 - [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/onlinelibrary-wiley-com.md|Onlinelibrary Wiley Com]]
+- [[entities/tetsuro-kobayashi.md|Tetsuro Kobayashi]]
+- [[entities/lungta-seki.md|Lungta Seki]]
+- [[entities/koc-university.md|Koç Üniversitesi]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/otoriter-anlati-iknasi-ve-transportasyon-paradoksu.md|Otoriter Anlatı İknası ve Transportasyon Paradoksu]]
+- [[concepts/anlati-egemenligi.md|Anlatı Egemenliği]]
