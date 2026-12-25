@@ -2893,3 +2893,8 @@
 - Source files: 2026-12-25_user-links-adhoc-17.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-25] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-18_causality-prediction-and-explanation-in-social-sci.md]] — Causality, Prediction, and Explanation in Social Science
+- Source files: 2026-12-25_user-links-adhoc-18.json
+- Agent: OKF Ingestion Pipeline
+
