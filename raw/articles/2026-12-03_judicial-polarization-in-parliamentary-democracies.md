@@ -80,3 +80,10 @@ published: '2026-12-03'
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/platform-seffaflik.md|platform-seffaflik]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/yargi-kutuplasmasi-ve-partizan-priming.md|Yargı Kutuplaşması ve Partizan Priming]]
+- [[concepts/ideolojik-kutuplasma.md|İdeolojik Kutuplaşma]]
+- [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
+
+### 🏛 İlgili Kurum/Kişiler (ek)
+- [[entities/arthur-dyevre.md|Arthur Dyevre]]
+- [[entities/andreu-rodilla-lazaro.md|Andreu Rodilla Lázaro]]
