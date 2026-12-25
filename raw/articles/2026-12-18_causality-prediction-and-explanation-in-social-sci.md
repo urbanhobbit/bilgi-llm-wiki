@@ -78,3 +78,10 @@ published: '2026-12-18'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/chiara-binelli.md|Chiara Binelli]]
+- [[entities/matthew-loveless.md|Matthew Loveless]]
+
+### 🧠 İlgili Kavramlar (ek)
+- [[concepts/nedensellik-tahmin-ve-aciklama-ayrimi.md|Nedensellik, Tahmin ve Açıklama Ayrımı]]
+- [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
+- [[concepts/arastirma-seffafligi-ve-acik-bilim.md|Araştırma Şeffaflığı ve Açık Bilim]]
