@@ -80,6 +80,10 @@ published: '2026-12-22'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/nitel-ag-yaklasimi-qna-ve-iliskisel-kodlama.md|Nitel Ağ Yaklaşımı (QNA) ve İlişkisel Kodlama]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/ivonne-lipsch-wijnen.md|Ivonne Lipsch-Wijnen]]
+- [[entities/szilvia-zorgo.md|Szilvia Zörgő]]
+- [[entities/gjalt-jorn-peters.md|Gjalt-Jorn Peters]]

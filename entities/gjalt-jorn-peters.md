@@ -1,0 +1,20 @@
+---
+type: entity
+title: "Gjalt-Jorn Peters"
+description: "Open Universiteit; ROCK geliştiricisi, nitel kodlama araçları, davranış değişimi ve QNA."
+tags:
+- akademisyen
+- open-universiteit
+- rock
+timestamp: '2026-12-26T04:55:00Z'
+created: 2026-12-26
+updated: 2026-12-26
+sources:
+- raw/articles/2026-12-22_the-qualitative-network-approach-a-methodological-.md
+confidence: medium
+---
+# Gjalt-Jorn Peters
+
+## Bu wiki'de
+
+- [[raw/articles/2026-12-22_the-qualitative-network-approach-a-methodological-.md|The Qualitative Network Approach (2026)]]
