@@ -67,9 +67,9 @@ published: '2026-12-21'
 **Türkiye verisi yok; Türkiye yalnız tek bir ACI olay alıntısında geçiyor** (Moskova'daki International Media Projects yarışmasına Mısır, Türkiye ve Vietnam'dan katılımcılar; 19-20 May 2026) — makalede Türkiye'ye özgü analiz, vaka ya da veri bulunmuyor.
 **Türkiye için değeri:**
 - **Çerçeve uygulanabilirliği:** Türkiye'de demokratik erozyonu anlatan literatür ağırlıklı olarak iktidar partisi/erdoğan merkezli; AAN çerçevesi (a) **yurt dışı otoriter aktörlerle kurumsal medya ve etkinlik ağları**, (b) **yerel müteahhit/medya/dinî cemaat ağları**, (c) **vali–kaymakam–yerel ileri gelenler üzerinden ölçekler arası aracılık** gibi kümelere bakmayı öneriyor. Türkiye'deki **kayyum** uygulamaları ve belediye/yargı atamaları, Tablo 1'deki 'demokrasi / iktidarla uyumlu' hücresine (yargı ve yönetim ele geçirme) doğrudan örnek olarak yazılabilir.
-- **Veri:** ACI'nin (Action for Democracy, 2026) Türkiye'ye ait olayları ayrı çekilip 'öçekler arası ağ' kodlaması yapılabilir; ancak ACI'nin kodlama güvenilirliği makalede raporlanmıyor — kullanmadan önce veri setinin kod kitabı okunmalı.
+- **Veri:** ACI'nin (Action for Democracy, 2026) Türkiye'ye ait olayları ayrı çekilip 'ölçekler arası ağ' kodlaması yapılabilir; ancak ACI'nin kodlama güvenilirliği makalede raporlanmıyor — kullanmadan önce veri setinin kod kitabı okunmalı.
 - **Uyarı:** Makale **kavramsal** ve **hakemli değil**; H2 (aracılık) ve H4 (merkezîleşme) yazarların kendi verileriyle desteklenmiyor. Türkiye'de 'aracılık' (vali, yerel aktör, iş adamı) merkezî bir mekanizma olduğundan bu boşluk doğrudan **yeni veri toplama** için fırsat: TÜBİTAK/AB projesi için AAN kodlama şeması (yapısal konum, işlevsel rol, bağ gücü, kaynak) önerisi teslim edilebilir.
-- **Dil ve kavram:** Yerel literatürde 'otoriter aktör ağları' yerine 'iktidar ağları', 'kayırmacılık', 'yerel yönetim ağı' gibi terimler kullanıldığından kavramsal eşleme yapılmalı; 'illiberal' ile 'otoriter' ayrımı (yazarların kapsam/yoğunluk tanımı) Türkiye tartışmalarında (rekabetçi otoriterlik, elektöral otoriterlik) yeniden tanımlanmalı.
+- **Dil ve kavram:** Yerel literatürde 'otoriter aktör ağları' yerine 'iktidar ağları', 'kayırmacılık', 'yerel yönetim ağı' gibi terimler kullanıldığından kavramsal eşleme yapılmalı; 'illiberal' ile 'otoriter' ayrımı (yazarların kapsam/yoğunluk tanımı) Türkiye tartışmalarında (rekabetçi otoriterlik, elektoral otoriterlik) yeniden tanımlanmalı.
 
 ## 🏷 Retorik Roller
 
@@ -81,6 +81,11 @@ published: '2026-12-21'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]
+- [[concepts/otoriter-aktor-aglari-ve-cok-olceklilik.md|Otoriter Aktör Ağları (AAN) ve Çok Ölçeklilik]]
 - [[concepts/protesto-ve-toplumsal-hareketler.md|Protesto ve Toplumsal Hareketler]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/marianne-kneuer.md|Marianne Kneuer]]
+- [[entities/erik-vollmann.md|Erik Vollmann]]
+- [[entities/izza-malik.md|Izza Malik]]
+- [[entities/rachel-beatty-riedl.md|Rachel Beatty Riedl]]
