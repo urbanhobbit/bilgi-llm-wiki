@@ -2908,3 +2908,8 @@
 - Source files: 2026-12-25_user-links-adhoc-20.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_authoritarian-actor-networks-and-their-impact-on-d.md]] — Authoritarian Actor Networks and their Impact on Democracies and Autocracies: An Analytical Framework
+- Source files: 2026-12-26_user-links-adhoc-21.json
+- Agent: OKF Ingestion Pipeline
+

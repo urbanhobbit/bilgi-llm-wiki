@@ -844,4 +844,5 @@
 - [[raw/articles/2026-12-18_causality-prediction-and-explanation-in-social-sci.md|Causality, Prediction, and Explanation in Social Science]]
 - [[raw/articles/2026-08-21_when-randomistas-rule-the-field-randomized-experim.md|When randomistas rule the field: Randomized experiments, entanglement, and funding for the poor]]
 - [[raw/articles/2026-12-23_modeling-trends-in-aggregate-public-opinion-using-.md|Modeling Trends in Aggregate Public Opinion Using Multiple Survey Sources: An Overview of Approaches, Assumptions, and Tradeoffs]]
+- [[raw/articles/2026-12-21_authoritarian-actor-networks-and-their-impact-on-d.md|Authoritarian Actor Networks and their Impact on Democracies and Autocracies: An Analytical Framework]]
 
