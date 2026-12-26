@@ -2923,3 +2923,8 @@
 - Source files: 2026-12-26_user-links-adhoc-23.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-22_pushed-or-popular-explaining-far-right-partisan-ex.md]] — Pushed or Popular? Explaining Far-right Partisan Exposure Advantages in Algorithmic Social Media Feeds
+- Source files: 2026-12-26_user-links-adhoc-24.json
+- Agent: OKF Ingestion Pipeline
+
