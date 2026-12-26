@@ -851,4 +851,5 @@
 - [[raw/articles/2026-12-19_unpacking-the-black-box-an-information-theoretic-r.md|Unpacking the black box: an information-theoretic recovering of voting mobility and voter profiles in the 2026 Spanish general election]]
 - [[raw/articles/2026-12-22_pushed-or-popular-explaining-far-right-partisan-ex.md|Pushed or Popular? Explaining Far-right Partisan Exposure Advantages in Algorithmic Social Media Feeds]]
 - [[raw/articles/2027-08-03_factionalized-voters-in-latin-america-polarization.md|Factionalized Voters in Latin America: Polarization in Changing Party Systems]]
+- [[raw/articles/2026-12-24_llm-generated-arguments-as-information-disorder.md|LLM-Generated Arguments as Information Disorder]]
 

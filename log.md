@@ -2941,3 +2941,8 @@
 - Source files: 2026-12-26_user-links-adhoc-25.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-24_llm-generated-arguments-as-information-disorder.md]] — LLM-Generated Arguments as Information Disorder
+- Source files: 2026-12-26_user-links-adhoc-26.json
+- Agent: OKF Ingestion Pipeline
+
