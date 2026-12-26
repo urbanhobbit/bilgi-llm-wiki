@@ -84,5 +84,11 @@ published: '2026-12-19'
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/oy-gecis-matrisi-ve-anket-kalibrasyonu.md|Oy Geçiş Matrisi ve Anket Kalibrasyonu (KL ve GCE)]]
+- [[concepts/secim-tahminleme-modelleri.md|Seçim Tahminleme Modelleri]]
+- [[concepts/gizil-kamuoyu-egilimi-modelleri-coklu-anket-kaynaklari.md|Gizil Kamuoyu Eğilimi Modelleri]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/esteban-fernandez-vazquez.md|Esteban Fernández-Vázquez]]
+- [[entities/cis-centro-de-investigaciones-sociologicas.md|CIS — Centro de Investigaciones Sociológicas]]
