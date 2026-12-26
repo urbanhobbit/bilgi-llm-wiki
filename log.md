@@ -2913,3 +2913,8 @@
 - Source files: 2026-12-26_user-links-adhoc-21.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-22_the-qualitative-network-approach-a-methodological-.md]] — The Qualitative Network Approach: A Methodological Framework and Tutorial for Relational Coding
+- Source files: 2026-12-26_user-links-adhoc-22.json
+- Agent: OKF Ingestion Pipeline
+
