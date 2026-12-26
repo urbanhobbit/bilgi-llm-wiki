@@ -68,6 +68,10 @@ published: '2027-08-03'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/cephelesmis-secmen-ve-degisken-parti-sistemleri.md|Cepheleşmiş Seçmen (Factionalized Voters) ve Değişken Parti Sistemleri]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
 ### 🏛 İlgili Kurum/Kişiler
-- [[entities/academic-oup-com.md|Academic Oup Com]]
+- [[entities/academic-oup-com.md|Oxford Academic (OUP)]]
+- [[entities/ezequiel-a-gonzalez-ocantos.md|Ezequiel A. Gonzalez-Ocantos]]
+- [[entities/carlos-melendez.md|Carlos Meléndez]]

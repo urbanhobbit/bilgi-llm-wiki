@@ -17,4 +17,4 @@ confidence: medium
 
 ## Bu wiki'de
 
-- [[raw/articles/2027_factionalized-voters-in-latin-america-polarization-in-c.md|Factionalized Voters in Latin America (OUP, 2027)]]
+- [[raw/articles/2027-08-03_factionalized-voters-in-latin-america-polarization.md|Factionalized Voters in Latin America (OUP, 2027)]]
