@@ -75,5 +75,13 @@ published: '2026-12-22'
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/algoritmik-amplifikasyon-ve-partizan-maruziyet-yanliligi.md|Algoritmik Amplifikasyon ve Partizan Maruziyet Yanlılığı]]
+- [[concepts/platform-seffaflik.md|Platform Şeffaflık]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zeka Etki Operasyonları]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/osf-io.md|Osf Io]]
+- [[entities/jasper-tjaden.md|Jasper Tjaden]]
+- [[entities/matthias-revers.md|Matthias Revers]]
+- [[entities/ulrich-kohler.md|Ulrich Kohler]]
+- [[entities/potsdam-social-media-monitor.md|Potsdam Social Media Monitor]]
