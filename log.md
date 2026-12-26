@@ -2918,3 +2918,8 @@
 - Source files: 2026-12-26_user-links-adhoc-22.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-19_unpacking-the-black-box-an-information-theoretic-r.md]] — Unpacking the black box: an information-theoretic recovering of voting mobility and voter profiles in the 2026 Spanish general election
+- Source files: 2026-12-26_user-links-adhoc-23.json
+- Agent: OKF Ingestion Pipeline
+

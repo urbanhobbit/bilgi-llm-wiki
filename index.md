@@ -846,4 +846,5 @@
 - [[raw/articles/2026-12-23_modeling-trends-in-aggregate-public-opinion-using-.md|Modeling Trends in Aggregate Public Opinion Using Multiple Survey Sources: An Overview of Approaches, Assumptions, and Tradeoffs]]
 - [[raw/articles/2026-12-21_authoritarian-actor-networks-and-their-impact-on-d.md|Authoritarian Actor Networks and their Impact on Democracies and Autocracies: An Analytical Framework]]
 - [[raw/articles/2026-12-22_the-qualitative-network-approach-a-methodological-.md|The Qualitative Network Approach: A Methodological Framework and Tutorial for Relational Coding]]
+- [[raw/articles/2026-12-19_unpacking-the-black-box-an-information-theoretic-r.md|Unpacking the black box: an information-theoretic recovering of voting mobility and voter profiles in the 2026 Spanish general election]]
 
