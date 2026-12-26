@@ -1,3 +1,11 @@
+## [2026-12-26] weekly | KURATOR + AKADEMİK ÖZEL Haftalık Bülten — Hafta 52/2026 (ikinci sayı)
+- KURATOR: [[raw/articles/2026-12-26_cocuk_dijital_kurator_bulteni.md]] — 9,495+ kelime; havuz 59 kayıt (0 doğrudan KURATOR), 22–26 Aralık dilimi; 22 adreslik Scrapling testi → 12 açık / 10 engelli-erişilemez (~%50)
+- AKADEMİK: [[raw/articles/2026-12-26_akademik_ozel.md]] — 11,949 kelime; 59 tekil kayıt (9 ana makale + 50 kısa kayıt, 59 kaynakça girişi)
+- Kaynak: Bulten_Havuzu/cocuk_dijital/2026-12-26_cocuk_dijital.md + Bulten_Havuzu/2026-12-26_akademik_ozel.md
+- KURATOR omurgası (birincil okuma): Karar 23 Ara (Göktaş 22 Ara paylaşımı, 5651 Ek 4, 15–17 rejimi), stockholmcf.org 23 Ara (İFÖD davası, yetişkin doğrulaması, 1 saat/10M, yerel temsilci/100k), en.haberler 22 Ara, Türkiye Today 23 Ara, MadeForMums 22 Ara (Burnham), netchoice.org 17 Ara (HB 4591), malaysianwireless + apa.az 25 Ara (MLAV), daryo.uz 25 Ara (Özbekistan), akipress 25 Ara (Moğolistan, abonelik duvarı), newscientist 24 Ara (IRL Trial), Forbes/Yahoo 26 Ara (2027 dalgası)
+- Erişilemeyenler: shiftdelete 403, internethaber 403, thehill 403/240 kr, scdailygazette 403, cambridge ×3 429, bbc tahmini URL 404; akademik katman SAGE/T&F/Wiley/OUP 403, Elsevier doi 200/11 kr, OSF 200/3 kr
+- Tez: "takvim haftası" — 2027'nin ilk beş ayı yaş kapılarının kapanışı (1 Ocak Malezya/California/Alabama/Yunanistan, 25 Ocak NY, 18 Mart Brezilya, 31 Mart Türkiye+Malezya, 6 Mayıs Utah, 7 Mayıs Ofcom listesi, 26 Mayıs BK); kanıt takvimi ters sırada (IRL Trial ~Mart 2027, Wellcome 10 proje 2028)
+
 ## [2026-12-21] weekly | KURATOR Haftalık Bülten — Hafta 52/2026
 - Raw: [[raw/articles/2026-12-21_cocuk_dijital_kurator_bulteni.md]] — 7,650 kelime; havuz 16 kayıt (0 doğrudan KURATOR), 7 doğrulanmış haber olayı (AB TikTok cezası, Hindistan NCPCR, Japonya paneli, eSafety altı ay, 2026/15 genelge, Avrupa turu, Guardian deepfake)
 - Source: Bulten_Havuzu/cocuk_dijital/2026-12-21_cocuk_dijital.md
