@@ -2936,3 +2936,8 @@
 - Source files: 2026-12-26_user-links-adhoc-24.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-26] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2027-08-03_factionalized-voters-in-latin-america-polarization.md]] — Factionalized Voters in Latin America: Polarization in Changing Party Systems
+- Source files: 2026-12-26_user-links-adhoc-25.json
+- Agent: OKF Ingestion Pipeline
+
