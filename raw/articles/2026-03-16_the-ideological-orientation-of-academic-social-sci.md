@@ -80,5 +80,8 @@ published: '2026-03-16'
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/sosyal-bilimde-ideolojik-yonelim-llm-ile-kodlama.md|Sosyal Bilimde İdeolojik Yönelim ve LLM ile Kodlama (1960–2024)]]
+- [[concepts/llm-zero-shot-siniflandirma-guvenilirligi.md|LLM Zero-Shot Sınıflandırma Güvenilirliği]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/springer.md|Springer]]
+- [[entities/james-manzi.md|James Manzi]]
