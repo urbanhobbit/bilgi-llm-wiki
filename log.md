@@ -2962,3 +2962,8 @@
 - Source files: 2026-12-27_user-links-adhoc-28.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2020-08_el-uso-de-big-data-en-las-campa-as-electorales.md]] — El uso de big data en las campañas electorales
+- Source files: 2026-12-27_user-links-adhoc-29.json
+- Agent: OKF Ingestion Pipeline
+
