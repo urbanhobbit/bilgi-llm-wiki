@@ -68,6 +68,11 @@ published: 2020-08
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/buyuk-veri-ve-secim-kampanyalari-cambridge-analytica.md|Büyük Veri ve Seçim Kampanyaları: Cambridge Analytica Anlatısı]]
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/cambridge-analytica.md|Cambridge Analytica]]
+- [[entities/diego-barajas-fernandez.md|Diego Barajas Fernández]]
+- [[entities/sociologia-divertida.md|Sociología Divertida]]

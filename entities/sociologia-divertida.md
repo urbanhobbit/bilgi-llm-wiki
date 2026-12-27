@@ -21,3 +21,4 @@ confidence: low
 ## Bu wiki'de
 
 - [[raw/articles/2021-11-01_un-modelo-gen-rico-de-sociedad-basado-en-las-teor-.md|Un modelo genérico de sociedad (2021)]]
+- [[raw/articles/2020-08_el-uso-de-big-data-en-las-campanas-electorales.md|El uso de big data en las campañas electorales (2020)]]
