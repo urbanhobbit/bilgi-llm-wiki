@@ -856,4 +856,5 @@
 - [[raw/articles/2026-12-11_political-effects-of-social-media.md|Political Effects of Social Media]]
 - [[raw/articles/2020-08_el-uso-de-big-data-en-las-campanas-electorales.md|El uso de big data en las campañas electorales]]
 - [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md|Affective Polarization in Multiparty Systems? Comparing Affective Polarization Towards Voters and Parties in Norway and the United States]]
+- [[raw/articles/2026-07-31_we-gave-a-village-personal-ai-agents-here-s-what-h.md|We Gave a Village Personal AI Agents. Here's What Happened]]
 

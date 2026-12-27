@@ -2972,3 +2972,8 @@
 - Source files: 2026-12-27_user-links-adhoc-30.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-07-31_we-gave-a-village-personal-ai-agents-here-s-what-h.md]] — We Gave a Village Personal AI Agents. Here's What Happened
+- Source files: 2026-12-27_user-links-adhoc-31.json
+- Agent: OKF Ingestion Pipeline
+
