@@ -1,7 +1,7 @@
 ---
 type: entity
 title: "Cosmos Institute"
-description: ""Academy for Philosopher-Builders"; AI'yı insan gelişimi için kullanan araştırmacı/teknoloji ağı; Oxford, Aspen Institute, Liberty Fund ile seminerler."
+description: "Academy for Philosopher-Builders; AI'yi insan gelişimi için kullanan araştırmacı/teknoloji ağı; Oxford, Aspen Institute, Liberty Fund ile seminerler."
 tags:
 - kurum
 - dusunce-kurulusu
