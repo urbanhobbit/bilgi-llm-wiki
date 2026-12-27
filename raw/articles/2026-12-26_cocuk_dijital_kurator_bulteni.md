@@ -388,3 +388,32 @@ Buna karşın **ölçüm** tarafı boş. Bu hafta kamuya açıklanan sayılar T�
 - **Yaş tahmini (age estimation) vs yaş doğrulama (age verification):** İlki davranış/sinyalden çıkarım (ör. kullanım saatine göre), ikincisi belge veya belirteç temelli teyit. Güney Carolina HB 4591 ilkini kullanıyor; Türkiye ve Malezya ikincisini.
 - **KOSA:** ABD'de çocukların çevrimiçi güvenliğine dair federal yasa teklifi; bu hafta The Hill'e göre yeniden tıkandı (başlık düzeyinde).
 - **Amplifikasyon / yanlılık (bias):** Algoritmanın parti etiketi ne olursa olsun yüksek etkileşimli içeriği öne çıkarması (amplifikasyon) ile arz, talep ve davranış kontrol edildikten sonra kalan parti etkisi (yanlılık) arasındaki fark (Tjaden vd., 2026).
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/cocuk-veri-gizliligi.md|Çocuk Veri Gizliliği]]
+- [[concepts/ekran-suresi.md|Ekran Süresi]]
+- [[concepts/negative-partisanship.md|Negatif Partizanlik]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+- [[concepts/platform-seffaflik.md|platform-seffaflik]]
+- [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+- [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
+- [[concepts/tavsan-deligi-etkisi.md|Tavşan Deliği Etkisi (Rabbit Hole Effect)]]
+- [[concepts/yas-dogrulama.md|Yaş Doğrulama Teknolojileri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/arxiv-org.md|arXiv]]
+- [[entities/ben-tappin.md|Ben M. Tappin]]
+- [[entities/electoral-studies.md|Electoral Studies]]
+- [[entities/encarnacion-hidalgo-tenorio.md|Encarnación Hidalgo-Tenorio]]
+- [[entities/enes-altuncu.md|Enes Altuncu]]
+- [[entities/jasper-tjaden.md|Jasper Tjaden]]
+- [[entities/matthias-revers.md|Matthias Revers]]
+- [[entities/ofcom.md|Ofcom]]
+- [[entities/potsdam-social-media-monitor.md|Potsdam Social Media Monitor]]
+- [[entities/substack-com.md|Substack]]
+- [[entities/ulrich-kohler.md|Ulrich Kohler]]
+- [[entities/www-mollyrosefoundation-org.md|Molly Rose Foundation]]
+- [[entities/youtube.md|YouTube]]
+- [[entities/ze-wang.md|Ze Wang]]
