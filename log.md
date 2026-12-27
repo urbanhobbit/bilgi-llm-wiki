@@ -2957,3 +2957,8 @@
 - Source files: 2026-12-27_user-links-adhoc-27.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-11_political-effects-of-social-media.md]] — Political Effects of Social Media
+- Source files: 2026-12-27_user-links-adhoc-28.json
+- Agent: OKF Ingestion Pipeline
+

@@ -853,4 +853,5 @@
 - [[raw/articles/2027-08-03_factionalized-voters-in-latin-america-polarization.md|Factionalized Voters in Latin America: Polarization in Changing Party Systems]]
 - [[raw/articles/2026-12-24_llm-generated-arguments-as-information-disorder.md|LLM-Generated Arguments as Information Disorder]]
 - [[raw/articles/2026-03-16_the-ideological-orientation-of-academic-social-sci.md|The ideological orientation of academic social science research 1960–2024]]
+- [[raw/articles/2026-12-11_political-effects-of-social-media.md|Political Effects of Social Media]]
 
