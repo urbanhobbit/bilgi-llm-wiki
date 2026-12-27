@@ -852,4 +852,5 @@
 - [[raw/articles/2026-12-22_pushed-or-popular-explaining-far-right-partisan-ex.md|Pushed or Popular? Explaining Far-right Partisan Exposure Advantages in Algorithmic Social Media Feeds]]
 - [[raw/articles/2027-08-03_factionalized-voters-in-latin-america-polarization.md|Factionalized Voters in Latin America: Polarization in Changing Party Systems]]
 - [[raw/articles/2026-12-24_llm-generated-arguments-as-information-disorder.md|LLM-Generated Arguments as Information Disorder]]
+- [[raw/articles/2026-03-16_the-ideological-orientation-of-academic-social-sci.md|The ideological orientation of academic social science research 1960–2024]]
 

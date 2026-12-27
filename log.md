@@ -2952,3 +2952,8 @@
 - Eklendi: "2026-12-26 — Yale News haberi" bölümü — tweet/haber i̇ddia tablosu (2 🟡, 2 ✅), üç kategorik yasak ve deskilling vurgusunun haberde görünmediği notu.
 - Kaynak tam metni: arXiv:2606.00043 v3 PDF (46 s.) — sayfadaki özetle karşılaştırıldı, çelişki yok.
 - Verdict: Yale News'in "a Yale study finds" ifadesi ampirik bulgu gibi, makale analitik-betimleyici (analytic and prescriptive, §5.1).
+## [2026-12-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-03-16_the-ideological-orientation-of-academic-social-sci.md]] — The ideological orientation of academic social science research 1960–2024
+- Source files: 2026-12-27_user-links-adhoc-27.json
+- Agent: OKF Ingestion Pipeline
+
