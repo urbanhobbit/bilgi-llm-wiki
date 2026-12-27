@@ -23,6 +23,7 @@ Duygusal kutuplaşma, bireylerin kendi partilerine duygusal olarak yaklaşırken
 ## Ölçüm ve Bulgular
 - **Holliday (2026):** ANES panelleriyle ölçülen yükselişin %31'i, parti etiketini değiştirenlerin devrinden (churn) kaynaklanıyor; sabit partizanların düşmanlığı ortalamadan daha yüksek.
 - **Bankert & Zingher (2026):** Güçlü partizanlik, dış-grup düşmanlığına sanıldığı kadar doğrudan dönüşmüyor; bağlantı ölçüm aracına göre zayıf ve heterojen.
+- **Knudsen (2020/2021, SPS):** ABD–Norveç karşılaştırması, ölçüte bağlı olarak farklı sonuç veriyor: **partilere** yönelik like/dislike kutuplaşması ABD'de anlamlı daha yüksek (p<,001), ama **seçmenlere** yönelik kayınvalide (in-law) ölçütünde fark anlamsız (F(1)=1,95, p>,1). Parti düzeyindeki kanıt seçmen düzeyine genellenemez. Detay: [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md]]
 - **Torcal et al. (2026):** Arjantin'de ideolojik netleşme (Milei etkisi) duygusal yoğunluğu artırdı.
 - **Taflinger & Hudde (2026):** Genç Amerikalılarda dış-grup reddi, iç-grup tercihinden daha güçlü.
 - **Improta & Mannoni (2026, Political Behavior):** Sıcaklık termometresi yerine **Bogardus temelli siyasal sosyal mesafe** ölçüyor (düşman partinin taraftarıyla arkadaş/kayın-hısım/iş arkadaşı/komşu olmaya konfor). Sekiz Avrupa ülkesi, N≈8.4–10.4 bin. **Sosyal güven en güçlü panzehir**; konfor soldan merkez-sağa yükselip zirve yapıyor, en sağda hafif düşüyor (eğrisel, tekdüze değil). **"Demokratik dışlayıcılık"**: demokrasiye güçlü önem atfedenler daha mesafeli — ve bu etki esas olarak **sol/merkez-sol**da. Yüksek eğitim ve kentlilik mesafeyi **artırıyor** ("elitist kayma"). Detay: [[raw/articles/2026-12-11_improta-mannoni-political-social-distance-europe.md]]
@@ -41,6 +42,7 @@ Duygusal kutuplaşma genelde "hangi partiye ne kadar sıcaklık duyuyorsun" (the
 Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle komşu olacağını seçme** düzeyinde de ölçülebilir; bu, ölçüyü tutumdan davranışsal tercihe yaklaştırıyor. Kayıt: [[raw/articles/2026-11-06_torcal-comellas-vranceanu-social-intolerance-from-.md|Torcal, Comellas & Vrânceanu (2026), PSRM]].
 
 ## İlgili Makaleler
+- [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md|Knudsen (2020) — Affective Polarization in Multiparty Systems? Norway vs. US]]
 - [[raw/articles/2026-11-06_torcal-comellas-vranceanu-social-intolerance-from-.md|Social Intolerance as a Product of Political Identities (5 ülke konjointi)]]
 - [[raw/articles/2026-07-24_argentina-ideological-affective-polarization.md|Ideological and Affective Polarization in Argentina]]
 - [[raw/articles/2026-07-23_partisan-hearts-polarized-minds.md|Partisan Hearts, Polarized Minds?]]
