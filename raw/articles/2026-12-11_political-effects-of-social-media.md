@@ -77,6 +77,7 @@ published: '2026-12-11'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/sosyal-medyanin-siyasi-etkileri-hesap-verebilirlik-asirilik.md|Sosyal Medyanın Siyasi Etkileri: Hesap Verebilirlik, Aşırılık ve Bağlama Bağlılık]]
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
@@ -85,3 +86,5 @@ published: '2026-12-11'
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/cepr-org.md|Cepr Org]]
+- [[entities/ruben-enikolopov.md|Ruben Enikolopov]]
+- [[entities/maria-petrova.md|Maria Petrova]]
