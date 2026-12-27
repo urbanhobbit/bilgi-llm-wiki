@@ -2967,3 +2967,8 @@
 - Source files: 2026-12-27_user-links-adhoc-29.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-27] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md]] — Affective Polarization in Multiparty Systems? Comparing Affective Polarization Towards Voters and Parties in Norway and the United States
+- Source files: 2026-12-27_user-links-adhoc-30.json
+- Agent: OKF Ingestion Pipeline
+
