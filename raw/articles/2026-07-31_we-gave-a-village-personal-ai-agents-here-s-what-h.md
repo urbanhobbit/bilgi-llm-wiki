@@ -76,4 +76,9 @@ published: '2026-07-31'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/coklu-ajan-toplumu-ve-ajan-koyu-deneyi.md|Çoklu-Ajan Toplumu ve Agent Village Deneyi]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/cosmos-institute.md|Cosmos Institute]]
+- [[entities/edge-city.md|Edge City]]
+- [[entities/timour-kosters.md|Timour Kosters]]
