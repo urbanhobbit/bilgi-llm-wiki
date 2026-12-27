@@ -2946,3 +2946,9 @@
 - Source files: 2026-12-26_user-links-adhoc-26.json
 - Agent: OKF Ingestion Pipeline
 
+
+## [2026-12-26] enrich | Fake Plastic Voters (Yale News haberi)
+- Sharer: @Yale (26 Ara 2026) → news.yale.edu/2026/12/04 (4 Ara 2026) — aynı makalenin basın ofisi tanıtımı; yeni sürüm yok (arXiv v3 2 Kas 2026, JPM online 2 Kas 2026).
+- Eklendi: "2026-12-26 — Yale News haberi" bölümü — tweet/haber i̇ddia tablosu (2 🟡, 2 ✅), üç kategorik yasak ve deskilling vurgusunun haberde görünmediği notu.
+- Kaynak tam metni: arXiv:2606.00043 v3 PDF (46 s.) — sayfadaki özetle karşılaştırıldı, çelişki yok.
+- Verdict: Yale News'in "a Yale study finds" ifadesi ampirik bulgu gibi, makale analitik-betimleyici (analytic and prescriptive, §5.1).

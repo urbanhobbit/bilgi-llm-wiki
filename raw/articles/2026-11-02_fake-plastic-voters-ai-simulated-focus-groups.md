@@ -74,6 +74,28 @@ Novelli, Argota Sánchez-Vaquerizo, Cyr, Formisano, McDougall, Sandri ve Floridi
 - 🏛 **Politika Önerisi**
 - ⚠️ **Sınırlılıklar**
 
+## 🆕 2026-12-26 — Yale News haberi (aynı çalışma) — 26 Aralık eki
+
+**Gelen bağlantı:** https://x.com/Yale/status/2136906398088802801 → `bit.ly/4jFO0Bt` → https://news.yale.edu/2026/12/04/can-ai-join-political-focus-group-yale-study-weighs-risks (Yale News, **4 Aralık 2026**, Mike Cummings, 6 dk). Bu sayfa zaten 2026-11-07'de aynı makale için açılmıştı; yeni sayfa açılmadı, bu bölüm eklendi.
+
+**Sürüm diff'i:** Yeni sürüm yok. Makalenin dergi sürümü *Journal of Political Marketing* (online **2 Kas 2026**, ss. 1-27) olarak duruyor; arXiv kaydı: `arXiv:2606.00043` — v1 28 Nis 2026, v2 13 Eki 2026, **v3 2 Kas 2026** (46 s., 792.730 B PDF); SSRN 6663559 (44 s., 28 Nis 2026'da yüklendi, 13 Eki 2026'da revize). Yale haberi yeni veri, yeni bölüm ya da yeni sayı içermiyor; makalenin tanıtımı.
+
+**Haberin içeriği:** Yale'in Digital Ethics Center çalışmasını duyuruyor; üç risk düzeyi (düşük: yalnız iç deney; orta: geri alınabilir kararlar; yüksek: ücretli medya, hedefleme), iki mod (anlam oluşturma / mesaj testi) ve üç arıza kipini (sycophancy, persona drift, azınlık görüşlerinin bastırılması) özetliyor. Novelli'den iki doğrudan alıntı: "AI-based simulations can be useful in-house for determining which messages or slogans to test but political campaigns and parties should not be using them to make important decisions on tactics and strategy without human validation" ve "AI can, in some cases, inform our political judgment, but it cannot replace it." Floridi'nin ortak yazar olduğu ve diğer yazarların listesi doğru verilmiş.
+
+### İddia tablosu (tweet + haber)
+
+| İddia | Makaledeki karşılığı | Verdict |
+|---|---|---|
+| "Can AI join the political focus group?" | Makale "katılabilir mi" sorusunu değil, "**ne zaman kullanılabilir**" sorusunu yanıtlıyor (§1); matris "admissible cases for automation" bulmuyor, "bounded, auxiliary utility before mandatory escalation" tarif ediyor | 🟡 doğru ama soruyu tersine çeviriyor |
+| "AI-simulated focus groups can help political campaigns test messages and slogans, a Yale study finds" | Mode 2 (Instrumental Decision-Support) için tam bu — varyant triyajı, slogan ön elemesi (§5.1). Ancak §5.1 açıkça "**analytic and prescriptive rather than empirically validated**"; makale kampanya üzerinde deney yapmıyor, literatür sentezinden matris kuruyor | 🟡 yönü doğru; "study finds" ampirik bulgu gibi yazmış |
+| "…but understanding voters' motivations and making high-stakes strategic decisions still require human judgment and participation" | Mode 1'de her risk düzeyinde G4 (insan) zorunlu; R2'de G2 asgari ve "simulation alone is never sufficient" (§5.1) | ✅ |
+| "Read more about the potential risks and rewards" | Makalede risk ve yarar birlikte tartışılıyor (§3-4 yararlar, §4.1-4.2 riskler ve deskilling) | ✅ |
+| Yale News: "a new study" / "published in the Journal of Political Marketing" | JPM online 2 Kas 2026 ✅; haber 4 Ara 2026, tweet 26 Ara 2026 — "new" görece | ✅ (tarih farkına dikkat) |
+| Yale News: "AI-simulated focus groups could effectively assist campaign strategists in specific, low-risk tasks" | Matris R0'da G0-G1'e izin veriyor ✅; ancak "effectively" için makale ampirik etkinlik ölçümü sunmuyor; mantık türetici | 🟡 |
+| Yazarların kategorik yasakları (rakip taban simülasyonu, katılım bastırma, dezenformasyon kalibrasyonu) | §6'da üçü de kategorik olarak kabul edilemez ilan ediliyor | ✅ (haberde geçmiyor) |
+
+**Not:** Yale News'in verdiği "de Vries-Sherif Associate Research Scientist" unvanı makalede yok (kurum kaydı; doğrulanamadı). Haber, makalenin en sert kısmını — üç kategorik yasak ve "**deskilling**" ikinci-derece riskini — başlığa taşımıyor; başlık "weighs the risks" diyerek daha nötr bir çerçeve kuruyor. Bu, üniversite basın ofisinin tipik "umut + uyarı" çerçevesi; makalenin asıl tartışmasıyla çelişmiyor.
+
 ---
 
 ## 🔗 İlgili Bağlantılar
