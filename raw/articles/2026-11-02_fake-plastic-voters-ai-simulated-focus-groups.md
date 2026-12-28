@@ -98,6 +98,14 @@ Novelli, Argota Sánchez-Vaquerizo, Cyr, Formisano, McDougall, Sandri ve Floridi
 
 ---
 
+## 🆕 2026-12-27 — İspanyolca @jorvitali tweet'i (Yale News'in yeniden paylaşımı)
+
+**Gelen bağlantı:** https://x.com/jorvitali/status/2137230982663098436 — @jorvitali (Jorge Vitali), **27 Aralık 2026 16:55 UTC**, **5 beğeni / 7 RT**; #compol etiketiyle doğrudan Yale News bağlantısı (`news.yale.edu/2026/12/04/can-ai-join-political-focus-group-yale-study-weighs-risks`). Yeni kaynak yok, aynı haber.
+
+**Çeviri farkı:** Tweet, haberi İspanyolcaya aktarırken iki ifadeyi güçlendiriyor: (a) **"Un estudio de Yale revela"** ("Yale'in bir araştırması ortaya koyuyor") — haberin kendi dili "a new study **weighs** the risks and rewards"; makale ise normatif bir çerçeve sunuyor, ampirik "reveal" değil; (b) **"pueden ayudar a las campañas políticas a 'probar mensajes y slogans'"** — makalede bunun karşılığı Mode 2 / R0-R1 altında "**bounded, auxiliary** utility" olarak sınırlandırılmış; §5.1 bunu "**analytic and prescriptive rather than empirically validated**" diye işaretliyor. Tweet'in ikinci yarısı ("…pero comprender motivaciones … aún requiere participación humana") haberle ve makaleyle uyumlu. **Kurum:** Yale Digital Ethics Center araştırması (haberin kaynağı) — "estudio de Yale" bu anlamda doğru.
+
+**Verdict:** birinci yarı 🟡 (güçlendirilmiş "revela" + "pueden ayudar"), ikinci yarı ✅. Bu, aynı haberi 26 Aralık'ta yapan İngilizce tweet'ten **daha küçük bir çeviri kayması**; ayrıntılı iddia tablosu bir üst bölümde.
+
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/sentetik-odak-gruplari.md|Sentetik Odak Grupları (AI-Simulated Focus Groups)]]

@@ -3002,3 +3002,7 @@
 - Source files: 2026-12-28_user-links-adhoc-34.json, 2026-12-28_121451_ingestion.json
 - Agent: OKF Ingestion Pipeline
 
+
+## [2026-12-27] enrich | Fake plastic voters (JPM 2026) — İspanyolca @jorvitali tweet'i
+- Sharer: @jorvitali (27 Ara 2026, 5 beğeni/7 RT, #compol) — Yale News bağlantısı; yeni kaynak yok.
+- Eklendi: "2026-12-27 — İspanyolca @jorvitali tweet'i" bölümü; "revela" ve "pueden ayudar" ifadelerinin çeviri kayması işaretlendi (🟡 / ✅).
