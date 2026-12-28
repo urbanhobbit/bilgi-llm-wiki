@@ -28,6 +28,8 @@ Popülizm, toplumu 'saf halk' ile 'yozlaşmış seçkinler' olarak ikiye bölen 
 
 - **Castro Cornejo & Monsiváis Carrillo (2026):** Meksika'da radikal sağın yokluğu — sol popülist AMLO/MORENA muhafazakâr seçmeni koalisyona katıp radikal sağa açık alanı işgal etti (yalnız özet okunabildi). Detay: [[raw/articles/2026-12-28_the-left-turn-of-conservative-voters-in-mexico-pop.md]]
 
+- **Fassin (2013):** *Resentment* (sosyolojik konumdan doğan, hedef kaydıran öfke) ile *ressentiment* (tarihsel zulümden doğan tanınma talebi) ayrımı — aşırı sağ seçmenini anlamak için kavramsal araç. Detay: [[concepts/ressentiment-ve-resentment-ahlaki-duygular.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|Harff et al. (IJPOR 2026) — Popülist mesajlar ve kolektif eylem niyetleri (Yunanistan, 3 dalga)]]
 - [[raw/articles/2026-07-23_ideas-or-strategy-populist-incumbents.md|Ideas or Strategy?]]

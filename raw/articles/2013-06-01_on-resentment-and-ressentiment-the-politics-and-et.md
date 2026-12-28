@@ -82,6 +82,10 @@ published: '2013-06-01'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/ressentiment-ve-resentment-ahlaki-duygular.md|Ressentiment ve Resentment: Ahlaki Duyguların Siyaseti]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/didier-fassin.md|Didier Fassin]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populizm.md|Popülizm]]
 - [[concepts/sosyal-medya-genclik.md|Sosyal Medya ve Gençlik]]
