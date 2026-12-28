@@ -41,7 +41,17 @@ Duygusal kutuplaşma genelde "hangi partiye ne kadar sıcaklık duyuyorsun" (the
 
 Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle komşu olacağını seçme** düzeyinde de ölçülebilir; bu, ölçüyü tutumdan davranışsal tercihe yaklaştırıyor. Kayıt: [[raw/articles/2026-11-06_torcal-comellas-vranceanu-social-intolerance-from-.md|Torcal, Comellas & Vrânceanu (2026), PSRM]].
 
+## Iyengar & Wagner (2025): kavramsallaştırma (El kitabı böl. 2)
+
+- **Tanım:** iç-grup olumlu duygusu ile dış-grup hoşnutsuzluğu arasındaki **fark**; iki bileşen (iç-grup kayırmacılığı + dış-grup düşmanlığı). Çekirdek duygu, ideoloji değil.
+- **Çok partili sistemler:** "in-party" birden çok parti olabilir (ideolojik blok, koalisyon kimliği); **pozitif partizan kimlik AMP için zorunlu değil** (Wagner 2021). "Out-party" de birden çok: en sevilmeyen parti mi, ortalaması mı? Öneri her dış-partiyi ayrı ölçmek. Avrupa'da özel hedef **radikal sağ**; partinin seçim gücü kavramsal olarak önemli.
+- **Nesneler:** yatay (vatandaş–vatandaş), dikey (parti seçkini), lider; VAP/PAP/LAP. AMP'nin özgün katkısı partizanları **toplumsal gruplar** olarak görmesi.
+- **Ayrımlar:** politik mezhepçilik (moralization farkı), kötücül kutuplaşma (yüksek sosyal sıralanma), partizan önyargı (AMP'nin **sonucu**), negatif partizanlık (sosyal kimlik vs duygu), ideolojik kutuplaşma (kavramsal olarak ayrı, ampirik olarak ilişkili; AMP ideolojik kutuplaşma azalırken bile artabilir).
+- **AMP neyi gerektirmez:** akıl-dışı inanç; siyasi tartışma yoğunluğu veya ayrımcılık düzeyi (bunlar sonuç).
+- **Açık sorular:** partizan kimliklerin rolü; dikey–yatay ilişki; AMP'nin ne zaman başka grup temelli kimliklerle yer değiştirdiği (Brexit, Katalonya, COVID).
+
 ## İlgili Makaleler
+- [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Iyengar & Wagner (2025) — Conceptualizing affective polarization (Handbook ch. 2)]]
 - [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md|Knudsen (2020) — Affective Polarization in Multiparty Systems? Norway vs. US]]
 - [[raw/articles/2026-11-06_torcal-comellas-vranceanu-social-intolerance-from-.md|Social Intolerance as a Product of Political Identities (5 ülke konjointi)]]
 - [[raw/articles/2026-07-24_argentina-ideological-affective-polarization.md|Ideological and Affective Polarization in Argentina]]

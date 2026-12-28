@@ -86,3 +86,7 @@ published: '2025-07-08'
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/onvargi-ve-stereotipler.md|Önyargı ve Stereotipler]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/shanto-iyengar.md|Shanto Iyengar]]
+- [[entities/markus-wagner.md|Markus Wagner]]
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization]]
