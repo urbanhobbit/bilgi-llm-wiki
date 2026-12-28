@@ -862,4 +862,5 @@
 - [[raw/articles/2025-07-08_measuring-affective-polarization.md|Measuring affective polarization]]
 - [[raw/articles/2025-07-08_affective-polarization-democratic-norms-and-suppor.md|Affective polarization, democratic norms, and support for elite transgression]]
 - [[raw/articles/2026-12-09_political-distrust-beyond-politics-perceptions-of-.md|Political distrust beyond politics: perceptions of representation and conspiracy theory beliefs about science]]
+- [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Conceptualizing affective polarization]]
 

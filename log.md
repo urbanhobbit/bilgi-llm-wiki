@@ -3006,3 +3006,8 @@
 ## [2026-12-27] enrich | Fake plastic voters (JPM 2026) — İspanyolca @jorvitali tweet'i
 - Sharer: @jorvitali (27 Ara 2026, 5 beğeni/7 RT, #compol) — Yale News bağlantısı; yeni kaynak yok.
 - Eklendi: "2026-12-27 — İspanyolca @jorvitali tweet'i" bölümü; "revela" ve "pueden ayudar" ifadelerinin çeviri kayması işaretlendi (🟡 / ✅).
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md]] — Conceptualizing affective polarization
+- Source files: 2026-12-28_user-links-adhoc-35.json
+- Agent: OKF Ingestion Pipeline
+
