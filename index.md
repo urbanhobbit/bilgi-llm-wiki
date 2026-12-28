@@ -860,4 +860,6 @@
 - [[raw/articles/2020-08_el-uso-de-big-data-en-las-campa-as-electorales.md|El uso de big data en las campañas electorales]]
 - [[raw/articles/2025-07-08_partisanship-and-affective-polarization.md|Partisanship and affective polarization]]
 - [[raw/articles/2025-07-08_measuring-affective-polarization.md|Measuring affective polarization]]
+- [[raw/articles/2025-07-08_affective-polarization-democratic-norms-and-suppor.md|Affective polarization, democratic norms, and support for elite transgression]]
+- [[raw/articles/2026-12-09_political-distrust-beyond-politics-perceptions-of-.md|Political distrust beyond politics: perceptions of representation and conspiracy theory beliefs about science]]
 

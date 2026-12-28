@@ -2996,3 +2996,9 @@
 - Source files: 2026-12-28_user-links-adhoc-33.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-democratic-norms-and-suppor.md]] — Affective polarization, democratic norms, and support for elite transgression
+- Raw: [[raw/articles/2026-12-09_political-distrust-beyond-politics-perceptions-of-.md]] — Political distrust beyond politics: perceptions of representation and conspiracy theory beliefs about science
+- Source files: 2026-12-28_user-links-adhoc-34.json, 2026-12-28_121451_ingestion.json
+- Agent: OKF Ingestion Pipeline
+
