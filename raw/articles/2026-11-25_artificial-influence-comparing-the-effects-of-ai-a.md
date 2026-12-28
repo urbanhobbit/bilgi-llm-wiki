@@ -73,5 +73,10 @@ published: '2026-11-25'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/ai-kaynak-isareti-ve-yanlis-inanc-duzeltme.md|AI Kaynak İşareti ve Yanlış İnançlarda Kesinlik Değişimi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/natasha-goel.md|Natasha Goel]]
+- [[entities/eric-merkley.md|Eric Merkley]]
+### 🧠 İlgili Kavramlar
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
