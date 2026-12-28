@@ -70,6 +70,27 @@ published: '2026-03-16'
 - **Uyarılar:** (a) Makale yalnız **İngilizce** ve **uluslararası veritabanı** kapsamında; Türkiye'de üretilen Türkçe sosyal bilim bu çalışmanın dışında. (b) LLM'lerin Türkçe sosyal bilim özetlerinde sol/sağ kodlaması **ölçüm geçerliliği testi** gerektirir; çapa seti ve çeviri etkisi ayrıca sınanmalı. (c) "%90" Türkiye'de siyasi olarak ilgili bulunan özetlere göre değişir; Q1 filtresi özünde ABD 2025 gündemine göre tanımlanmış.
 - **Talep:** TÜBİTAK veya OpenAlex tabanlı bir proje için doğrudan uzatılabilir; veri açıklığı (OpenAlex CC BY) avantaj, kod/betik kapalılığı dezavantaj.
 
+## 🆕 2026-12-27 — Brezilya Portekizcesi tweet'i ("Marxismo Cultural" çerçevesi)
+
+**Gelen bağlantı:** https://x.com/AndradeBHMG/status/2137280898206667244 — @AndradeBHMG (Fabiano Andrade), **27 Aralık 2026 20:14 UTC**, **285 beğeni / 80 retweet**. Sayfa zaten 27 Aralık'ta (Fransızca @JeReinforme tweet'i üzerinden) girmişti; yeni sayfa açılmadı, bu bölüm eklendi. Paylaşılan görsel, makalenin **özet sayfasının ekran görüntüsü**; sarı işaretleme "roughly 90 percent..." ve "all disciplines showed leftward movement..." cümlelerinde.
+
+**Tweet metni:** "Mostre isso para aquele seu conhecido esquerdista que jura de pé junto que Marxismo Cultural e Acadêmico não existe..." — ardından makalenin %90 ve 1990–2024 sola kayma bulguları; sonuç "um monopólio intelectual da esquerda".
+
+### İddia tablosu
+
+| İddia (Portekizce tweet) | Makaledeki karşılığı | Verdict |
+|---|---|---|
+| "90% dos trabalhos com algum teor político alinham-se à esquerda" | Siyasi olarak ilgili **180.311** özetin ≈%90'ı solo eğilimli | ✅ |
+| "entre 1990 e 2024, houve um deslocamento geral de todas as áreas" | 1990–2024 tüm 11 disiplinde anlamlı sola hareket (p<0,05) | ✅ |
+| "monopólio intelectual da esquerda nos cursos universitários" | Makale "entelektüel tekel" değil, **yayın çıktısının ideolojik kompozisyonu**nu ölçüyor; **yazar açıkça** "sonuçlar ideolojik yanlılığın kesin kanıtı değildir" diyor ve mekanizmayı (konu salience'ı, editör/fon öncelikleri, alt alan büyümesi) test etmiyor | ⚠️ yorum |
+| "Marxismo Cultural e Acadêmico" | Makalede **"Marxism" hiç geçmiyor**; ölçüt 2025 ABD sol-sağ spektrumu (0–10), "sosyokültürel sol" ile "ekonomik sol" ayrı kodlanıyor; bulgu ekonomi dışı disiplinlerde merkez-sağ içeriğin yokluğu | ⚠️ çerçeve, makalenin kavramı değil |
+| "Uma pesquisa recente" | Makale **16 Mart 2026**'da yayımlandı; tweet 27 Aralık 2026 — 9 ay sonra | 🟡 görece "recent" |
+
+**Neden bu tweet 285 beğeni aldı?** Aynı gün Fransızca @JeReinforme tweet'i 138 beğeni/33 RT; Portekizce tweet 285/80. Fark çerçevede: Fransızca tweet "bulgular + yorum" derken, Portekizce tweet başlıktan itibaren **kültür savaşı daveti** ("mostre isso para aquele seu conhecido esquerdista...") kuruyor ve **"Marxismo Cultural"** etiketini ekliyor. Makalenin kapsamı (İngilizce, hakemli, özet düzeyli, 2025 ABD çerçevesi, nedensel iddiası yok) bu çerçeveyi desteklemiyor.
+
+**Not:** Aynı makalenin ikinci viral paylaşımı; ilk tweet'te olduğu gibi burada da **bağlantı yok**, yalnızca özet ekran görüntüsü var; kullanıcılar makaleye ulaşmak için DOI aramak zorunda.
+
+---
 ## 🏷 Retorik Roller
 
 - 📊 **Bulgular**

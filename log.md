@@ -2977,3 +2977,7 @@
 - Source files: 2026-12-27_user-links-adhoc-31.json
 - Agent: OKF Ingestion Pipeline
 
+
+## [2026-12-27] enrich | Manzi (Theory & Society 2026) — Brezilya Portekizcesi tweet'i
+- Sharer: @AndradeBHMG (27 Ara 2026, 285 beğeni/80 RT) — aynı makalenin ikinci viral paylaşımı (Fransızca @JeReinforme ile aynı gün).
+- Eklendi: "2026-12-27 — Brezilya Portekizcesi tweet'i" bölümü; iddia tablosu (2 ✅, 1 ⚠️ yorum, 1 ⚠️ çerçeve, 1 🟡 tarih); makalede "Marxism" geçmediği doğrulandı.
