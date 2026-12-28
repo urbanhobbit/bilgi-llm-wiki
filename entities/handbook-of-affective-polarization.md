@@ -20,6 +20,7 @@ Mariano Torcal & Eelco Harteveld (ed.), Edward Elgar Publishing, 8 Temmuz 2025, 
 
 ## Bu wiki'de
 
+- [[raw/articles/2025-07-08_partisanship-and-affective-polarization.md|Bankert & Stone (2025), bölüm 11]] — Partizanlık ve duygusal kutuplaşma; s. 168–183, DOI `10.4337/9781035310609.00020`.
 - [[raw/articles/2025-07-08_affective-polarization-in-east-asia.md|Hsiao & Yu (2025), bölüm 10]] — Doğu Asya: Tayvan, Japonya, Güney Kore; s. 152–165, DOI `10.4337/9781035310609.00017`.
 - Editör: [[entities/mariano-torcal.md|Mariano Torcal]]
 - Bakınız: [[concepts/issue-based-duygusal-kutuplasma.md|Konu-Temelli Duygusal Kutuplaşma]]

@@ -81,3 +81,7 @@ published: '2025-07-08'
 - [[concepts/negative-partisanship.md|Negatif Partizanlik]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/alexa-bankert.md|Alexa Bankert]]
+- [[entities/andrew-l-stone.md|Andrew L. Stone]]
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization]]

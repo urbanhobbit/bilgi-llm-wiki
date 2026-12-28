@@ -54,5 +54,7 @@ Negatif partizanlik, partizan kimliğin 'kendi tarafını destekleme'den çok 'k
 - Radikal sağ dış parti, iki boyutu en sıkı bağlayan grup
 - Kaynak: [[raw/articles/2026-12-20_many-ways-to-hate-varieties-of-negative-partisansh.md|Areal (2026/27), *Electoral Studies*]]
 
+- **Bankert & Stone (2025):** Negatif partizanlık, **olumlu parti kimliği olmadan** da var olabilir ("onlardan biri olmamak"); 2016'da Cumhuriyetçiler Trump'a hem olumlu kimlik hem negatif partizanlıkla, 2018'de Demokratlar öncelikle Cumhuriyetçilere muhalefetle oy verdi → negatif/pozitif ağırlık **dönemsel** olarak değişir (Bankert 2021b, 2022, 2024). Detay: [[raw/articles/2025-07-08_partisanship-and-affective-polarization.md]]
+
 ## Bağlantılı
 [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]] · [[concepts/partizan-kimlik.md|Partizan Kimlik]] · [[entities/andrew-gelman.md|Andrew Gelman]]
