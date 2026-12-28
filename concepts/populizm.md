@@ -26,6 +26,8 @@ Popülizm, toplumu 'saf halk' ile 'yozlaşmış seçkinler' olarak ikiye bölen 
 - **Torcal et al. (2026):** Arjantin'de Milei etkisi, popülist aktörün kutuplaşmayı yoğunlaştırmasına örnek.
 - **Harff, Sylamianakis, Hameleers & Schmuck (2026, IJPOR):** Yunanistan'da üç dalgalı deney — popülist seferberlik mesajı göreli yoksunluğu, grup özdeşleşmesini ve kolektif etkililiği artırıyor ama **yalnızca uyarandan hemen sonra** (etki uçucu). Göreli yoksunluk hem normatif hem normatif-olmayan (şiddet içermeyen) eylem niyetini yorduyor; **SIMCA şiddet içeren eylemi açıklamıyor**, siyasal sinizm hesaba katılsa bile. Detay: [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md]]
 
+- **Castro Cornejo & Monsiváis Carrillo (2026):** Meksika'da radikal sağın yokluğu — sol popülist AMLO/MORENA muhafazakâr seçmeni koalisyona katıp radikal sağa açık alanı işgal etti (yalnız özet okunabildi). Detay: [[raw/articles/2026-12-28_the-left-turn-of-conservative-voters-in-mexico-pop.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|Harff et al. (IJPOR 2026) — Popülist mesajlar ve kolektif eylem niyetleri (Yunanistan, 3 dalga)]]
 - [[raw/articles/2026-07-23_ideas-or-strategy-populist-incumbents.md|Ideas or Strategy?]]

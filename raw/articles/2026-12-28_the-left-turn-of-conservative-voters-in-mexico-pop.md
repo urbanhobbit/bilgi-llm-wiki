@@ -80,5 +80,11 @@ published: '2026-12-28'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/latin-amerikada-radikal-sag-ve-sol-populist-ikamesi.md|Latin Amerika'da Radikal Sağ Oy ve Sol Popülist İkamesi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/rodrigo-castro-cornejo.md|Rodrigo Castro Cornejo]]
+- [[entities/alejandro-monsivais-carrillo.md|Alejandro Monsiváis Carrillo]]
+- [[entities/cristobal-rovira-kaltwasser.md|Cristóbal Rovira Kaltwasser]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populizm.md|Popülizm]]
