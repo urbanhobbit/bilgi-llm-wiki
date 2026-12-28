@@ -50,7 +50,16 @@ Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle kom�
 - **AMP neyi gerektirmez:** akıl-dışı inanç; siyasi tartışma yoğunluğu veya ayrımcılık düzeyi (bunlar sonuç).
 - **Açık sorular:** partizan kimliklerin rolü; dikey–yatay ilişki; AMP'nin ne zaman başka grup temelli kimliklerle yer değiştirdiği (Brexit, Katalonya, COVID).
 
+## Torcal, Stolle & Thomson (2025): toplumsal uyum ve güven (El kitabı böl. 25)
+
+- **TRI-POL beş ülke 2021** (İspanya, Portekiz, Arjantin, İtalya, Şili), ayrı OLS'ler: **dış-parti düşmanlığı → genelleşmiş güven güçlü negatif**; ≈ **1 birim ≈ 20 puan daha az sosyal güven**; Şili'de daha zayıf.
+- **İç-parti yakınlığı → genelleşmiş güven:** yok (istisna Arjantin); **iç çevre güveni**ne pozitif (Şili hariç).
+- **Göçmenlere duygu:** 5/5 ülkede negatif; **homoseksüellere duygu:** İtalya hariç anlamlı negatif.
+- Mekanizma: sosyal sorting → homojen balonlar; partizan normlar dış-parti ayrımcılığını engellemiyor; **ikincil aktarım** (Pettigrew 2009) güvensizliği diğer gruplara yayıyor.
+- Sınır: kesitsel, nedensellik yok; beş ülke; yazarların kendi verisi. Detay: [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md]]
+
 ## İlgili Makaleler
+- [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Torcal, Stolle & Thomson (2025) — Affective polarization and social cohesion (Handbook ch. 25)]]
 - [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Iyengar & Wagner (2025) — Conceptualizing affective polarization (Handbook ch. 2)]]
 - [[raw/articles/2020-08-28_affective-polarization-in-multiparty-systems-compa.md|Knudsen (2020) — Affective Polarization in Multiparty Systems? Norway vs. US]]
 - [[raw/articles/2026-11-06_torcal-comellas-vranceanu-social-intolerance-from-.md|Social Intolerance as a Product of Political Identities (5 ülke konjointi)]]

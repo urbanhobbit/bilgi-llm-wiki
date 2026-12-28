@@ -81,6 +81,13 @@ published: '2025-07-08'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/mariano-torcal.md|Mariano Torcal]]
+- [[entities/dietlind-stolle.md|Dietlind Stolle]]
+- [[entities/zoe-a-thomson.md|Zoe A. Thomson]]
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
