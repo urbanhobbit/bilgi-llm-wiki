@@ -3031,3 +3031,8 @@
 - Source files: 2026-12-28_user-links-adhoc-39.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md]] — Affective polarization and social cohesion
+- Source files: 2026-12-28_user-links-adhoc-40.json
+- Agent: OKF Ingestion Pipeline
+

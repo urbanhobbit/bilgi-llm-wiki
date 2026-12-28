@@ -867,4 +867,5 @@
 - [[raw/articles/2026-11-25_artificial-influence-comparing-the-effects-of-ai-a.md|Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs]]
 - [[raw/articles/2026-12-28_the-left-turn-of-conservative-voters-in-mexico-pop.md|The Left Turn of Conservative Voters in Mexico: Populist Realignment, AMLO's Conservative Leftism, and the Absence of the Far Right]]
 - [[raw/articles/2013-06-01_on-resentment-and-ressentiment-the-politics-and-et.md|On Resentment and Ressentiment: The Politics and Ethics of Moral Emotions]]
+- [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Affective polarization and social cohesion]]
 
