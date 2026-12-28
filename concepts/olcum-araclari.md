@@ -29,7 +29,12 @@ Kutuplaşma araştırmalarında kullanılan ölçüm araçları: termometreler, 
 
 Sınıflandırıcı temelli ölçümde araç etkisi bir adım daha ağırlaşıyor: Timoneda & Vallejo Vera (2026), **model/prompt tercihinin aşağı akış regresyon katsayısının işaretini çevirebildiğini** gösteriyor. Bu, Bankert & Zingher'in "bulgular araca bağımlı" tespitinin LLM versiyonu — ama sonucu daha ciddi: araç seçimi sadece etki büyüklüğünü değil, **etkinin yönünü** değiştirebilir. Düzeltme için gold-labeled alt-örneklem + olasılıksal standart gerekli. → [[concepts/llm-caginda-replike-edilebilirlik.md|LLM Çağında Replike Edilebilirlik ve Olasılıksal Standart]]
 
+## Carlin & Love (2025): ölçüm tipolojisi ve test-retest sorunu
+
+El kitabının 4. bölümü araçları nedensel zincire göre sınıflandırıyor: **implicit** (IAT; α≈0,8 ama test-retest r<0,5, çoğu kez <0,3) → **expressive** (duygu termometresi, sosyal mesafe, kişilik özelliği atıfları; sosyal mesafede Klar vd. 2018 karışma uyarısı) → **davranışsal** (güven oyunu; test-retest r≈0,5 — Carlin vd. 2017) → **uzman/elit** (V-Dem, PELA; geçerlilik testleri emekleme aşamasında). TRI-POL 3 dalga panelinde (Arjantin, Şili, İtalya, Portekiz, İspanya) en sevilen partiye oy verenlerin termometre puanlarının dalgalar arası korelasyonu **r = ,51**; ulusal ortalamalar tutarlı ama birey düzeyi gürültülü. Öneri: tek ölçü yerine **çok-maddeli psikometrik ölçekler**, test-retest raporlama, elit/uzman ölçümlerin yakınsak ve yapı geçerliliği. Detay: [[raw/articles/2025-07-08_measuring-affective-polarization.md]]
+
 ## İlgili Makaleler
+- [[raw/articles/2025-07-08_measuring-affective-polarization.md|Carlin & Love (2025) — Measuring affective polarization (Handbook ch. 4)]]
 - [[raw/articles/2026-07-23_partisan-hearts-polarized-minds.md|Partisan Hearts, Polarized Minds?]]
 - [[raw/articles/2026-07-31_changing-partisanship-contributes-significantly-to.md|Changing Partisanship Contributes Significantly to Rising Affective Polarization]]
 
