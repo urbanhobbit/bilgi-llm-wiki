@@ -3011,3 +3011,8 @@
 - Source files: 2026-12-28_user-links-adhoc-35.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-03-01_more-than-meets-the-itt-a-guide-for-anticipating-a.md]] — More than meets the ITT: A guide for anticipating and investigating nonsignificant results in survey experiments
+- Source files: 2026-12-28_user-links-adhoc-36.json
+- Agent: OKF Ingestion Pipeline
+
