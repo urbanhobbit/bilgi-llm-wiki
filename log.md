@@ -3016,3 +3016,8 @@
 - Source files: 2026-12-28_user-links-adhoc-36.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-25_artificial-influence-comparing-the-effects-of-ai-a.md]] — Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs
+- Source files: 2026-12-28_user-links-adhoc-37.json
+- Agent: OKF Ingestion Pipeline
+
