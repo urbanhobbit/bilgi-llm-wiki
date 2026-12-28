@@ -3026,3 +3026,8 @@
 - Source files: 2026-12-28_user-links-adhoc-38.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2013-06-01_on-resentment-and-ressentiment-the-politics-and-et.md]] — On Resentment and Ressentiment: The Politics and Ethics of Moral Emotions
+- Source files: 2026-12-28_user-links-adhoc-39.json
+- Agent: OKF Ingestion Pipeline
+
