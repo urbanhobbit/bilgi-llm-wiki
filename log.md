@@ -3021,3 +3021,8 @@
 - Source files: 2026-12-28_user-links-adhoc-37.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-28] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-28_the-left-turn-of-conservative-voters-in-mexico-pop.md]] — The Left Turn of Conservative Voters in Mexico: Populist Realignment, AMLO's Conservative Leftism, and the Absence of the Far Right
+- Source files: 2026-12-28_user-links-adhoc-38.json
+- Agent: OKF Ingestion Pipeline
+

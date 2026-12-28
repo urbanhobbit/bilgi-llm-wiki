@@ -865,4 +865,5 @@
 - [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Conceptualizing affective polarization]]
 - [[raw/articles/2025-03-01_more-than-meets-the-itt-a-guide-for-anticipating-a.md|More than meets the ITT: A guide for anticipating and investigating nonsignificant results in survey experiments]]
 - [[raw/articles/2026-11-25_artificial-influence-comparing-the-effects-of-ai-a.md|Artificial influence: Comparing the effects of AI and human source cues in reducing certainty in false beliefs]]
+- [[raw/articles/2026-12-28_the-left-turn-of-conservative-voters-in-mexico-pop.md|The Left Turn of Conservative Voters in Mexico: Populist Realignment, AMLO's Conservative Leftism, and the Absence of the Far Right]]
 
