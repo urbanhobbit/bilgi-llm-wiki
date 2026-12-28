@@ -23,8 +23,10 @@ Bilim ve siyaset kesişimi: bilimsel kurumlara, bilim insanlarına ve bilimsel b
 
 ## Bulgular
 - **Hyde (2026):** Bilime güvenin siyasal kutuplaşması; pandemi döneminde görünür hale geldi.
+- **Krishnan (2026, JEPOP):** İtalya (N=1.443, 2023) SEM: **siyasi güven düşük → bilimsel komplo inançları yüksek (r=−.18)**; bilimsel komplo inançları → **bilime halk katılımı desteği (β=.71)**; bilim insanlarına güven de (β=.25) siyasi güven de (β=.13) katılım talebini olumlu yordıyor. Katılım talebi hem popülist güvensizlik hem müzakereci kapsayıcılık olabilir. Detay: [[raw/articles/2026-12-09_political-distrust-beyond-politics-perceptions-of-.md]]
 - **Motta (2018):** Bilim yanlısı kamusal hareketlerin bile kutuplaştırıcı etkisi olabilir.
 
 ## İlgili Makaleler
 - [[raw/articles/2026-07-28_political-polarization-of-trust-in-science.md|Political Polarization of Trust in Science]]
 - [[raw/articles/2026-07-24_the-polarizing-effect-of-the-march-for-science-on-.md|The Polarizing Effect of the March for Science]]
+- [[raw/articles/2026-12-09_political-distrust-beyond-politics-perceptions-of-.md|Krishnan (2026) — Political distrust beyond politics]]

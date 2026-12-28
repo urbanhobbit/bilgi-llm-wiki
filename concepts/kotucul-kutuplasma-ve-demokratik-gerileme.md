@@ -42,8 +42,10 @@ confidence: medium
 - AP kişilerarası ve kurumsal güveni düşürür; seçim yenilgisi sonrası sisteme güven kaybını artırır → **seçim sonucunu reddetme** (ABD 2021, Brezilya 2023).
 - Birey düzeyinde kanıt karışık (Kingzette vd. 2021 vs Broockman vd. 2023; Voelkel vd. 2023).
 - Kutuplaşan lider **partiye değil kendisine** sadakat ister; dinamik "iktidar yanlısı vs karşıtı" olabilir.
+- **Kokkonen & Harteveld (2025, böl. 26 — birey düzeyi):** AP'nin demokratik normları aşındırması **koşullu**: elit ihlalini açık onaylama ile AP ilişkisi zayıf/yok (CONAP; Broockman vd. 2022; Voelkel vd. 2023b), ama **demokratik olmayan adaylara destek** dış-parti antipatisiyle güçlü ilişkili (Frederiksen 2022) ve AP **kazanan-kaybeden memnuniyet açığını** büyütüyor. Yani mekanizma "norm aşınması" değil, **"dış-partinin kazanmasını engelleme"** üzerinden işleyebilir. Detay: [[raw/articles/2025-07-08_affective-polarization-democratic-norms-and-suppor.md]]
 
 ## İlgili
 
+- [[raw/articles/2025-07-08_affective-polarization-democratic-norms-and-suppor.md|Kokkonen & Harteveld (2025), böl. 26 — birey düzeyi]]
 - [[entities/murat-somer.md|Murat Somer]] · [[entities/jennifer-mccoy.md|Jennifer McCoy]]
 - [[concepts/demokratik-erozyon.md|Demokratik Erozyon]]

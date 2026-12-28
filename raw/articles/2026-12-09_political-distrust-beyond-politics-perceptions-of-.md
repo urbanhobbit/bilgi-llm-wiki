@@ -85,3 +85,6 @@ published: '2026-12-09'
 - [[concepts/muzakereci-demokrasi.md|Müzakereci Demokrasi]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populizm.md|Popülizm]]
+- [[concepts/siyasi-guvensizlik-bilim-komplolari-ve-katilim-talebi.md|Siyasi Güvensizliğin Bilime Sıçraması: Bilimsel Komplo İnançları ve Katılım Talebi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/pradeep-krishnan.md|Pradeep Krishnan]]
