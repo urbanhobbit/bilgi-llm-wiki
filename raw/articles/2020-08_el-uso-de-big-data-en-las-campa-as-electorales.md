@@ -26,3 +26,9 @@ published: 2020-08
 ## 🏷 Retorik Roller
 
 - 🔍 **Araştırma Boşluğu**
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/diego-barajas-fernandez.md|Diego Barajas Fernández]]
