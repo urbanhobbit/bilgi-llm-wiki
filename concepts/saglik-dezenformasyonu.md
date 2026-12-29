@@ -38,5 +38,7 @@ DSÖ'nün **infodemic** terimi: bir sağlık krizi sırasında doğru ve yanlı�
 - [[concepts/cycle-of-distrust.md|Cycle of Distrust]]
 - [[concepts/platform-is-modeli.md|Platform İş Modeli]]
 
+- **Albertson & Shepherd (2026, PNAS):** RFK Jr.'ın antidepresan girişimi hemen ardından yapılan deneyde parti farkı ikiye katlandı; kişisel kullanım direnç sağlamadı → [[concepts/tip-ve-sagligin-partizan-siyaseti.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-10-28_dealing-with-misinformation-in-times-of-crises-an-.md|Zeaiter, Steils & Calciu (JCM 2026) — ilaç şirketlerinin sosyal medyada dezenformasyonla mücadelesi]]

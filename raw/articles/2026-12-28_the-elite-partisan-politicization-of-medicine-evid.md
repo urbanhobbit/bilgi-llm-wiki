@@ -84,5 +84,11 @@ published: '2026-12-28'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/tip-ve-sagligin-partizan-siyaseti.md|Tıp ve Sağlığın Partizan Siyaseti]]
+- [[concepts/saglik-dezenformasyonu.md|Sağlık Dezenformasyonu]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/bethany-albertson.md|Bethany Albertson]]
+- [[entities/michael-e-shepherd.md|Michael E. Shepherd]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]
