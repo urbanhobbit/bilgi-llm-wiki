@@ -3061,3 +3061,8 @@
 - Source files: 2026-12-29_user-links-adhoc-45.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-29_how-13-countries-voted-in-2026-place-by-place-info.md]] — How 13 countries voted in 2026, place by place (infographic)
+- Source files: 2026-12-29_user-links-adhoc-46.json
+- Agent: OKF Ingestion Pipeline
+
