@@ -3046,3 +3046,8 @@
 - Source files: 2026-12-29_user-links-adhoc-42.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-11-03_the-intervention-selection-paradox-why-ineffective.md]] — The Intervention Selection Paradox: Why Ineffective Interventions Persist While Effective Interventions Fail to Scale
+- Source files: 2026-12-29_user-links-adhoc-43.json
+- Agent: OKF Ingestion Pipeline
+
