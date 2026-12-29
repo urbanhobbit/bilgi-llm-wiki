@@ -85,4 +85,12 @@ published: '2026-12-29'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/kutuplasmis-bloklar-ve-ortadaki-koprular.md|Kutuplaşmış Bloklar ve Ortadaki Köprüler]]
+- [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/pablo-elian-carrasco.md|Pablo Elián Carrasco]]
+- [[entities/vira-comunicacion.md|Vira Comunicación]]
+- [[entities/semia.md|Semia]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

@@ -45,6 +45,7 @@ Algoritmaların kullanıcılara yalnızca geçmiş ilgi alanlarıyla uyumlu içe
 - [[entities/unu-merit.md]]
 
 ## İlgili Kavramlar
+- [[concepts/kutuplasmis-bloklar-ve-ortadaki-koprular.md|Kutuplaşmış Bloklar ve Ortadaki Köprüler (X RT ağı, VIRA 2026)]]
 - [[concepts/dijital-okuryazarlik.md]]
 - [[concepts/dijital-vatandaslik.md]]
 - [[concepts/platform-seffaflik.md]]
