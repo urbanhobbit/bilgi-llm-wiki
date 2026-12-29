@@ -3056,3 +3056,8 @@
 - Source files: 2026-12-29_user-links-adhoc-44.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-23_who-are-the-elite-partisan-conceptions-of-power-an.md]] — Who are the elite? Partisan conceptions of power and populism in post-industrial England
+- Source files: 2026-12-29_user-links-adhoc-45.json
+- Agent: OKF Ingestion Pipeline
+

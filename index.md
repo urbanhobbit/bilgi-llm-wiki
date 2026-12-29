@@ -872,4 +872,5 @@
 - [[raw/articles/2026-12-28_the-elite-partisan-politicization-of-medicine-evid.md|The elite partisan politicization of medicine: Evidence from RFK Jr.'s attack on antidepressants]]
 - [[raw/articles/2026-11-03_the-intervention-selection-paradox-why-ineffective.md|The Intervention Selection Paradox: Why Ineffective Interventions Persist While Effective Interventions Fail to Scale]]
 - [[raw/articles/2026-12-29_philosophy-of-free-speech-an-introduction.md|Philosophy of Free Speech: An Introduction]]
+- [[raw/articles/2026-12-23_who-are-the-elite-partisan-conceptions-of-power-an.md|Who are the elite? Partisan conceptions of power and populism in post-industrial England]]
 
