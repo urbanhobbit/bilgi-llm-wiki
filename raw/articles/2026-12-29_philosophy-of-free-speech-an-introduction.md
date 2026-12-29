@@ -90,5 +90,11 @@ published: '2027'
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/ifade-ozgurlugu-ve-ozgurlestirici-soylem.md|İfade Özgürlüğü Felsefesi ve 'Özgürleştirici Söylem' Problemi]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/mark-satta.md|Mark Satta]]
+- [[entities/etienne-brown.md|Étienne Brown]]
+- [[entities/jp-messina.md|JP Messina]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/routledge.md|Routledge]]
