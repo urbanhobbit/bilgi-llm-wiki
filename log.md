@@ -3076,3 +3076,8 @@
 - Eklendi: "🆕 2026-12-29 — aynı yazının üçüncü paylaşımı" bölümü + iddia tablosu (2 ✅, 1 ⚠️ yeni içerik yok).
 - Temizlik: 28 Ara otomatik ingestion'ın oluşturduğu boş kopya sayfa (`raw/articles/2020-08_el-uso-de-big-data-en-las-campa-as-electorales.md`) silindi; index.md'deki çift satır kanoniğe indirildi.
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-29_perder-el-vivo-ganar-la-conversaci-n-informe-vira-.md]] — Perder el vivo, ganar la conversación (Informe VIRA: entrevista Milei–Rosemblat, X 23–25 Ara 2026)
+- Source files: 2026-12-29_user-links-adhoc-48.json
+- Agent: OKF Ingestion Pipeline
+
