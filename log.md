@@ -2982,7 +2982,7 @@
 - Sharer: @AndradeBHMG (27 Ara 2026, 285 beğeni/80 RT) — aynı makalenin ikinci viral paylaşımı (Fransızca @JeReinforme ile aynı gün).
 - Eklendi: "2026-12-27 — Brezilya Portekizcesi tweet'i" bölümü; iddia tablosu (2 ✅, 1 ⚠️ yorum, 1 ⚠️ çerçeve, 1 🟡 tarih); makalede "Marxism" geçmediği doğrulandı.
 ## [2026-12-28] ingest | OKF Auto-Ingestion
-- Raw: [[raw/articles/2020-08_el-uso-de-big-data-en-las-campa-as-electorales.md]] — El uso de big data en las campañas electorales
+- Raw: [[raw/articles/2020-08_el-uso-de-big-data-en-las-campanas-electorales.md]] — El uso de big data en las campañas electorales (kopya sayfa 29 Ara 2026'da silindi)
 - Source files: 2026-12-28_000510_ingestion.json
 - Agent: OKF Ingestion Pipeline
 
