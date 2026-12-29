@@ -78,6 +78,11 @@ published: '2026-12-23'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/elit-kavrayisi-monizm-pluralizm.md|Elit Kavrayışı: Monizm ve Plüralizm]]
+- [[concepts/populizm.md|Popülizm]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/adam-dinsmore.md|Adam Dinsmore]]
+### 🧠 İlgili Kavramlar
 - [[concepts/komplo-inanclari.md|Komplo İnançları]]
 - [[concepts/populizm.md|Popülizm]]
 ### 🏛 İlgili Kurum/Kişiler
