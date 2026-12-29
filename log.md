@@ -3051,3 +3051,8 @@
 - Source files: 2026-12-29_user-links-adhoc-43.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-29_philosophy-of-free-speech-an-introduction.md]] — Philosophy of Free Speech: An Introduction
+- Source files: 2026-12-29_user-links-adhoc-44.json
+- Agent: OKF Ingestion Pipeline
+
