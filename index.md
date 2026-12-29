@@ -874,4 +874,5 @@
 - [[raw/articles/2026-12-29_philosophy-of-free-speech-an-introduction.md|Philosophy of Free Speech: An Introduction]]
 - [[raw/articles/2026-12-23_who-are-the-elite-partisan-conceptions-of-power-an.md|Who are the elite? Partisan conceptions of power and populism in post-industrial England]]
 - [[raw/articles/2026-12-29_how-13-countries-voted-in-2026-place-by-place-info.md|How 13 countries voted in 2026, place by place (infographic)]]
+- [[raw/articles/2026-12-01_rational-social-learning-makes-group-hiring-more-e.md|Rational social learning makes group hiring more efficient and biased]]
 

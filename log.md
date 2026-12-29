@@ -3066,3 +3066,8 @@
 - Source files: 2026-12-29_user-links-adhoc-46.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-01_rational-social-learning-makes-group-hiring-more-e.md]] — Rational social learning makes group hiring more efficient and biased
+- Source files: 2026-12-29_user-links-adhoc-47.json
+- Agent: OKF Ingestion Pipeline
+
