@@ -92,6 +92,11 @@ published: '2026-12-29'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/populizmin-secim-cografyasi-2026.md|Popülizmin Seçim Coğrafyası: 2026 Haritası]]
+- [[concepts/populizm.md|Popülizm]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/andres-rodriguez-pose.md|Andrés Rodríguez-Pose]]
+### 🧠 İlgili Kavramlar
 - [[concepts/liderlik-ve-lider-secimi.md|Liderlik ve Lider Seçimi]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/populizm.md|Popülizm]]

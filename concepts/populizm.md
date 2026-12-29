@@ -32,6 +32,8 @@ Popülizm, toplumu 'saf halk' ile 'yozlaşmış seçkinler' olarak ikiye bölen 
 
 - **Dinsmore (2026):** 'Elit' kavrayışı — sol monist, sağ/libarel plüralist; popülist söylemin yorumunu ve sol popülizmin göreli başarısızlığını etkiliyor. Detay: [[concepts/elit-kavrayisi-monizm-pluralizm.md]]
 
+- **Rodríguez-Pose (2026, infografik):** 13 ülke/15 seçimlik 2026 haritası; '10/15 yarışta popülist+anti-sistem %40 üzeri' iddiası görselden doğrulanamıyor (6/15 açık). Detay: [[concepts/populizmin-secim-cografyasi-2026.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-12-11_harff-populist-messages-collective-action-ijpor.md|Harff et al. (IJPOR 2026) — Popülist mesajlar ve kolektif eylem niyetleri (Yunanistan, 3 dalga)]]
 - [[raw/articles/2026-07-23_ideas-or-strategy-populist-incumbents.md|Ideas or Strategy?]]
