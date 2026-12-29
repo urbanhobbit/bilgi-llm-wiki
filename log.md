@@ -3036,3 +3036,8 @@
 - Source files: 2026-12-28_user-links-adhoc-40.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-27_does-affective-intelligence-theory-generalize-evid.md]] — Does Affective Intelligence Theory generalize? Evidence from the Russia–Ukraine War
+- Source files: 2026-12-29_user-links-adhoc-41.json
+- Agent: OKF Ingestion Pipeline
+
