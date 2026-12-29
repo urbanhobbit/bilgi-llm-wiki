@@ -60,6 +60,21 @@ published: 2020-08
 - **KVKK ve yurtdışı veri aktarımı:** Kogan/Facebook vakası sebebiyle KVKK Kurulu, Facebook (Meta) hakkında ayrı bir açıklama yapmıştı; Türkiye'de bu skandal **yerel veri aktarımı** bağlamında da ders oldu. Ancak blog, KVKK'yı hiç ele almıyor; bu Türkiye bağlamı için eksik parça.
 - **Uyarı:** Blogun kaynakları ikincil; Trinidad ve Brexit anlatısı belgesel kaynaklı; Türkiye'de benzer bir kampanya iddiası için **birincil kanıt** ve MVK/YSK özel düzenlemeleri gerekir. KURATOR açısından izlenecek soru: 2028 seçimlerinde kampanya veri analitiği ve mikrohedefleme iddiaları denetlenebilir mi, partiler KVKK'ya uygun veri kullanımına dair şeffaflık raporu yayımlıyor mu?
 
+### 🆕 2026-12-29 — aynı yazının üçüncü paylaşımı (@SociologiaDiver)
+
+- **Tweet:** @SociologiaDiver, 29 Ara 2026 11:49 UTC, 0 beğeni, 2 RT; yalnız link (başlık + blogspot URL'i). Aynı yazı **27 Ara 2026 08:44 UTC**'de de paylaşılmıştı; bu **ikinci tekrar**.
+- **Yeni içerik yok:** Blog yazısı Ağustos 2020'de aynı haliyle duruyor; başlık, yazar (Diego Barajas Fernández), tarih ve URL değişmemiş. Yeni sürüm, düzeltme veya ek bölüm yok.
+- **İddia tablosu:**
+
+| İddia (tweet) | Durum | Not |
+|---|---|---|
+| Yazı Sociología Divertida'da yayımlandı | ✅ | Ağustos 2020, blog arşivinde |
+| "El uso de big data en las campañas electorales" | ✅ | Başlık birebir |
+| Yeni bilgi/veri eklenmiş | ⚠️ | Hayır — sayfa değişmemiş |
+
+- **Not:** Bu, aynı URL'in kısa sürede ikinci kez paylaşımı; sayfa içeriği değişmediği için **kopya sayfa açılmadı**, mevcut sayfa zenginleştirildi. 28 Aralık otomatik ingestion'ın oluşturduğu **boş kopya sayfa** (`…campa-as-electorales.md`) bu turda **silindi**, `index.md` bağlantısı kanonik sayfaya yönlendirildi.
+
+
 ## 🏷 Retorik Roller
 
 - 🔍 **Araştırma Boşluğu**

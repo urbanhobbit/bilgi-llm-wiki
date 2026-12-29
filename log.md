@@ -3071,3 +3071,8 @@
 - Source files: 2026-12-29_user-links-adhoc-47.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] enrich | Sociología Divertida (2020) — üçüncü paylaşım + kopya sayfa temizliği
+- Sharer: @SociologiaDiver (29 Ara 2026 11:49 UTC, 0 beğeni/2 RT) — aynı blog yazısının ikinci tekrarı (27 Ara 2026'da da paylaşılmıştı).
+- Eklendi: "🆕 2026-12-29 — aynı yazının üçüncü paylaşımı" bölümü + iddia tablosu (2 ✅, 1 ⚠️ yeni içerik yok).
+- Temizlik: 28 Ara otomatik ingestion'ın oluşturduğu boş kopya sayfa (`raw/articles/2020-08_el-uso-de-big-data-en-las-campa-as-electorales.md`) silindi; index.md'deki çift satır kanoniğe indirildi.
+
