@@ -81,4 +81,9 @@ published: '2026-12-27'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/duygusal-zeka-kurami.md|Duygusal Zeka Kuramı (Affective Intelligence Theory)]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/raushan-zhandayeva.md|Raushan Zhandayeva]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

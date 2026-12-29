@@ -58,6 +58,10 @@ Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle kom�
 - Mekanizma: sosyal sorting → homojen balonlar; partizan normlar dış-parti ayrımcılığını engellemiyor; **ikincil aktarım** (Pettigrew 2009) güvensizliği diğer gruplara yayıyor.
 - Sınır: kesitsel, nedensellik yok; beş ülke; yazarların kendi verisi. Detay: [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md]]
 
+## Kavramsal ayrım: AIT değil
+
+**Affective Intelligence Theory** (kaygı → bilgi arama) bu sayfadaki *affective polarization* (partizan duygusal kutuplaşma) ile karıştırılmamalı; Zhandayeva (2026) AIT'in Kazakistan'da sınandığını ve etki bulunmadığını raporluyor: [[concepts/duygusal-zeka-kurami.md]].
+
 ## İlgili Makaleler
 - [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Torcal, Stolle & Thomson (2025) — Affective polarization and social cohesion (Handbook ch. 25)]]
 - [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Iyengar & Wagner (2025) — Conceptualizing affective polarization (Handbook ch. 2)]]
