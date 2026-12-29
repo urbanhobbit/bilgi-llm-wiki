@@ -869,4 +869,5 @@
 - [[raw/articles/2013-06-01_on-resentment-and-ressentiment-the-politics-and-et.md|On Resentment and Ressentiment: The Politics and Ethics of Moral Emotions]]
 - [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Affective polarization and social cohesion]]
 - [[raw/articles/2026-12-27_does-affective-intelligence-theory-generalize-evid.md|Does Affective Intelligence Theory generalize? Evidence from the Russia–Ukraine War]]
+- [[raw/articles/2026-12-28_the-elite-partisan-politicization-of-medicine-evid.md|The elite partisan politicization of medicine: Evidence from RFK Jr.'s attack on antidepressants]]
 

@@ -3041,3 +3041,8 @@
 - Source files: 2026-12-29_user-links-adhoc-41.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-29] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-28_the-elite-partisan-politicization-of-medicine-evid.md]] — The elite partisan politicization of medicine: Evidence from RFK Jr.'s attack on antidepressants
+- Source files: 2026-12-29_user-links-adhoc-42.json
+- Agent: OKF Ingestion Pipeline
+
