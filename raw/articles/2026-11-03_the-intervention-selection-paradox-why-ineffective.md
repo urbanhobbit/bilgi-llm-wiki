@@ -78,6 +78,11 @@ published: '2026-11-03'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/mudahale-secimi-paradoksu.md|Müdahale Seçimi Paradoksu: Etkililik ve Seçim Uygunluğu]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/michaela-schippers.md|Michaéla Schippers]]
+- [[entities/john-p-a-ioannidis.md|John P. A. Ioannidis]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/ssrn.md|Ssrn]]
