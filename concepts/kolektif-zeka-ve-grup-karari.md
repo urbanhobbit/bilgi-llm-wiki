@@ -44,5 +44,7 @@ Grupların tek tek üyelerin bilgisinden daha iyi (ya da daha kötü) karar verm
 - [[concepts/cok-ajanli-etnografya.md|Çok-Ajanlı Etnografya]]
 - [[concepts/sentetik-odak-gruplari.md|Sentetik Odak Grupları]]
 
+- **Gao & Bai (2026, PNAS Nexus):** rasyonel sosyal öğrenme, tek optimum varken verimliliği artırıyor; eşit optimize seçeneklerde keşfi kesip yanlılık üretiyor (GPT-4o ajanları en yanlı). Detay: [[concepts/rasyonel-sosyal-ogrenme-verimlilik-yanlilik.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2026-09-23_bringing-everyone-to-the-table-an-experimental-stu.md|Alsobay, Rothschild, Hofman & Goldstein (CSCW 2026) — LLM kolaylaştırmalı grup kararı]]

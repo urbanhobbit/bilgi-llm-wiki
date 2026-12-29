@@ -81,5 +81,11 @@ published: '2026-12-01'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/rasyonel-sosyal-ogrenme-verimlilik-yanlilik.md|Rasyonel Sosyal Öğrenme: Verimlilik ve Yanlılık Aynı Süreçte]]
+- [[concepts/kolektif-zeka-ve-grup-karari.md|Kolektif Zeka ve Grup Kararı]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/bufan-gao.md|Bufan Gao]]
+- [[entities/xuechunzi-bai.md|Xuechunzi Bai]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 - [[concepts/onvargi-ve-stereotipler.md|Önyargı ve Stereotipler]]
