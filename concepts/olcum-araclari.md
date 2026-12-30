@@ -33,6 +33,8 @@ Sınıflandırıcı temelli ölçümde araç etkisi bir adım daha ağırlaşıy
 
 El kitabının 4. bölümü araçları nedensel zincire göre sınıflandırıyor: **implicit** (IAT; α≈0,8 ama test-retest r<0,5, çoğu kez <0,3) → **expressive** (duygu termometresi, sosyal mesafe, kişilik özelliği atıfları; sosyal mesafede Klar vd. 2018 karışma uyarısı) → **davranışsal** (güven oyunu; test-retest r≈0,5 — Carlin vd. 2017) → **uzman/elit** (V-Dem, PELA; geçerlilik testleri emekleme aşamasında). TRI-POL 3 dalga panelinde (Arjantin, Şili, İtalya, Portekiz, İspanya) en sevilen partiye oy verenlerin termometre puanlarının dalgalar arası korelasyonu **r = ,51**; ulusal ortalamalar tutarlı ama birey düzeyi gürültülü. Öneri: tek ölçü yerine **çok-maddeli psikometrik ölçekler**, test-retest raporlama, elit/uzman ölçümlerin yakınsak ve yapı geçerliliği. Detay: [[raw/articles/2025-07-08_measuring-affective-polarization.md]]
 
+- **Graham (2026, OUP):** siyasi inançları ölçmede dört endişe ve yöntemleri (çok sorulu ölçek, DK, credence, liste deneyi, ekran soruları) → [[concepts/siyasi-inanclari-olcme-teknikleri.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2025-07-08_measuring-affective-polarization.md|Carlin & Love (2025) — Measuring affective polarization (Handbook ch. 4)]]
 - [[raw/articles/2026-07-23_partisan-hearts-polarized-minds.md|Partisan Hearts, Polarized Minds?]]

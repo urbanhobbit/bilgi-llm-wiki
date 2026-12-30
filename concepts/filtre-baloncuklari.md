@@ -45,6 +45,7 @@ Algoritmaların kullanıcılara yalnızca geçmiş ilgi alanlarıyla uyumlu içe
 - [[entities/unu-merit.md]]
 
 ## İlgili Kavramlar
+- [[concepts/llm-yanki-odasi-ve-bilgi-kisisellestirme.md|LLM Yankı Odası: Bilgi Kişiselleştirme (Hossein vd. 2026, ön-baskı)]]
 - [[concepts/kutuplasmis-bloklar-ve-ortadaki-koprular.md|Kutuplaşmış Bloklar ve Ortadaki Köprüler (X RT ağı, VIRA 2026)]]
 - [[concepts/dijital-okuryazarlik.md]]
 - [[concepts/dijital-vatandaslik.md]]

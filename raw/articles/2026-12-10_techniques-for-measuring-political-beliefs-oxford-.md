@@ -74,6 +74,11 @@ published: '2026-12-10'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/siyasi-inanclari-olcme-teknikleri.md|Siyasi İnançları Ölçme Teknikleri]]
+- [[concepts/olcum-araclari.md|Ölçüm Araçları]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/matthew-h-graham.md|Matthew H. Graham]]
+### 🧠 İlgili Kavramlar
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 - [[concepts/komplo-inanclari.md|Komplo İnançları]]
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]

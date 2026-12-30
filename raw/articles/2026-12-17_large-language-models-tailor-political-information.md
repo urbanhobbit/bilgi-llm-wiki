@@ -80,6 +80,16 @@ published: '2026-12-17'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/llm-yanki-odasi-ve-bilgi-kisisellestirme.md|LLM Yankı Odası: Bilgi Kişiselleştirme]]
+- [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zeka Etki Operasyonları]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/mostafa-miandari-hossein.md|Mostafa Miandari Hossein]]
+- [[entities/victoria-oldemburgo-de-mello.md|Victória Oldemburgo de Mello]]
+- [[entities/jay-j-van-bavel.md|Jay J. Van Bavel]]
+- [[entities/michael-inzlicht.md|Michael Inzlicht]]
+- [[entities/cendri-a-hutcherson.md|Cendri A. Hutcherson]]
+### 🧠 İlgili Kavramlar
 - [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]
 - [[concepts/liderlik-ve-lider-secimi.md|Liderlik ve Lider Seçimi]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
