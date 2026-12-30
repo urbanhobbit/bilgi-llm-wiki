@@ -79,6 +79,11 @@ published: '2025-07-08'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/lena-rollicke.md|Lena Röllicke]]
+- [[entities/handbook-of-affective-polarization.md|Handbook of Affective Polarization]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

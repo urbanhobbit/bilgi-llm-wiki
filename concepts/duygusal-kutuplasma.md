@@ -62,6 +62,13 @@ Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle kom�
 
 **Affective Intelligence Theory** (kaygı → bilgi arama) bu sayfadaki *affective polarization* (partizan duygusal kutuplaşma) ile karıştırılmamalı; Zhandayeva (2026) AIT'in Kazakistan'da sınandığını ve etki bulunmadığını raporluyor: [[concepts/duygusal-zeka-kurami.md]].
 
+## Röllicke (2025): nitel yöntemler (El kitabı böl. 6)
+
+- Literatür nicel ağırlıklı: 2022'ye kadar çok partili sistemlerde **78 makaleden yalnız 2'si nitel**.
+- Üç katkı: **ölçümü iyileştirme** (bilişsel görüşme; like-dislike puanının anlamı), **kavramı keşfetme** (dislike türleri, ambivalence, duygular), **perspektifi genişletme** (bağlam, güç ilişkileri, eleştirel bakış).
+- **Duygusal kutuplaşma ölçümünde ikirciklilik:** aynı gruba hem olumlu hem olumsuz değerlendirme; tek boyutlu "dislike" varsayımı sorunlu.
+- Sınır: genellenemezlik, sosyal istenirlik, nedensellik izolasyonu; öneri niteliğinde → `confidence: medium`.
+
 ## İlgili Makaleler
 - [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Torcal, Stolle & Thomson (2025) — Affective polarization and social cohesion (Handbook ch. 25)]]
 - [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Iyengar & Wagner (2025) — Conceptualizing affective polarization (Handbook ch. 2)]]
