@@ -3081,3 +3081,8 @@
 - Source files: 2026-12-29_user-links-adhoc-48.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-30] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-17_global-post-election-report-openai-17-aral-k-2026.md]] — Global post-election report (OpenAI, 17 Aralık 2026)
+- Source files: 2026-12-29_user-links-adhoc-49.json
+- Agent: OKF Ingestion Pipeline
+

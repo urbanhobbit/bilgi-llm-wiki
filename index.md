@@ -875,4 +875,5 @@
 - [[raw/articles/2026-12-29_how-13-countries-voted-in-2026-place-by-place-info.md|How 13 countries voted in 2026, place by place (infographic)]]
 - [[raw/articles/2026-12-01_rational-social-learning-makes-group-hiring-more-e.md|Rational social learning makes group hiring more efficient and biased]]
 - [[raw/articles/2026-12-29_perder-el-vivo-ganar-la-conversaci-n-informe-vira-.md|Perder el vivo, ganar la conversación (Informe VIRA: entrevista Milei–Rosemblat, X 23–25 Ara 2026)]]
+- [[raw/articles/2026-12-17_global-post-election-report-openai-17-aral-k-2026.md|Global post-election report (OpenAI, 17 Aralık 2026)]]
 
