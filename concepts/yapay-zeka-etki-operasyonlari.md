@@ -45,6 +45,7 @@ confidence: medium
 - Çok turlu: Opus 5.6 %88 API / %98 claude.ai.
 
 ## İlgili
+- **OpenAI 2026 seçim raporu:** ~10.000 hesap yasağı, seçmen bilgi sayaçları, cartoonify; şirket raporu, denetimsiz → [[concepts/yapay-zeka-ve-secim-butunlugu-openai-raporu.md]]
 
 - [[concepts/yapay-zeka-yonetisimi.md|Yapay Zekâ Yönetişimi]]
 - [[concepts/dezenformasyon.md|Dezenformasyon]]

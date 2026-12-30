@@ -80,5 +80,12 @@ published: '2026-12-17'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/yapay-zeka-ve-secim-butunlugu-openai-raporu.md|Yapay Zeka Şirketleri ve Seçim Bütünlüğü: OpenAI 2026 Raporu]]
+- [[concepts/yapay-zeka-etki-operasyonlari.md|Yapay Zeka Etki Operasyonları]]
+- [[concepts/dezenformasyon.md|Dezenformasyon]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/openai.md|OpenAI]]
+- [[entities/tabulado.md|Tabulado]]
+### 🧠 İlgili Kavramlar
 - [[concepts/election-interference-disinformation.md|Election Interference and Disinformation (Seçim Müdahalesi ve Dezenformasyonu)]]
 - [[concepts/sosyal-medya-yasagi-tartismasi.md|Sosyal Medya Yasağı Tartışması]]
