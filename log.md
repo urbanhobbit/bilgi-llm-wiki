@@ -3086,3 +3086,9 @@
 - Source files: 2026-12-29_user-links-adhoc-49.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-30] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-10_techniques-for-measuring-political-beliefs-oxford-.md]] — Techniques for Measuring Political Beliefs (Oxford Handbook of the Cognitive Science of Belief, ch. 32)
+- Raw: [[raw/articles/2026-12-17_large-language-models-tailor-political-information.md]] — Large language models tailor political information to users' stated and inferred beliefs
+- Source files: 2026-12-30_user-links-adhoc-51.json, 2026-12-30_user-links-adhoc-50.json
+- Agent: OKF Ingestion Pipeline
+
