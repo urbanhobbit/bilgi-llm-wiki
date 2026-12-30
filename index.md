@@ -878,4 +878,5 @@
 - [[raw/articles/2026-12-17_global-post-election-report-openai-17-aral-k-2026.md|Global post-election report (OpenAI, 17 Aralık 2026)]]
 - [[raw/articles/2026-12-10_techniques-for-measuring-political-beliefs-oxford-.md|Techniques for Measuring Political Beliefs (Oxford Handbook of the Cognitive Science of Belief, ch. 32)]]
 - [[raw/articles/2026-12-17_large-language-models-tailor-political-information.md|Large language models tailor political information to users' stated and inferred beliefs]]
+- [[raw/articles/2025-07-08_affective-polarization-and-qualitative-methods-han.md|Affective polarization and qualitative methods (Handbook of Affective Polarization, ch. 6)]]
 

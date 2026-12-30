@@ -3092,3 +3092,8 @@
 - Source files: 2026-12-30_user-links-adhoc-51.json, 2026-12-30_user-links-adhoc-50.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-30] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2025-07-08_affective-polarization-and-qualitative-methods-han.md]] — Affective polarization and qualitative methods (Handbook of Affective Polarization, ch. 6)
+- Source files: 2026-12-30_user-links-adhoc-52.json
+- Agent: OKF Ingestion Pipeline
+
