@@ -48,3 +48,9 @@ NBER Working Paper 35374, Haziran 2026 (JEL C55, C8, N0) - Andreas Ferrara (Univ
 ---
 
 ## 🔗 İlgili Bağlantılar
+
+---
+
+## 🔗 İlgili Bağlantılar
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/openai.md|OpenAI]]
