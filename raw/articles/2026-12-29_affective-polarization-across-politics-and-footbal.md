@@ -74,6 +74,13 @@ published: '2026-12-29'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/alan-bagimli-duygusal-kutuplasma-profilleri.md|Alan Bağımlı Duygusal Kutuplaşma Profilleri]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/santos-espina-mairal.md|Santos Espina Mairal]]
+- [[entities/joaquin-navajas.md|Joaquín Navajas]]
+- [[entities/mariano-sigman.md|Mariano Sigman]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]

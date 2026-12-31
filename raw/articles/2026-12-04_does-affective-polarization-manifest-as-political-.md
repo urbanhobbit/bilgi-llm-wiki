@@ -73,6 +73,12 @@ published: '2026-12-04'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/duygusal-kutuplasma-ve-siyasi-saldirganlik.md|Duygusal Kutuplaşma ve Siyasi Saldırganlık: Ünlü Hedefi Hipotezi]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/changi-song.md|Changi Song]]
+- [[entities/chanki-moon.md|Chanki Moon]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

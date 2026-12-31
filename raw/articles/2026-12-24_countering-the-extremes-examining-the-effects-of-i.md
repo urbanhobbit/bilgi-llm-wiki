@@ -73,6 +73,12 @@ published: '2026-12-24'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/ikinci-derece-asiricilik-inanclari-ve-inokulasyon.md|İkinci-Derece Aşırıcılık İnançları ve İnokülasyon]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/neil-lavie-driver.md|Neil Lavie-Driver]]
+- [[entities/sander-van-der-linden.md|Sander van der Linden]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/dis-grup-dusmanligi.md|Dış-Grup Düşmanlığı]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]

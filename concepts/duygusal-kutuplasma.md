@@ -69,6 +69,12 @@ Kavramsal sonuç: duygusal kutuplaşma yalnız "hissetme" değil, **kiminle kom�
 - **Duygusal kutuplaşma ölçümünde ikirciklilik:** aynı gruba hem olumlu hem olumsuz değerlendirme; tek boyutlu "dislike" varsayımı sorunlu.
 - Sınır: genellenemezlik, sosyal istenirlik, nedensellik izolasyonu; öneri niteliğinde → `confidence: medium`.
 
+## 2026-12-30 — Üç yeni AP çalışması (digest): alan bağımlılığı, ünlü hedefi, inokülasyon
+
+- **Espina Mairal vd. (2026, PsyArXiv, Arjantin):** aynı kişide **siyaset toxic** (%61,9), **futbol benign** (%51,0 benign); iki alanda da polarize %65,5. → [[concepts/alan-bagimli-duygusal-kutuplasma-profilleri.md]]
+- **Song & Moon (2026, *Frontiers in Psychology*, Güney Kore):** AP → siyasi saldırganlık bağı hedefin rolünden (ünlü vs profesör) bağımsız; H1/H2 **desteklenmedi** (null). → [[concepts/duygusal-kutuplasma-ve-siyasi-saldirganlik.md]]
+- **Lavie-Driver & van der Linden (2026, PsyArXiv, ABD):** inokülasyon **discernment**'ı artırdı (d=0,51/0,39) ama **warmth**'ı değiştirmedi (d=−0,06/0,20). → [[concepts/ikinci-derece-asiricilik-inanclari-ve-inokulasyon.md]]
+
 ## İlgili Makaleler
 - [[raw/articles/2025-07-08_affective-polarization-and-social-cohesion.md|Torcal, Stolle & Thomson (2025) — Affective polarization and social cohesion (Handbook ch. 25)]]
 - [[raw/articles/2025-07-08_conceptualizing-affective-polarization.md|Iyengar & Wagner (2025) — Conceptualizing affective polarization (Handbook ch. 2)]]
