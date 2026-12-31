@@ -83,4 +83,10 @@ published: '2027-01-01'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/folklor-motifleri-ve-kulturel-talep.md|Folklor Motifleri ve Kültürel Talep]]
+- [[concepts/kulturel-evrim.md|Kültürel Evrim]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/stelios-michalopoulos.md|Stelios Michalopoulos]]
+- [[entities/christopher-rauh.md|Christopher Rauh]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

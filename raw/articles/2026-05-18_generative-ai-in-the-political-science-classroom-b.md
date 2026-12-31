@@ -72,5 +72,10 @@ Yazar: **üçü de ampirik olarak zayıf** — (1) AI tarihi çok döngü/bubles
 ---
 
 ## 🔗 İlgili Bağlantılar
+### 🧠 İlgili Kavramlar
+- [[concepts/yapay-zeka-ve-siyaset-bilimi-pedagojisi.md|Yapay Zekâ ve Siyaset Bilimi Pedagojisi]]
+- [[concepts/kanit-sentezinde-yapay-zeka.md|Kanıt Sentezinde Yapay Zekâ]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/johanna-rodehau-noack.md|Johanna Rodehau-Noack]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/www-tandfonline-com.md|Www Tandfonline Com]]
