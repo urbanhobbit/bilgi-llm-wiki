@@ -3114,3 +3114,9 @@
 - Source files: 2026-12-30_user-links-adhoc-58.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-31] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-05-18_generative-ai-in-the-political-science-classroom-b.md]] — Generative AI in the Political Science Classroom: Bringing Politics Back In
+- Raw: [[raw/articles/2027-01-01_myths-morals-and-movies.md]] — Myths, Morals, and Movies
+- Source files: 2026-12-30_user-links-adhoc-59.json, 2026-12-30_user-links-adhoc-60.json
+- Agent: OKF Ingestion Pipeline
+
