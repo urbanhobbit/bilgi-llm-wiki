@@ -10,11 +10,11 @@ timestamp: '2026-12-31T09:10:00Z'
 created: 2026-12-31
 updated: 2026-12-31
 sources:
-- A2
+- raw/articles/2027-01-01_myths-morals-and-movies.md
 confidence: high
 ---
 # Stelios Michalopoulos
 
 ## Bu wiki'de
 
-- [[A2|Bu sayfa]]
+- [[raw/articles/2027-01-01_myths-morals-and-movies.md|Bu sayfa]]

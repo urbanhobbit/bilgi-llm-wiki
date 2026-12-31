@@ -9,11 +9,11 @@ timestamp: '2026-12-31T09:10:00Z'
 created: 2026-12-31
 updated: 2026-12-31
 sources:
-- A1
+- raw/articles/2026-05-18_generative-ai-in-the-political-science-classroom-b.md
 confidence: medium
 ---
 # Johanna Rodehau-Noack
 
 ## Bu wiki'de
 
-- [[A1|Bu sayfa]]
+- [[raw/articles/2026-05-18_generative-ai-in-the-political-science-classroom-b.md|Bu sayfa]]
