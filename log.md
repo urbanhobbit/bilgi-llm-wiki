@@ -3097,3 +3097,8 @@
 - Source files: 2026-12-30_user-links-adhoc-52.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-31] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-10-31_intersubjectivity-collaboration-and-the-possibilit.md]] — Intersubjectivity, Collaboration, and the Possibilities of Dialogic Analysis
+- Source files: 2026-12-30_user-links-adhoc-53.json
+- Agent: OKF Ingestion Pipeline
+
