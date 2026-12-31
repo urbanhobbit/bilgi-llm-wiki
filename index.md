@@ -880,4 +880,7 @@
 - [[raw/articles/2026-12-17_large-language-models-tailor-political-information.md|Large language models tailor political information to users' stated and inferred beliefs]]
 - [[raw/articles/2025-07-08_affective-polarization-and-qualitative-methods-han.md|Affective polarization and qualitative methods (Handbook of Affective Polarization, ch. 6)]]
 - [[raw/articles/2026-10-31_intersubjectivity-collaboration-and-the-possibilit.md|Intersubjectivity, Collaboration, and the Possibilities of Dialogic Analysis]]
+- [[raw/articles/2026-12-29_affective-polarization-across-politics-and-footbal.md|Affective polarization across politics and football in Argentina]]
+- [[raw/articles/2026-12-04_does-affective-polarization-manifest-as-political-.md|Does affective polarization manifest as political aggression more easily toward celebrities? A case from South Korea]]
+- [[raw/articles/2026-12-24_countering-the-extremes-examining-the-effects-of-i.md|Countering the extremes: Examining the effects of inoculation against inaccurate second-order political beliefs on online information discernment and affective polarisation in the United States]]
 

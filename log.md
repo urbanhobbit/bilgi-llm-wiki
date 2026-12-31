@@ -3102,3 +3102,10 @@
 - Source files: 2026-12-30_user-links-adhoc-53.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-31] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-29_affective-polarization-across-politics-and-footbal.md]] — Affective polarization across politics and football in Argentina
+- Raw: [[raw/articles/2026-12-04_does-affective-polarization-manifest-as-political-.md]] — Does affective polarization manifest as political aggression more easily toward celebrities? A case from South Korea
+- Raw: [[raw/articles/2026-12-24_countering-the-extremes-examining-the-effects-of-i.md]] — Countering the extremes: Examining the effects of inoculation against inaccurate second-order political beliefs on online information discernment and affective polarisation in the United States
+- Source files: 2026-12-30_user-links-adhoc-55.json, 2026-12-30_user-links-adhoc-56.json, 2026-12-30_user-links-adhoc-54.json
+- Agent: OKF Ingestion Pipeline
+
