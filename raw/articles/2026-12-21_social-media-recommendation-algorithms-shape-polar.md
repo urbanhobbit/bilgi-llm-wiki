@@ -71,6 +71,13 @@ published: '2026-12-21'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/oneri-algoritmalari-ve-ag-parcalanmasi.md|Öneri Algoritmaları ve Ağ Parçalanması]]
+- [[concepts/cok-boyutlu-friedkin-johnsen-ve-konu-baglantisi.md|Çok-Boyutlu Friedkin–Johnsen ve Konu Bağlantısı]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/fabian-veider.md|Fabian Veider]]
+- [[entities/georg-jager.md|Georg Jäger]]
+- [[entities/bao-quoc-tang.md|Bao Quoc Tang]]
+### 🧠 İlgili Kavramlar
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

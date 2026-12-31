@@ -44,5 +44,7 @@ Kuramsal model; insan verisi yok; Reddit'te konular arası etki sentetik; α tek
 
 ## İlgili
 
+- [[concepts/oneri-algoritmalari-ve-ag-parcalanmasi.md|Öneri Algoritmaları ve Ağ Parçalanması (Veider vd. 2026)]]
+
 - [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
 - [[concepts/sosyal-kutuplasma.md|Sosyal Kutuplaşma ve Dijital Platformlar]]

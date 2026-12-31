@@ -71,6 +71,9 @@ published: '2026-12-24'
 
 ---
 
+### 🔁 Tekrar
+- **25 Ara 2026 digest tekrarı:** aynı PsyArXiv bkvpe yeniden listelendi; yeni sürüm yok (v1).
+
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/ikinci-derece-asiricilik-inanclari-ve-inokulasyon.md|İkinci-Derece Aşırıcılık İnançları ve İnokülasyon]]

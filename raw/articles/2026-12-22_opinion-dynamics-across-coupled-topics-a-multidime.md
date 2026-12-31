@@ -66,6 +66,9 @@ Türkiye verisi yok (SBM simülasyonları + ABD merkezli r/PoliticalCompass ağ�
 
 ---
 
+### 🔁 Tekrar
+- **25 Ara 2026 digest tekrarı:** aynı arXiv:2612.37380 yeniden listelendi; yeni sürüm/içerik yok (v1).
+
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

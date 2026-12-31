@@ -71,6 +71,9 @@ published: '2026-12-04'
 
 ---
 
+### 🔁 Tekrar
+- **25 Ara 2026 digest tekrarı:** ResearchBox/Zenodo linki yeniden listelendi; makale sayfası hâlâ yalnız özet.
+
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
 - [[concepts/duygusal-kutuplasma-ve-siyasi-saldirganlik.md|Duygusal Kutuplaşma ve Siyasi Saldırganlık: Ünlü Hedefi Hipotezi]]
