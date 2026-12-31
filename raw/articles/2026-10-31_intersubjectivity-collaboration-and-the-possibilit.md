@@ -75,4 +75,10 @@ published: '2026-10-31'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/diyalojik-analiz-ve-karsilikli-oznellik.md|Diyalojik Analiz ve Karşılıklı Öznellik]]
+- [[concepts/konumsallik-ve-refleksivite.md|Konumsallık ve Refleksivite]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/karen-ross.md|Karen Ross]]
+- [[entities/meagan-call-cummings.md|Meagan Call-Cummings]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

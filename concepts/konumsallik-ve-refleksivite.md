@@ -39,6 +39,7 @@ confidence: medium
 Davetli yorum; ampirik veri yok; psikoloji alanına özgü.
 
 ## İlgili
+- **Ross & Call-Cummings (2026):** sabit konum varsayan refleksivite yerine diyalojik analiz (RHA, katılımcı analiz, IPR) → [[concepts/diyalojik-analiz-ve-karsilikli-oznellik.md]]
 
 - [[entities/heidi-m-levitt.md|Heidi M. Levitt]]
 - [[concepts/siyaset-bilimi-metodolojisi.md|Siyaset Bilimi Metodolojisi]]
