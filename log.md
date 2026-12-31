@@ -3109,3 +3109,8 @@
 - Source files: 2026-12-30_user-links-adhoc-55.json, 2026-12-30_user-links-adhoc-56.json, 2026-12-30_user-links-adhoc-54.json
 - Agent: OKF Ingestion Pipeline
 
+## [2026-12-31] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-21_social-media-recommendation-algorithms-shape-polar.md]] — Social Media Recommendation Algorithms Shape Polarization and Fragmentation in an Adaptive Voter Model
+- Source files: 2026-12-30_user-links-adhoc-58.json
+- Agent: OKF Ingestion Pipeline
+
