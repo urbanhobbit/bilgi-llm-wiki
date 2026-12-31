@@ -43,6 +43,10 @@ published: '2026-08-26'
 • **Geri besleme döngüsü:** duygular algoritmaları → algoritmalar sert söylemleri → söylem seçim avantajı → kazanılan seçim çatışmayı tekrarlamayı teşvik ediyor → döngü. 
 **Kanıt değeri:** **Yok.** Metin bir **derleme/deneme**; kaynakça ve veri yok, yalnızca genel ifadelerle "çalışmalar/araştırmalar" anılıyor; verilen tek bağlantı bir gazete haberi (La Razón). Sayı yok, nedensel iddia yok; kavramlar (afektif kutuplaşma, yankı odası, algılanan kutuplaşma) alan yazınıyla uyumlu ama **doğrulanmamış**. Türkiye verisi yok (İspanya bağlamı).
 
+## Tekrar
+
+- **31 Ara 2026, 07:03 UTC — @Ethic_ tweet tekrarı** (23 beğeni / 7 RT): aynı bağlantı (`ethic.es/7-causas-polarizacion`); metinde değişiklik yok, önceki giriş 23 Ara 2026.
+
 ## Key Points
 
 - Asensio — Ethic, 26 Ağu 2026, divulgasyon/deneme; Cloudflare → treg (11.887 kr).
