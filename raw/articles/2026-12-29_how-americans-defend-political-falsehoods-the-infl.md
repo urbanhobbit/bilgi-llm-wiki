@@ -90,6 +90,14 @@ published: '2026-12-29'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/yanlis-inanclari-savunma-ve-uzman-reddi.md|Yanlış İnançları Savunma ve Uzman Reddi]]
+- [[concepts/ai-kaynak-isareti-ve-yanlis-inanc-duzeltme.md|AI Kaynak İşareti ve Yanlış İnanç Düzeltme]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/kara-s-fort.md|Kara S. Fort]]
+- [[entities/robert-m-bond.md|Robert M. Bond]]
+- [[entities/erik-c-nisbet.md|Erik C. Nisbet]]
+- [[entities/r-kelly-garrett.md|R. Kelly Garrett]]
+### 🧠 İlgili Kavramlar
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/www-tandfonline-com.md|Www Tandfonline Com]]
