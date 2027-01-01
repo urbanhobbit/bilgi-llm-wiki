@@ -3120,3 +3120,8 @@
 - Source files: 2026-12-30_user-links-adhoc-59.json, 2026-12-30_user-links-adhoc-60.json
 - Agent: OKF Ingestion Pipeline
 
+## [2027-01-01] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-29_how-americans-defend-political-falsehoods-the-infl.md]] — How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs
+- Source files: 2027-01-01_user-links-adhoc-01.json
+- Agent: OKF Ingestion Pipeline
+

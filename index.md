@@ -886,4 +886,5 @@
 - [[raw/articles/2026-12-21_social-media-recommendation-algorithms-shape-polar.md|Social Media Recommendation Algorithms Shape Polarization and Fragmentation in an Adaptive Voter Model]]
 - [[raw/articles/2026-05-18_generative-ai-in-the-political-science-classroom-b.md|Generative AI in the Political Science Classroom: Bringing Politics Back In]]
 - [[raw/articles/2027-01-01_myths-morals-and-movies.md|Myths, Morals, and Movies]]
+- [[raw/articles/2026-12-29_how-americans-defend-political-falsehoods-the-infl.md|How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs]]
 
