@@ -70,6 +70,11 @@ published: '2027-02-01'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/koalisyon-olusumu-ve-duygusal-degerlendirme.md|Koalisyon Oluşumu ve Duygusal Değerlendirme]]
+- [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/wataru-onishi.md|Wataru Onishi]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

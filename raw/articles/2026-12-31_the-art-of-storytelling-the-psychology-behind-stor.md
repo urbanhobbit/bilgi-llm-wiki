@@ -80,6 +80,11 @@ published: '2026-12-31'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/hikaye-anlatiminin-10-kurali.md|Hikâye Anlatımının 10 Kuralı]]
+- [[concepts/anlati-egemenligi.md|Anlatı Egemenliği]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/emma-habiba.md|Emma Habiba (@P2Pwriter)]]
+### 🧠 İlgili Kavramlar
 - [[concepts/media-literacy-fact-checking.md|Media Literacy and Fact-Checking (Medya Okuryazarlığı ve Doğrulama)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
 ### 🏛 İlgili Kurum/Kişiler
