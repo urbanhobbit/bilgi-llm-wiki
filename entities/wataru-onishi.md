@@ -9,11 +9,11 @@ timestamp: '2027-01-01T07:30:00Z'
 created: 2027-01-01
 updated: 2027-01-01
 sources:
-- A2
+- raw/articles/2027-02-01_affective-responses-to-anticipated-coalition-forma.md
 confidence: low
 ---
 # Wataru Onishi
 
 ## Bu wiki'de
 
-- [[A2|Bu sayfa]]
+- [[raw/articles/2027-02-01_affective-responses-to-anticipated-coalition-forma.md|Bu sayfa]]
