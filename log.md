@@ -3130,3 +3130,9 @@
 - Source files: 2027-01-01_user-links-adhoc-02.json
 - Agent: OKF Ingestion Pipeline
 
+## [2027-01-01] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-31_the-art-of-storytelling-the-psychology-behind-stor.md]] — The Art of Storytelling: The Psychology Behind Stories People Can't Stop Reading
+- Raw: [[raw/articles/2027-02-01_affective-responses-to-anticipated-coalition-forma.md]] — Affective responses to anticipated coalition formation: The impact of formal coalition commitments
+- Source files: 2027-01-01_user-links-adhoc-04.json, 2027-01-01_user-links-adhoc-03.json
+- Agent: OKF Ingestion Pipeline
+

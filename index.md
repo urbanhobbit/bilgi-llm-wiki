@@ -888,4 +888,6 @@
 - [[raw/articles/2027-01-01_myths-morals-and-movies.md|Myths, Morals, and Movies]]
 - [[raw/articles/2026-12-29_how-americans-defend-political-falsehoods-the-infl.md|How Americans Defend Political Falsehoods: The Influence of Ideology, Information Environment, and Epistemic Beliefs]]
 - [[raw/articles/2026-03-13_the-power-of-ideas-and-discourse-in-political-anal.md|The Power of Ideas and Discourse in Political Analysis: A Discursive Institutionalist Perspective]]
+- [[raw/articles/2026-12-31_the-art-of-storytelling-the-psychology-behind-stor.md|The Art of Storytelling: The Psychology Behind Stories People Can't Stop Reading]]
+- [[raw/articles/2027-02-01_affective-responses-to-anticipated-coalition-forma.md|Affective responses to anticipated coalition formation: The impact of formal coalition commitments]]
 
