@@ -3125,3 +3125,8 @@
 - Source files: 2027-01-01_user-links-adhoc-01.json
 - Agent: OKF Ingestion Pipeline
 
+## [2027-01-01] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-03-13_the-power-of-ideas-and-discourse-in-political-anal.md]] — The Power of Ideas and Discourse in Political Analysis: A Discursive Institutionalist Perspective
+- Source files: 2027-01-01_user-links-adhoc-02.json
+- Agent: OKF Ingestion Pipeline
+
