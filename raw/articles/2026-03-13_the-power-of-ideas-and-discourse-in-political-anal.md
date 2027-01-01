@@ -65,6 +65,12 @@ published: '2026-03-13'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/diskursif-kurumsalcilik.md|Diskursif Kurumsalcılık]]
+- [[concepts/populizm.md|Popülizm]]
+- [[concepts/anlati-egemenligi.md|Anlatı Egemenliği]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/vivien-a-schmidt.md|Vivien A. Schmidt]]
+### 🧠 İlgili Kavramlar
 - [[concepts/populizm.md|Popülizm]]
 ### 🏛 İlgili Kurum/Kişiler
 - [[entities/academic-oup-com.md|Academic Oup Com]]
