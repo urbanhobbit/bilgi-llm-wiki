@@ -3143,3 +3143,8 @@
 - Source files: 2027-01-01_user-links-adhoc-06.json, 2027-01-01_user-links-adhoc-07.json, 2027-01-01_user-links-adhoc-05.json
 - Agent: OKF Ingestion Pipeline
 
+## [2027-01-02] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2024-05-03_determinants-of-behaviour-and-their-efficacy-as-ta.md]] — Determinants of behaviour and their efficacy as targets of behavioural change interventions
+- Source files: 2027-01-01_user-links-adhoc-08.json
+- Agent: OKF Ingestion Pipeline
+

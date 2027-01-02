@@ -893,4 +893,5 @@
 - [[raw/articles/2026-12-10_development-and-validation-of-the-moral-defensiven.md|Development and validation of the Moral Defensiveness Scale]]
 - [[raw/articles/2026-12-27_the-price-of-last-place-how-a-vote-against-can-red.md|The Price of Last Place: How a Vote Against Can Reduce Polarization]]
 - [[raw/articles/2022-01-19_echo-chambers-filter-bubbles-and-polarisation-a-li.md|Echo chambers, filter bubbles, and polarisation: a literature review]]
+- [[raw/articles/2024-05-03_determinants-of-behaviour-and-their-efficacy-as-ta.md|Determinants of behaviour and their efficacy as targets of behavioural change interventions]]
 
