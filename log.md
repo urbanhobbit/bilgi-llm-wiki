@@ -3136,3 +3136,10 @@
 - Source files: 2027-01-01_user-links-adhoc-04.json, 2027-01-01_user-links-adhoc-03.json
 - Agent: OKF Ingestion Pipeline
 
+## [2027-01-02] ingest | OKF Auto-Ingestion
+- Raw: [[raw/articles/2026-12-10_development-and-validation-of-the-moral-defensiven.md]] — Development and validation of the Moral Defensiveness Scale
+- Raw: [[raw/articles/2026-12-27_the-price-of-last-place-how-a-vote-against-can-red.md]] — The Price of Last Place: How a Vote Against Can Reduce Polarization
+- Raw: [[raw/articles/2022-01-19_echo-chambers-filter-bubbles-and-polarisation-a-li.md]] — Echo chambers, filter bubbles, and polarisation: a literature review
+- Source files: 2027-01-01_user-links-adhoc-06.json, 2027-01-01_user-links-adhoc-07.json, 2027-01-01_user-links-adhoc-05.json
+- Agent: OKF Ingestion Pipeline
+

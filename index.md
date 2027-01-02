@@ -890,4 +890,7 @@
 - [[raw/articles/2026-03-13_the-power-of-ideas-and-discourse-in-political-anal.md|The Power of Ideas and Discourse in Political Analysis: A Discursive Institutionalist Perspective]]
 - [[raw/articles/2026-12-31_the-art-of-storytelling-the-psychology-behind-stor.md|The Art of Storytelling: The Psychology Behind Stories People Can't Stop Reading]]
 - [[raw/articles/2027-02-01_affective-responses-to-anticipated-coalition-forma.md|Affective responses to anticipated coalition formation: The impact of formal coalition commitments]]
+- [[raw/articles/2026-12-10_development-and-validation-of-the-moral-defensiven.md|Development and validation of the Moral Defensiveness Scale]]
+- [[raw/articles/2026-12-27_the-price-of-last-place-how-a-vote-against-can-red.md|The Price of Last Place: How a Vote Against Can Reduce Polarization]]
+- [[raw/articles/2022-01-19_echo-chambers-filter-bubbles-and-polarisation-a-li.md|Echo chambers, filter bubbles, and polarisation: a literature review]]
 
