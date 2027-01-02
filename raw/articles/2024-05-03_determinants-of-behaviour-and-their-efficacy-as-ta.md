@@ -71,6 +71,10 @@ published: '2024-05-03'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/davranis-degistirme-mudahaleleri.md|Davranış Değiştirme Müdahaleleri]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/dolores-albarracin.md|Dolores Albarracín]]
+### 🧠 İlgili Kavramlar
 - [[concepts/cycle-of-distrust.md|Cycle of Distrust]]
 - [[concepts/dezenformasyon.md|Dezenformasyon]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

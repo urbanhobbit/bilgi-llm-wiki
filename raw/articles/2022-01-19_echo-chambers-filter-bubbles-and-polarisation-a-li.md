@@ -72,6 +72,11 @@ published: '2022-01-19'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/yanki-odasi-ve-filtre-balonu-kaniti.md|Yankı Odası ve Filtre Balonu Kanıtı]]
+- [[concepts/filtre-baloncuklari.md|Filtre Baloncukları]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/amy-ross-arguedas.md|Amy Ross Arguedas]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/filtre-baloncuklari.md|Filtre Balonları (Filter Bubbles)]]

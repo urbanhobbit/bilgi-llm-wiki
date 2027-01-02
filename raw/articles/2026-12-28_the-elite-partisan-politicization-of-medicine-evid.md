@@ -75,6 +75,24 @@ published: '2026-12-28'
 - **Kişisel deneyim direnci:** Makale, kişisel kullanımı olan partizanların bile liderin mesajına uyduğunu gösteriyor. Türkiye'de **kendi kronik hastalığı olan/ilaç kullanan seçmen** içinde partizan tutum farkı test edilebilir — özellikle **hastane/ilaç erişimi** krizlerinde.
 - **Sınırlama:** Türkiye'de bu tür bir çalışma için **NORC AmeriSpeak benzeri olasılık temelli panel** yok; çevrimiçi paneller (Konda, MetroPoll vb.) ağırlıklandırma zorluğu nedeniyle aynı iç geçerliliği vermez. Hipotez düzeyinde.
 
+## 🆕 2027-01-01 — Ars Technica haberi (ikincil kaynak)
+
+**Kaynak:** John Timmer, "Politics overrules personal experience: partisanship and antidepressants", *Ars Technica*, 31 Ara 2026 — aynı PNAS makalesinin (10.1073/pnas.2626798124) haberleştirilmesi.
+
+**Haberde öne çıkanlar (makale mi, yorum mu?):**
+
+| İddia | Durum |
+|---|---|
+| NORC panelinde "1.000'den biraz fazla" kişi | ✅ makalede **N=1.055** |
+| Demokratlar **0,2 puan** daha az, Cumhuriyetçiler **0,3 puan** daha fazla destekledi | ✅ makaledeki yön ve büyüklükle uyumlu |
+| Partizan farkı **"kabaca iki katına"** çıktı | ✅ makale: model-kaçınımlı fark **0,30 → 0,76** ("more than doubled") |
+| Kişisel deneyimi olanlar da aynı derecede etkilendi | ✅ makale: yakın bağı olanlar "somewhat larger magnitudes" |
+| "ABD nüfusunun ~%15'i antidepresan kullanıyor" | 🟡 makale **"yaklaşık altıda bir"** (≈%16–17) diyor; haberin yuvarlaması |
+| Demokratların Kennedy'nin **kimliğine** değil **yanlışlığına** tepki vermiş olabileceği | 🟡 yazarların değil, **haber yazarının** spekülasyonu |
+| "Bu konuda önceden de partizan kutuplaşma var" | ✅ makalede kontrol grubunda fark gözleniyor, yazarlar bunu tartışıyor |
+
+**Not:** Haber, makalenin bulgusunu **doğru** aktarıyor; eklediği "kontrol grubundaki fark Kennedy'nin önceden bilinmesinden olabilir" ve "Demokratlar Kennedy'nin kimliğine göre tepki vermiş olabilir" yorumları **habercinin** — makalede bu mekanizmalar test edilmiyor. Örneklem büyüklüğü uyarısı (alt grup analizlerinde temsil gücü düşüyor) haberde açıkça not edilmiş ✅.
+
 ## 🏷 Retorik Roller
 
 - 📊 **Bulgular**

@@ -71,6 +71,12 @@ published: '2026-12-10'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/ahlaki-savunmacilik.md|Ahlaki Savunmacılık]]
+- [[concepts/populizm.md|Popülizm]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/kelly-kirkland.md|Kelly Kirkland]]
+- [[entities/brock-bastian.md|Brock Bastian]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]

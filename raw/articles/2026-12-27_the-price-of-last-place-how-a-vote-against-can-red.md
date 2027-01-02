@@ -69,6 +69,11 @@ published: '2026-12-27'
 
 ## 🔗 İlgili Bağlantılar
 ### 🧠 İlgili Kavramlar
+- [[concepts/negatif-oy-ve-pozisyonel-kutuplasma.md|Negatif Oy ve Pozisyonel Kutuplaşma]]
+### 🏛 İlgili Kurum/Kişiler
+- [[entities/tristan-boedts.md|Tristan Boedts]]
+- [[entities/florian-burnat.md|Florian A. D. Burnat]]
+### 🧠 İlgili Kavramlar
 - [[concepts/affective-polarisation.md|Affective Polarisation]]
 - [[concepts/duygusal-kutuplasma.md|Duygusal Kutuplaşma (Affective Polarization)]]
 - [[concepts/olcum-araclari.md|Ölçüm Araçları (Polarization Measurement)]]
